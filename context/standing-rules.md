@@ -1,6 +1,6 @@
 # Standing rules (apply to every bot)
 
-Synced with the main Grok Bot snapshot on 2026-11-19, and with Edgar's rule 3 exception the same day at 17:10 Asia/Yerevan. Checked 2026-11-23. Rule 3 and rule 3b stay split. The rule 3 exception is unchanged.
+Synced with the main Grok Bot snapshot on 2026-11-19, and with Edgar's rule 3 exception the same day at 17:10 Asia/Yerevan. Checked 2026-11-23 and again 2026-11-29. Rule 3 and rule 3b stay split. The rule 3 exception is unchanged. No new standing rule was added on 2026-11-29.
 
 1. **No production deploys.** Staging only (Railway, dev.zappi.money).
 2. **NEXT_PUBLIC_L1_RECOVERY stays off in production.**

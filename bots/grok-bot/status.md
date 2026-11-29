@@ -1,4 +1,25 @@
-# Status: Ari (Grok Bot) (as of 2026-11-23, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-11-29, Asia/Yerevan)
+
+## Check on 2026-11-29, Asia/Yerevan
+
+This check was made from the original-account history bot, after Edgar asked: "can you update and push to github grokbots?"
+
+- No secrets. No email addresses. No phone numbers. Arman's later DMs were not copied into this repo.
+- Skills: all 15 custom skill folders still match the live workflows byte for byte. No skill was added or edited.
+- Standing rules: no new rule. Rule 3 and rule 3b stay split. The grok-bots auto-merge exception is unchanged.
+- Ari remains the live main coordinator, id `46fc624e-4e27-4e05-a280-f79c6e0b71fa`. This folder stays `bots/grok-bot/`. Recreate Ari's three routines enabled.
+- The original-account history bot paused its copies of `arman-slack-watch`, `weekly-bot-design-check`, and `grok-bots-daily-sync` on 2026-11-29. Edgar's words: "Yes, pause all 3 of your routines." Reason: replaced. Ari already runs them. Do not pause Ari's copies because of this.
+- This box's live agents belong to the original account. Ari's 2026-11-23 roster (FAM, the two UX judges, zappi-plugin-watch, Zappi daily security) was not on this box. Those folders stay. They were not deleted.
+- New or newly exported on the original account, not confirmed on Ari's account:
+  - `zappi-legal` (brief exported). See [bots/zappi-legal/](../zappi-legal/).
+  - Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA (empty briefs; not invented).
+  - A live bot named Zappi Rail Test, empty brief. See [bots/zappi-test-swarm/](../zappi-test-swarm/).
+- Connectors: this is not a check of Ari's catalog. In the original-account session catalog on 2026-11-29 these were present: Gmail, Linear, Trello, Google Drive, Figma, Higgsfield, Firecrawl, Vercel, Slack, cursor-github, cursor-origin, and X. Zappi MCP was not listed in that session catalog. That list may be incomplete, so it is not recorded as disconnected.
+- Sidebar section lists were still not in live settings.
+- Usage snapshot, 2026-11-29 only. Do not treat this as a standing rule. The weekly limit was 95.4% used. It resets Wednesday, Dec 2 at 14:07 Asia/Yerevan. Extra credits were $0. Grok Bot used 6.5% of that 95.4%. Other apps on the plan used the rest. Largest Grok Bot shares: Zappi Plugin Test 36%, Zappi 31%, Zappi QA 11%, warwin.casino 10%. This came from chats, not from routines. The largest routine share named in the review was `competitor-alert-scan` at 2%.
+
+## Earlier check (2026-11-23, Asia/Yerevan)
+
 
 - Checked 2026-11-23. No secrets. No email addresses. No phone numbers.
 - Live name: Ari. Live id: `46fc624e-4e27-4e05-a280-f79c6e0b71fa`. Original-account id `9bce498a-82dd-46ba-a2a8-4c9e2248c738` stays as history. This folder stays `bots/grok-bot/`.
@@ -27,25 +48,28 @@ On 2026-11-21, `/workspace/arman-watch/last_seen.json` was missing. On 2026-11-2
 
 These are questions. They are not rules. Do not start the unapproved work.
 
-1. Arman watch: switch to hourly, or run on weekdays only? This is a cost question. It stays open. Until Edgar chooses, keep `0,30 9-21 * * *`. The routine is enabled again as of 2026-11-23.
+1. Arman watch: switch to hourly, or run on weekdays only? This is a cost question. It stays open. Until Edgar chooses, keep `0,30 9-21 * * *` on Ari. The routine is enabled on Ari as of 2026-11-23. The original-account copy is paused as of 2026-11-29.
 2. zappi-nest auto-merge exception to standing rule 3b: still unconfirmed. See the open question in [context/standing-rules.md](../../context/standing-rules.md). Until Edgar confirms it, rule 3b stands: auto-merge only into `develop` on edogbeatz/zappi.
-3. Zappi Rail Test name versus the repo folder [bots/zappi-test-swarm/](../zappi-test-swarm/). The live bot is missing. See that folder's status.
+3. Zappi Rail Test name versus the repo folder [bots/zappi-test-swarm/](../zappi-test-swarm/). See item 11 and that folder's status.
 4. Not started. Needs Edgar's OK: a cloud agent for Linear 1-1102, 1-1103, and 1-1104. A relaunch for 1-1038 and 1-1030.
 5. The main-bot move is done. The live main bot is Ari (`46fc624e-4e27-4e05-a280-f79c6e0b71fa`).
 6. Morning brief routine: offered at 09:00 Asia/Yerevan (`0 9 * * *`). Still waiting for Edgar's topics. Do not create it yet.
-7. Connect the remaining tools one card at a time: Gmail, Trello, Google Drive, Figma, Higgsfield, Firecrawl, and Vercel. Ask before Agent Vault or Composio. Do not connect Railway unless Edgar asks.
+7. Connectors on Ari were last confirmed 2026-11-23 (Slack, Linear, Zappi MCP, cursor-github, cursor-origin, X). On 2026-11-29 the original-account session catalog also showed Gmail, Trello, Google Drive, Figma, Higgsfield, Firecrawl, and Vercel. That is not a confirmation of Ari. Ask before Agent Vault or Composio. Do not connect Railway unless Edgar asks.
 8. Waiting on Edgar for: the Warwin brain location, briefs for warwin.casino and zappi-explainer-animation, confirmation of the Zappi brief, and moving the bots into sidebar sections himself. Sidebar section lists were not in live settings on 2026-11-23.
 9. zappi-ux-judge-agent-side and zappi-ux-judge-ui-side: wait for a skill from Edgar, then one on-demand run, then create the weekly routines (Tuesday 11:00 and Wednesday 11:00 Asia/Yerevan). `ux-writing-review` and `web-interface-guidelines` were added to the skills folder on 2026-11-23. This check does not confirm that Edgar handed those skills to the judge bots, or that the routines exist. Both schedules are unconfirmed.
 10. FAM (`99372476-f9b5-489b-93f8-9022d5b23587`) has an empty profile description. It needs a brief. Do not invent one.
-11. zappi-test-swarm is not in the live agents folder. The bootstrap id `3e67ebda-9451-464b-b703-d7134c12c3d1` is the only id in deleted-agents. No replacement id was found. Confirm with Edgar whether to recreate it. The repo folder stays until he says.
-12. `legal-page-drafting` still has no bot. Do not invent zappi-legal.
+11. A live bot named Zappi Rail Test is on the original account as of 2026-11-29, with an empty brief. The repo folder is still [bots/zappi-test-swarm/](../zappi-test-swarm/). Confirm with Edgar whether this is the missing rail-test bot, and whether to keep the empty brief. Do not invent a brief. Do not recreate it on Ari unless Edgar asks.
+12. zappi-legal now has a folder, exported from the original-account brief on 2026-11-29. See [bots/zappi-legal/](../zappi-legal/). Confirm the brief, and say if this bot should also exist on Ari's account. Do not create the optional monthly check until Edgar asks.
 13. Alisas iMac is registered and was offline at this check.
+
+14. Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA are live on the original account with empty briefs. Folders were added. Do not invent briefs. Confirm whether they should also exist on Ari's account.
+15. Usage on 2026-11-29: the weekly limit was 95.4% used, and it resets Wednesday, Dec 2 at 14:07 Asia/Yerevan. This is a snapshot, not a standing task. Edgar has not chosen a usage change.
 
 The grok-bots daily sync to `main` is approved. It is the rule 3 exception. It is not an open item.
 
 ## Could not place from the snapshot
 
-- Live bot name `zappi-legal`: still no folder, no brief, no routines.
+- Live bot name `zappi-legal`: folder added 2026-11-29 from the original-account brief. See [bots/zappi-legal/](../zappi-legal/). Not confirmed on Ari's account.
 - Slack email for Edgar: not stored. The Slack user id is in [memory.md](memory.md).
 - `.library-fingerprint`: hashes only. Not a skill. Not committed.
 - `last_seen.json`: exists on the box. Contents not copied.

@@ -18,3 +18,15 @@ Secret scan:
 ```bash
 grep -rniE 'sk-[a-z0-9]{10,}|ghp_[a-z0-9]{10,}|zpc_[a-z0-9]{6,}|BEGIN [A-Z ]*PRIVATE KEY|xox[bp]-|AKIA[0-9A-Z]{16}|[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}' .
 ```
+
+## 2026-11-29 manual sync
+
+Edgar asked: "can you update and push to github grokbots?" This was a manual sync from the original-account history bot, not a scheduled `grok-bots-daily-sync` run. The rule 3 exception still applies: the pull request may auto-merge to `main` on edogbeatz/grok-bots only when checks pass, the diff has no secrets, and there are no conflicts.
+
+What this pass recorded:
+
+- Skills: no change. All 15 folders still match the live workflows.
+- Ari's three routines stay enabled. The original-account copies were paused on 2026-11-29 so only Ari runs them.
+- New original-account folders: `zappi-legal` (brief exported), `higgsfield`, `zappi-plugin-test`, `redgreen`, `zappi-qa` (empty briefs).
+- `zappi-test-swarm` now notes a live original-account bot named Zappi Rail Test, with an empty brief.
+- Usage numbers from 2026-11-29 are in [bots/grok-bot/status.md](bots/grok-bot/status.md) only. They are a snapshot, not a rule.

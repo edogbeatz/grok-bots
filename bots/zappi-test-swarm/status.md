@@ -1,3 +1,16 @@
+# Status: zappi-test-swarm (as of 2026-11-29, Asia/Yerevan)
+
+- On 2026-11-29 a live bot named **Zappi Rail Test** was present on the original account. The profile description is empty. Do not invent a brief. This folder stays the export for rail tests. Do not create a second folder.
+- Original-account local id: `62d56891-5bb1-4930-aec1-73ee6efdc15e`
+- serverId: `27579603`
+- Avatar: shape `heart`, color `red`
+- Title: none
+- Routines: none found on this check
+- Not confirmed on Ari's account.
+- The 2026-11-16 bootstrap id `3e67ebda-9451-464b-b703-d7134c12c3d1` is no longer in this box's deleted-agents list. That does not prove the new live bot is the same bot. Keep this folder. Do not invent a replacement brief. Confirm with Edgar before any recreate or rename.
+
+The 2026-11-23 note is kept below.
+
 # Status: zappi-test-swarm (as of 2026-11-23, Asia/Yerevan)
 
 - The live bot is missing. Bootstrap id `3e67ebda-9451-464b-b703-d7134c12c3d1` is in deleted-agents and is not in the live agents folder. No replacement id was found. Keep this folder. Do not invent a replacement.

@@ -1,6 +1,6 @@
 # Memory: Grok Bot
 
-Facts to load into the main coordinator, from the 2026-11-19 snapshot, the 17:10 Asia/Yerevan addendum, and the 2026-11-23 check. Save each bullet with UpdateMemory. Use the heading as the memory type when the tool has that type. If the tool has fewer types, keep the heading words inside the fact.
+Facts to load into the main coordinator, from the 2026-11-19 snapshot, the 17:10 Asia/Yerevan addendum, the 2026-11-23 check, and the 2026-11-29 check. Save each bullet with UpdateMemory. Use the heading as the memory type when the tool has that type. If the tool has fewer types, keep the heading words inside the fact.
 
 Shared user facts also live in [context/user.md](../../context/user.md). Standing gates live in [context/standing-rules.md](../../context/standing-rules.md). This file is the load list for this bot. It repeats the facts the new bot must hold even when they also appear there.
 
@@ -46,6 +46,9 @@ The 2026-11-16 export had no memory block. These facts replace that empty note. 
 - `arman-slack-watch` resumed on 2026-11-23. Slack is connected. `/workspace/arman-watch/last_seen.json` exists. Do not copy that file into the repo. Do not reset it. Do not invent a cursor.
 - `weekly-bot-design-check` first ran on 2026-11-23 at about 09:53 Asia/Yerevan. Baseline: `/workspace/bot-design-check/2026-11-23.json`. No gate breaches.
 - The live roster grew on 2026-11-23 (21 teammates plus Ari). `zappi-test-swarm` is not in the live agents folder. See [status.md](status.md).
+- (2026-11-29) The original-account Grok Bot paused its copies of `arman-slack-watch`, `weekly-bot-design-check`, and `grok-bots-daily-sync`. Edgar's words: "Yes, pause all 3 of your routines." Reason: replaced. Ari still runs those three routines. Do not run the same routines on both bots. Do not pause Ari's copies because of this.
+- (2026-11-29) On the original account, `zappi-legal` is live and its brief is now in [bots/zappi-legal/](../zappi-legal/). Also live there, with empty briefs that must not be invented: Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA. A live bot named Zappi Rail Test is present with an empty brief; the folder stays [bots/zappi-test-swarm/](../zappi-test-swarm/). These were not confirmed on Ari's account. Ari's 2026-11-23 teammates (FAM, the two UX judges, zappi-plugin-watch, Zappi daily security) stay in this repo.
+
 - grok-bots design rollout, as the snapshot states it: approved 2026-11-18. The snapshot says "PR 2 merged (main 1686967)", rolled out to 16 bots, 15 of 16 confirmed. Repo check on 2026-11-19: `1686967` is the merge of PR #1 (Warwin brain) and is the tip of `main`. PR #2 (bot rearchitecture) is `3f234d1`, and it is an ancestor of `main`. Both are on `main`. The snapshot's parenthetical names the tip, not the PR #2 merge commit.
 - Zappi CSP enforcement, dated 2026-10-29 in the snapshot: enforce CSP with per-request nonces in middleware, and add report-to. Source named in the snapshot: passkey research PR 366. The snapshot does not say this is done.
 - Zappi next steps, reported by the Zappi bot on 2026-11-19: retest Linear 1-1142 (fix PR 629) on dev. Blockers named: GitHub Actions billing, `LIGHTNING_ADDRESS_DOMAIN` unset on dev Railway, and 1-985 blocks 1-1132. Items the snapshot calls Edgar's decisions: 1-1135, 1-1137, 1-1136, quote lifetime, and closing zappi-nest PR #298. The Zappi bot wants 1-985, 1-1027, and 1-1125 next.

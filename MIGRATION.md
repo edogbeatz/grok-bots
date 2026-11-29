@@ -1,13 +1,13 @@
 # Move the main bot (Ari)
 
-## Handover (as of 2026-11-23)
+## Handover (as of 2026-11-29)
 
 The live main coordinator is Ari.
 Live id: `46fc624e-4e27-4e05-a280-f79c6e0b71fa`.
 The original-account id `9bce498a-82dd-46ba-a2a8-4c9e2248c738` stays as history.
 You are that bot when you rebuild it. Read this file first. Do not create a second coordinator.
 
-Recreate these three routines. Prompts, crons, and timezone are in [bots/grok-bot/routines.md](bots/grok-bot/routines.md). Timezone for all three is Asia/Yerevan. All three are enabled. Prompts and crons are unchanged.
+Recreate these three routines on Ari. Prompts, crons, and timezone are in [bots/grok-bot/routines.md](bots/grok-bot/routines.md). Timezone for all three is Asia/Yerevan. All three stay enabled on Ari. Prompts and crons are unchanged. On 2026-11-29 the original-account history bot paused its copies of the same three routines, because Ari already runs them. Do not pause Ari's copies because of that.
 
 1. `arman-slack-watch` — cron `0,30 9-21 * * *` — flexible, about 15 minutes. Enabled. Resumed 2026-11-23 after Slack was reconnected. Prompt and schedule unchanged.
 2. `weekly-bot-design-check` — cron `0 10 * * 1` — flexible, about 15 minutes. Enabled. First run about 09:53 Asia/Yerevan on 2026-11-23. No gate breaches. Prompt and schedule unchanged.
@@ -138,7 +138,9 @@ On the live Ari bot as of 2026-11-23, these are connected:
 5. cursor-origin
 6. X
 
-Not in the live catalog. Still to connect, one card at a time:
+That Ari list was not re-checked on 2026-11-29. On that day the original-account session catalog also showed Gmail, Trello, Google Drive, Figma, Higgsfield, Firecrawl, and Vercel. That is not a confirmation of Ari.
+
+Not in Ari's live catalog on 2026-11-23. Still to connect on a new Ari rebuild, one card at a time, unless a later Ari check shows them:
 
 1. Gmail
 2. Trello
@@ -190,10 +192,11 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 
 ## What this file does not rebuild
 
-- `zappi-legal`. The snapshot names it. There is no folder.
-- "Zappi Rail Test" as its own bot. The repo folder for rail tests is [bots/zappi-test-swarm/](bots/zappi-test-swarm/). As of 2026-11-23 the live bot is missing. Bootstrap id `3e67ebda-9451-464b-b703-d7134c12c3d1` is in deleted-agents. No replacement id. Keep the folder. Do not recreate it unless Edgar asks.
+- `zappi-legal` is no longer missing a folder. Export is in [bots/zappi-legal/](bots/zappi-legal/), from the original-account brief on 2026-11-29. Rebuild it from [BOOTSTRAP.md](BOOTSTRAP.md) if Edgar wants it on this account. It is not confirmed on Ari's account. Do not create the optional monthly check until Edgar asks.
+- "Zappi Rail Test" as its own bot name. The repo folder for rail tests is [bots/zappi-test-swarm/](bots/zappi-test-swarm/). On 2026-11-29 a live original-account bot with that name was present, with an empty brief. Keep the folder. Do not invent a brief. Do not recreate it on Ari unless Edgar asks.
 - FAM. The profile description is empty. Do not invent a brief. See [bots/fam/](bots/fam/).
 - The five folders added 2026-11-23 (`fam`, `zappi-daily-security`, `zappi-plugin-watch`, `zappi-ux-judge-agent-side`, `zappi-ux-judge-ui-side`). Their schedules are unconfirmed. Rebuild them from [BOOTSTRAP.md](BOOTSTRAP.md) after this file. Do not create the judge routines until Edgar's skill and one on-demand run are done.
+- The original-account folders added 2026-11-29 (`higgsfield`, `zappi-plugin-test`, `redgreen`, `zappi-qa`) have empty briefs. Do not invent briefs. Skip them until Edgar supplies a brief.
 - Edgar's email. The snapshot had one. This repo does not store email addresses.
 - Chat history. Only the facts in [bots/grok-bot/memory.md](bots/grok-bot/memory.md).
 - The old Monday 12:00 export idea in [SYNC.md](SYNC.md). Edgar replaced it with `grok-bots-daily-sync` at 22:00 Asia/Yerevan. `weekly-bot-design-check` is a different job. It does not export the repo.

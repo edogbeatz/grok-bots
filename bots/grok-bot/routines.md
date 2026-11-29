@@ -1,6 +1,12 @@
 # Routines: Ari (Grok Bot)
 
-Checked 2026-11-23, Asia/Yerevan. Three routines exist. All three are enabled. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot. Copy the saved prompt word for word. Create all three enabled.
+Checked 2026-11-23, and again 2026-11-29, Asia/Yerevan. Three routines exist for the live main coordinator, Ari. All three stay enabled on Ari. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot (Ari). Copy the saved prompt word for word. Create all three enabled on Ari.
+
+## Account split (2026-11-29)
+
+The original-account Grok Bot (history) also had copies of these three routines. On 2026-11-29 Edgar said: "Yes, pause all 3 of your routines." Those copies were paused, reason: replaced. Ari already runs them, so the history bot must not run them too.
+
+Do not pause Ari's copies because of this. Do not resume the history copies unless Edgar asks. Prompts and crons were not changed.
 
 ## arman-slack-watch
 
@@ -42,7 +48,7 @@ Weekly check of whether Edgar's bots follow the new design from grok-bots main (
 - **Schedule (cron):** `0 22 * * *` (unchanged)
 - **Timezone:** Asia/Yerevan
 - **Timing:** flexible, up to 15 minutes early or 30 minutes late
-- **Recent runs:** 2026-11-20 22:36 and 2026-11-21 (pull requests merged). 2026-11-22: no meaningful change, nothing sent. 2026-11-23: a manual mid-day snapshot. Prompt and cron unchanged.
+- **Recent runs:** 2026-11-20 22:36 and 2026-11-21 (pull requests merged). 2026-11-22: no meaningful change, nothing sent. 2026-11-23: a manual mid-day snapshot. 2026-11-29: a manual sync from the original-account history bot, after Edgar asked to update and push the repo. Prompt and cron unchanged.
 - **Delivers to:** this chat
 - **Merge scope:** edogbeatz/grok-bots only, and only this daily update, under the rule 3 exception in [context/standing-rules.md](../../context/standing-rules.md)
 

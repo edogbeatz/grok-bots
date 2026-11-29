@@ -7,7 +7,7 @@
 - **Avatar:** shape `blob`, color `black`
 - **Sidebar section:** Unassigned. Live settings on 2026-11-23 had no sidebar section list.
 - **Created:** 2026-10-17
-- **Checked:** 2026-11-23, Asia/Yerevan. Chat size at the 2026-11-16 export: 282 messages. Second brain refreshed 2026-11-19, checked 2026-11-21, and updated from the 2026-11-23 snapshot.
+- **Checked:** 2026-11-29, Asia/Yerevan. Chat size at the 2026-11-16 export: 282 messages. Second brain refreshed 2026-11-19, checked 2026-11-21, updated from the 2026-11-23 snapshot, and updated again on 2026-11-29 from the original-account history bot.
 - **Role:** main coordinator. On a new account, this bot is you. Do not create a second copy. Rebuild steps: [MIGRATION.md](../../MIGRATION.md).
 
 ## Instructions / persona (saved description, verbatim)
@@ -40,9 +40,9 @@ I draft messages. Edgar presses Send. I do not send, post, email, or contact any
 
 Edgar's general assistant and coordinator. The live name is Ari. It uses voice calls, research, usage checks, and SendToAgent. dr eggbot builds new bots. This bot coordinates them. It also did the earlier Zappi L1 recovery release work. The flag NEXT_PUBLIC_L1_RECOVERY stays off in production.
 
-As of 2026-11-23 Asia/Yerevan it runs three routines, all enabled (Arman Slack watch, weekly bot-design check, daily grok-bots sync). Prompts and crons are unchanged. Memory is in [memory.md](memory.md).
+As of 2026-11-29 Asia/Yerevan, Ari still runs three routines, all enabled (Arman Slack watch, weekly bot-design check, daily grok-bots sync). Prompts and crons are unchanged. The original-account history bot paused its copies of the same three routines on 2026-11-29, so only Ari runs them. Memory is in [memory.md](memory.md).
 
-## Connectors (this bot, 2026-11-23)
+## Connectors (this bot)
 
 Names only. No tokens. Shared list: [context/connectors.md](../../context/connectors.md).
 
@@ -67,13 +67,13 @@ Not in the live catalog. Ask before connecting, one card at a time:
 
 Ask Edgar before Agent Vault or Composio. Do not connect Railway unless Edgar asks.
 
-The 2026-11-19 snapshot listed Gmail, Trello, Google Drive, Figma, Higgsfield, Firecrawl, and Vercel for this bot. They were not in the live catalog on 2026-11-23.
+The 2026-11-19 snapshot listed Gmail, Trello, Google Drive, Figma, Higgsfield, Firecrawl, and Vercel for this bot. They were not in Ari's live catalog on 2026-11-23. On 2026-11-29 those seven names were present in the original-account session catalog, along with Slack, Linear, cursor-github, cursor-origin, and X. That is not a confirmation of Ari. Zappi MCP was not listed in that session catalog; the list may be incomplete, so it is not recorded as disconnected. See [context/connectors.md](../../context/connectors.md).
 
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See [context/bots-overview.md](../../context/bots-overview.md). dr eggbot builds new bots. This bot coordinates.
 
-The 2026-11-23 roster has 22 live agent folders: Ari plus these 21 teammates.
+The 2026-11-23 Ari roster has 22 live agent folders: Ari plus these 21 teammates. That Ari list is unchanged as a confirmed Ari roster. New original-account bots from the 2026-11-29 check are listed after it.
 
 - caretrace-app
 - caretrace-explainer
@@ -97,7 +97,7 @@ The 2026-11-23 roster has 22 live agent folders: Ari plus these 21 teammates.
 - zappi-ux-judge-agent-side (renamed from zappi-ux-judge; same id)
 - zappi-ux-judge-ui-side
 
-`zappi-test-swarm` is not live. The repo folder stays. `zappi-legal` is still not in the roster and has no folder here. FAM's brief is empty. Do not invent it.
+`zappi-test-swarm` is the folder for rail tests. On 2026-11-29 a live original-account bot named Zappi Rail Test was present, with an empty brief. `zappi-legal` now has a folder, exported from the original-account brief. Also live on the original account, with empty briefs: Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA. Do not invent those briefs. FAM's brief is still empty. These original-account bots were not confirmed on Ari's account.
 
 ## Open items
 

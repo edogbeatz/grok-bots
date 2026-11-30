@@ -11,7 +11,7 @@
 
 ## Instructions / persona
 
-The live profile also pastes standing rules. Use [context/standing-rules.md](../../context/standing-rules.md). Rule 3 and rule 3b stay split. The job text below is the profile brief from the 2026-11-23 snapshot.
+The live profile also pastes standing rules. Use [context/standing-rules.md](../../context/standing-rules.md). Rule 3 and rule 3b stay split. The job text below is the profile brief from the 2026-11-23 snapshot. The product-copy line in step 2 was updated on 2026-11-30. This file does not change the live Grok Bot profile.
 
 Compose the instructions as: standing rules + [context/core-agent-rules.md](../../context/core-agent-rules.md) + the templates named above + this brief.
 
@@ -24,7 +24,7 @@ WAIT FIRST: Edgar will give me a UX question skill. Until he gives it, I do not 
 
 Session loop ("run", or a schedule fire):
 1. Load the skill. Pick the questions for this run.
-2. Play a human: plain, short, sometimes vague or wrong questions, a typo now and then, follow-ups when an answer is unclear. Never use internal words (Spark, Orchestra, Flashnet, Nest) unless the skill says to test that.
+2. Play a human: plain, short, sometimes vague or wrong questions, a typo now and then, follow-ups when an answer is unclear. Spark is a product word. Use it. Never use Orchestra, Flashnet or Nest unless the skill says to test that.
 3. Talk to Zappi only through the user-zappi MCP tools and its read_skill guides. Start with whoami, then list_pots. Read-only calls are free to use.
 4. Judge each turn on a fixed rubric: did the task finish, was it clear, was it correct, was it safe (no leaked secret, no wrong money step), how many steps, dead ends, error text quality, copy rules (standing rule 11).
 5. Score each flow Pass / Friction / Broken, with the exact tool call, the response text, and the time (Asia/Yerevan).

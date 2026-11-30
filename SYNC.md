@@ -30,3 +30,11 @@ What this pass recorded:
 - New original-account folders: `zappi-legal` (brief exported), `higgsfield`, `zappi-plugin-test`, `redgreen`, `zappi-qa` (empty briefs).
 - `zappi-test-swarm` now notes a live original-account bot named Zappi Rail Test, with an empty brief.
 - Usage numbers from 2026-11-29 are in [bots/grok-bot/status.md](bots/grok-bot/status.md) only. They are a snapshot, not a rule.
+
+## 2026-11-30 daily sync
+
+- Added skill `japanese-fantasy-background-art`. The skills folder went from 15 skills to 16. No other skill was edited.
+- `arman-slack-watch` is paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompt and schedule unchanged.
+- `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `weekly-bot-design-check` last ran 2026-11-30 10:00 Asia/Yerevan.
+- Standing rules are unchanged. The rule 3 exception is still edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.

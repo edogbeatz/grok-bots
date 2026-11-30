@@ -1,16 +1,16 @@
 # Move the main bot (Ari)
 
-## Handover (as of 2026-11-29)
+## Handover (as of 2026-11-30)
 
 The live main coordinator is Ari.
 Live id: `46fc624e-4e27-4e05-a280-f79c6e0b71fa`.
 The original-account id `9bce498a-82dd-46ba-a2a8-4c9e2248c738` stays as history.
 You are that bot when you rebuild it. Read this file first. Do not create a second coordinator.
 
-Recreate these three routines on Ari. Prompts, crons, and timezone are in [bots/grok-bot/routines.md](bots/grok-bot/routines.md). Timezone for all three is Asia/Yerevan. All three stay enabled on Ari. Prompts and crons are unchanged. On 2026-11-29 the original-account history bot paused its copies of the same three routines, because Ari already runs them. Do not pause Ari's copies because of that.
+Recreate these three routines on Ari. Prompts, crons, and timezone are in [bots/grok-bot/routines.md](bots/grok-bot/routines.md). Timezone for all three is Asia/Yerevan. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled on Ari. `arman-slack-watch` is paused. Prompts and crons are unchanged. On 2026-11-29 the original-account history bot paused its copies of the same three routines. Do not resume those history copies unless Edgar asks.
 
-1. `arman-slack-watch` — cron `0,30 9-21 * * *` — flexible, about 15 minutes. Enabled. Resumed 2026-11-23 after Slack was reconnected. Prompt and schedule unchanged.
-2. `weekly-bot-design-check` — cron `0 10 * * 1` — flexible, about 15 minutes. Enabled. First run about 09:53 Asia/Yerevan on 2026-11-23. No gate breaches. Prompt and schedule unchanged.
+1. `arman-slack-watch` — cron `0,30 9-21 * * *` — flexible, about 15 minutes. Paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompt and schedule unchanged.
+2. `weekly-bot-design-check` — cron `0 10 * * 1` — flexible, about 15 minutes. Enabled. Last run 2026-11-30 10:00 Asia/Yerevan. First run about 09:53 Asia/Yerevan on 2026-11-23. No gate breaches on that first run. Prompt and schedule unchanged.
 3. `grok-bots-daily-sync` — cron `0 22 * * *` — flexible, 15 minutes early or 30 minutes late. Enabled. Ran 2026-11-20 22:36 and 2026-11-21. On 2026-11-22 nothing meaningful had changed. Prompt and schedule unchanged.
 
 `/workspace/arman-watch/last_seen.json` exists as of 2026-11-23. Read it. Do not copy it into this repo. Do not reset it. Do not invent a new cursor.
@@ -98,17 +98,21 @@ The 2026-11-23 export added three skills. Install them word for word. Do not edi
 - `web-interface-guidelines`
 - `zappi`
 
+The 2026-11-30 daily sync added one skill. Install it word for word. The skills folder now has 16 skills. The other 15 were not edited.
+
+- `japanese-fantasy-background-art`
+
 ## 5. Create the routines
 
 Open [bots/grok-bot/routines.md](bots/grok-bot/routines.md).
 Create each routine with UpdateRoutine, action `create`.
 Use the same name, the same cron, timezone Asia/Yerevan, flexible timing, and the saved prompt word for word.
-Create all three enabled. Prompts and crons match [routines.md](bots/grok-bot/routines.md). Do not change them.
+Create `weekly-bot-design-check` and `grok-bots-daily-sync` enabled. Create `arman-slack-watch` paused. Prompts and crons match [routines.md](bots/grok-bot/routines.md). Do not change them.
 
 | Routine | Cron | Timezone | When it sends |
 |---|---|---|---|
-| `arman-slack-watch` | `0,30 9-21 * * *` | Asia/Yerevan | Enabled. Resumed 2026-11-23. Only when Arman has a new message. Flexible, about 15 minutes. Prompt and schedule unchanged. `last_seen.json` exists. Do not reset it. |
-| `weekly-bot-design-check` | `0 10 * * 1` | Asia/Yerevan | Enabled. Monday about 10:00. First run about 09:53 Asia/Yerevan on 2026-11-23. No gate breaches. Sends on a breach, a move of more than 10 points, or the first run. Prompt and schedule unchanged. |
+| `arman-slack-watch` | `0,30 9-21 * * *` | Asia/Yerevan | Paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Only when Arman has a new message. Flexible, about 15 minutes. Prompt and schedule unchanged. `last_seen.json` exists. Do not reset it. |
+| `weekly-bot-design-check` | `0 10 * * 1` | Asia/Yerevan | Enabled. Monday about 10:00. Last run 2026-11-30 10:00 Asia/Yerevan. First run about 09:53 Asia/Yerevan on 2026-11-23. No gate breaches on that first run. Sends on a breach, a move of more than 10 points, or the first run. Prompt and schedule unchanged. |
 | `grok-bots-daily-sync` | `0 22 * * *` | Asia/Yerevan | Enabled. About 22:00. Flexible, 15 minutes early or 30 minutes late. Sends only when the second brain changed. Ran 2026-11-20 22:36 and 2026-11-21. Nothing sent on 2026-11-22. May auto-merge to `main` on edogbeatz/grok-bots only, under the rule 3 exception. Prompt and schedule unchanged. |
 
 Create these folders if they are missing:
@@ -177,11 +181,12 @@ Tell Edgar the result in the core report format: Result, Changes, Proof, Risks.
 - [ ] `understand-outputs` is installed.
 - [ ] The other skill folders in [skills/](skills/) are installed, with the same text.
 - [ ] The live name is Ari. Live id `46fc624e-4e27-4e05-a280-f79c6e0b71fa` is recorded. The original id is still in the repo.
-- [ ] `arman-slack-watch` exists, enabled, cron `0,30 9-21 * * *`, Asia/Yerevan, prompt matches [routines.md](bots/grok-bot/routines.md). It resumed 2026-11-23. Prompt and schedule were not changed.
-- [ ] `weekly-bot-design-check` exists, enabled, cron `0 10 * * 1`, Asia/Yerevan, prompt matches [routines.md](bots/grok-bot/routines.md). First run about 09:53 Asia/Yerevan on 2026-11-23. No gate breaches.
+- [ ] `arman-slack-watch` exists, paused, cron `0,30 9-21 * * *`, Asia/Yerevan, prompt matches [routines.md](bots/grok-bot/routines.md). Paused by 2026-11-29. Last run 2026-11-29 21:38 Asia/Yerevan. Prompt and schedule were not changed.
+- [ ] `weekly-bot-design-check` exists, enabled, cron `0 10 * * 1`, Asia/Yerevan, prompt matches [routines.md](bots/grok-bot/routines.md). Last run 2026-11-30 10:00 Asia/Yerevan. First run about 09:53 Asia/Yerevan on 2026-11-23. No gate breaches on that first run.
 - [ ] `grok-bots-daily-sync` exists, enabled, cron `0 22 * * *`, Asia/Yerevan, prompt matches [routines.md](bots/grok-bot/routines.md). It ran 2026-11-20 22:36 and 2026-11-21. Nothing was sent on 2026-11-22.
 - [ ] `/workspace/arman-watch/last_seen.json` exists. It was read and left as it was. It was not invented and not copied into the repo.
 - [ ] `ux-writing-review`, `web-interface-guidelines`, and `zappi` are installed. `zappi-pot` was not edited.
+- [ ] `japanese-fantasy-background-art` is installed. The skills folder has 16 skills. The other 15 were not edited.
 - [ ] The Zappi `quote_send` saved send rule is loaded. The address is not in the repo.
 - [ ] `/workspace/bot-design-check/` and `/workspace/handoff/daily/` exist.
 - [ ] The connector list in section 6 was shown to Edgar. Nothing was connected with a pasted token.
@@ -200,3 +205,10 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 - Edgar's email. The snapshot had one. This repo does not store email addresses.
 - Chat history. Only the facts in [bots/grok-bot/memory.md](bots/grok-bot/memory.md).
 - The old Monday 12:00 export idea in [SYNC.md](SYNC.md). Edgar replaced it with `grok-bots-daily-sync` at 22:00 Asia/Yerevan. `weekly-bot-design-check` is a different job. It does not export the repo.
+
+## 2026-11-30 daily sync
+
+- Added `japanese-fantasy-background-art`. The skills folder went from 15 skills to 16. The other skills were not edited.
+- `arman-slack-watch` is paused. Paused by 2026-11-29. Last run 2026-11-29 21:38 Asia/Yerevan. Prompt and schedule unchanged.
+- `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `weekly-bot-design-check` last ran 2026-11-30 10:00 Asia/Yerevan.
+- The rule 3 exception is unchanged. It is edogbeatz/grok-bots only.

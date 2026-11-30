@@ -1,16 +1,18 @@
 # Routines: Ari (Grok Bot)
 
-Checked 2026-11-23, and again 2026-11-29, Asia/Yerevan. Three routines exist for the live main coordinator, Ari. All three stay enabled on Ari. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot (Ari). Copy the saved prompt word for word. Create all three enabled on Ari.
+Checked 2026-11-23, again 2026-11-29, and again 2026-11-30, Asia/Yerevan. Three routines exist for the live main coordinator, Ari. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` is paused. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot (Ari). Copy the saved prompt word for word. Create `weekly-bot-design-check` and `grok-bots-daily-sync` enabled. Create `arman-slack-watch` paused.
 
 ## Account split (2026-11-29)
 
-The original-account Grok Bot (history) also had copies of these three routines. On 2026-11-29 Edgar said: "Yes, pause all 3 of your routines." Those copies were paused, reason: replaced. Ari already runs them, so the history bot must not run them too.
+The original-account Grok Bot (history) also had copies of these three routines. On 2026-11-29 Edgar said: "Yes, pause all 3 of your routines." Those copies were paused, reason: replaced. On that day Ari already ran them, so the history bot must not run them too.
 
 Do not pause Ari's copies because of this. Do not resume the history copies unless Edgar asks. Prompts and crons were not changed.
 
+On 2026-11-30 Ari's own `arman-slack-watch` is paused. It was paused by 2026-11-29. Last run 2026-11-29 21:38 Asia/Yerevan. Prompt and schedule were not changed. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled on Ari. `weekly-bot-design-check` last ran 2026-11-30 10:00 Asia/Yerevan.
+
 ## arman-slack-watch
 
-- **State:** enabled (resumed 2026-11-23). Slack reconnected. `/workspace/arman-watch/last_seen.json` exists. Do not copy its contents. Do not reset it.
+- **State:** paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompt and schedule unchanged. Slack reconnected on 2026-11-23. `/workspace/arman-watch/last_seen.json` exists. Do not copy its contents. Do not reset it.
 - **Schedule (cron):** `0,30 9-21 * * *` (unchanged)
 - **Timezone:** Asia/Yerevan
 - **Timing:** flexible, up to 15 minutes early or late
@@ -33,6 +35,7 @@ Send results only to Edgar in this Grok Bot chat. If there is nothing new, send 
 - **Schedule (cron):** `0 10 * * 1` (unchanged)
 - **Timezone:** Asia/Yerevan
 - **Timing:** flexible, up to 15 minutes early or late
+- **Last run:** 2026-11-30 10:00 Asia/Yerevan. Prompt and schedule unchanged.
 - **First run:** completed about 09:53 Asia/Yerevan on 2026-11-23. Baseline `/workspace/bot-design-check/2026-11-23.json`. No gate breaches. The first run sent a report, as required. Prompt and cron unchanged.
 - **Delivers to:** this chat, only on the conditions in the prompt
 

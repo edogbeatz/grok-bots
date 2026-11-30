@@ -1,4 +1,11 @@
-# Status: Ari (Grok Bot) (as of 2026-11-29, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-11-30, Asia/Yerevan)
+
+## Check on 2026-11-30, Asia/Yerevan
+
+- No secrets. No email addresses. No phone numbers.
+- Skills: added `japanese-fantasy-background-art`. The skills folder now has 16 skills. The other 15 were not edited.
+- Routines: `arman-slack-watch` is paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompt and schedule unchanged. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `weekly-bot-design-check` last ran 2026-11-30 10:00 Asia/Yerevan.
+- Standing rules: no new rule. Rule 3 and rule 3b stay split. The grok-bots auto-merge exception is unchanged. It is edogbeatz/grok-bots only.
 
 ## Check on 2026-11-29, Asia/Yerevan
 
@@ -48,7 +55,7 @@ On 2026-11-21, `/workspace/arman-watch/last_seen.json` was missing. On 2026-11-2
 
 These are questions. They are not rules. Do not start the unapproved work.
 
-1. Arman watch: switch to hourly, or run on weekdays only? This is a cost question. It stays open. Until Edgar chooses, keep `0,30 9-21 * * *` on Ari. The routine is enabled on Ari as of 2026-11-23. The original-account copy is paused as of 2026-11-29.
+1. Arman watch: switch to hourly, or run on weekdays only? This is a cost question. It stays open. Until Edgar chooses, keep `0,30 9-21 * * *`. The routine is paused on Ari as of 2026-11-30 (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompt and schedule unchanged. The original-account copy is paused as of 2026-11-29.
 2. zappi-nest auto-merge exception to standing rule 3b: still unconfirmed. See the open question in [context/standing-rules.md](../../context/standing-rules.md). Until Edgar confirms it, rule 3b stands: auto-merge only into `develop` on edogbeatz/zappi.
 3. Zappi Rail Test name versus the repo folder [bots/zappi-test-swarm/](../zappi-test-swarm/). See item 11 and that folder's status.
 4. Not started. Needs Edgar's OK: a cloud agent for Linear 1-1102, 1-1103, and 1-1104. A relaunch for 1-1038 and 1-1030.

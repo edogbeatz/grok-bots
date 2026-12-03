@@ -4,6 +4,15 @@
 
 On 2026-12-03 the live roster was 28 bots. `dokkodo-daily-three-questions` was created on 2026-12-02 and canceled on 2026-12-03 at Edgar's request. It was not added.
 
+## Scheduled sync on 2026-12-03, Asia/Yerevan
+
+This pass is `grok-bots-daily-sync` from the original account. It does not replace the same-day Ari manual sync.
+
+- Skills: no change. The skills folder still has 16 skills. No skill file was edited.
+- Routines unchanged. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompts and crons unchanged.
+- Standing rules: no new rule. Rule 3 and rule 3b stay split. The grok-bots auto-merge exception is unchanged. It is edogbeatz/grok-bots only. Edgar's words, 2026-11-19: "Auto-merge the daily grok-bots update to main. Add this as a rule 3 exception for grok-bots only."
+- Original-account teammates added to the list in [bot.md](bot.md): `zappi-auth-flow-review` (reviews the Zappi auth flow; reports Result, Changes, Proof, and Risks; this pass did not export a brief), Zappi UI (empty brief), and Contra (empty brief). Folders already exist. Briefs were not invented.
+
 ## Check on 2026-11-30, Asia/Yerevan
 
 - No secrets. No email addresses. No phone numbers.

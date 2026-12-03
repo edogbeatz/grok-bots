@@ -53,3 +53,17 @@ What this pass recorded:
 - `dokkodo-daily-three-questions` was created on 2026-12-02 and canceled on 2026-12-03 at Edgar's request. It was not added.
 - Ari's routines were not changed. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers. No `~/.zappi/` file contents were copied.
+
+## 2026-12-03 scheduled sync
+
+This is the scheduled `grok-bots-daily-sync` from the original Grok Bot account. The same-day manual sync above stays as written. The rule 3 exception still applies: the pull request may auto-merge to `main` on edogbeatz/grok-bots only when checks pass, the diff has no secrets, and there are no conflicts.
+
+What this pass recorded:
+
+- Skills: no change. All 16 folders still match. No skill file was edited.
+- Routines unchanged. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompts and crons unchanged.
+- Standing rules are unchanged. The rule 3 exception is still edogbeatz/grok-bots only. Edgar's words, 2026-11-19: "Auto-merge the daily grok-bots update to main. Add this as a rule 3 exception for grok-bots only."
+- The original account has three teammate bots that were missing from the teammate list in [bots/grok-bot/bot.md](bots/grok-bot/bot.md): `zappi-auth-flow-review`, Zappi UI, and Contra. Folders for all three were already added earlier the same day from Ari's account. This pass does not add a second copy.
+- `zappi-auth-flow-review` reviews the Zappi auth flow. It reports Result, Changes, Proof, and Risks. This pass did not export a brief. The Ari brief already in the folder was left as it is.
+- Zappi UI and Contra still have empty briefs. Briefs were not invented.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.

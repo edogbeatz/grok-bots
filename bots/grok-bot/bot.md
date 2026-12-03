@@ -99,6 +99,12 @@ The 2026-11-23 Ari roster has 22 live agent folders: Ari plus these 21 teammates
 
 `zappi-test-swarm` is the folder for rail tests. On 2026-11-29 a live original-account bot named Zappi Rail Test was present, with an empty brief. `zappi-legal` now has a folder, exported from the original-account brief. Also live on the original account, with empty briefs: Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA. Do not invent those briefs. FAM's brief is still empty. These original-account bots were not confirmed on Ari's account.
 
+On 2026-12-03 the original account also had three teammates that were missing from the list above. Folders already exist from the same-day Ari sync. This pass does not add a second copy and does not invent a brief.
+
+- `zappi-auth-flow-review`: reviews the Zappi auth flow. Reports Result, Changes, Proof, and Risks. This scheduled pass did not export a brief. The Ari brief already in [bots/zappi-auth-flow-review/bot.md](../zappi-auth-flow-review/bot.md) stays. See [status.md](../zappi-auth-flow-review/status.md).
+- Zappi UI: empty brief. See [bots/zappi-ui/status.md](../zappi-ui/status.md).
+- Contra: empty brief. See [bots/contra/status.md](../contra/status.md).
+
 ## Open items
 
 See [status.md](status.md).

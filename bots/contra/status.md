@@ -10,4 +10,5 @@ Placeholder. The live profile description is empty. No brief was found. This not
 - Title: none
 - Profile mtime: 2026-12-03 11:18 Asia/Yerevan
 - Routines: none found
+- 2026-12-03 scheduled sync: also on the original account. Brief still empty. Not invented.
 - Needs Edgar: a brief

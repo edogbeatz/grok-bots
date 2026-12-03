@@ -1,0 +1,13 @@
+# Status: Contra (as of 2026-12-03, Asia/Yerevan)
+
+Placeholder. The live profile description is empty. No brief was found. This note does not invent one.
+
+- New on Ari's account. Not in edogbeatz/grok-bots main before this sync.
+- Live id: `8016bc40-a3b8-4079-ac8b-2db4a228306c`
+- serverId: `42993364`
+- Name: Contra
+- Avatar: shape `square`, color `cyan`
+- Title: none
+- Profile mtime: 2026-12-03 11:18 Asia/Yerevan
+- Routines: none found
+- Needs Edgar: a brief

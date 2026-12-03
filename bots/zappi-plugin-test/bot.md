@@ -1,17 +1,18 @@
 # Zappi Plugin Test
 
+- **Live bot id (Ari's account):** `34c9f943-8053-4243-8467-453417e47aff`
+- **Live serverId:** `31441606`
 - **Original-account local id:** `2da5c7ed-0cc9-49f3-8d65-81745166643a`
-- **serverId:** `30370743`
+- **Original-account serverId:** `30370743`
 - **Name:** Zappi Plugin Test
 - **Title:** (none)
-- **Avatar:** shape `teardrop`, color `red`
-- **Sidebar section:** not listed in live settings on 2026-11-29
-- **Seen:** 2026-11-29, Asia/Yerevan, on the original account (not confirmed on Ari's account)
-- **Profile mtime:** 2026-11-26 21:14 Asia/Yerevan
+- **Avatar:** original-account teardrop / red. Live profile on 2026-12-03: not set in the 2026-12-03 live profile.
+- **Sidebar section:** not listed in live settings on 2026-12-03 (settings.json has no `sidebarSections` key)
+- **Seen:** confirmed live on Ari's account as of 2026-12-03, Asia/Yerevan. Recreated 2026-11-29 22:23 Asia/Yerevan (profile mtime). First seen on the original account on 2026-11-29.
 - **Template:** (none)
 
 ## Brief
 
-Empty. The live profile description is empty. No brief was found on disk. Do not invent one.
+Empty. The live profile has no job brief. A 2026-11-29 wait-for-Edgar standing-rules wrapper is present (2030 characters). That wrapper only says the repo brief is empty and tells the bot not to invent a job. It is not a recovered brief. Do not invent one. Do not treat the wrapper as the missing original brief.
 
 See [status.md](status.md).

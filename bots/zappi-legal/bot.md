@@ -1,18 +1,19 @@
 # zappi-legal
 
+- **Live bot id (Ari's account):** `9d491dfb-5e06-4f53-94a0-be3dc6872eec`
+- **Live serverId:** `31441482`
 - **Original-account local id:** `69217d41-e105-4123-9187-2f228ba0850f`
-- **serverId:** `27122534`
+- **Original-account serverId:** `27122534`
 - **Name:** zappi-legal
 - **Title:** (none)
-- **Avatar:** not set in the 2026-11-29 profile
-- **Sidebar section:** not listed in live settings on 2026-11-29
-- **Seen:** 2026-11-29, Asia/Yerevan, on the original account (not confirmed on Ari's account)
-- **Profile mtime:** 2026-11-26 12:38 Asia/Yerevan on this box (this time is also the box restore time, so it may not be the creation time)
+- **Avatar:** not set in the 2026-12-03 live profile
+- **Sidebar section:** not listed in live settings on 2026-12-03 (settings.json has no `sidebarSections` key)
+- **Seen:** confirmed live on Ari's account as of 2026-12-03, Asia/Yerevan. Recreated 2026-11-29 22:23 Asia/Yerevan (profile mtime). First exported from the original account on 2026-11-29.
 - **Template:** not named in the profile. Closest match is [templates/coding-bot.md](../../templates/coding-bot.md), because the job is pull requests. Confirm with Edgar if needed.
 
 ## Instructions / persona
 
-The job text below is the live profile brief from the original account on 2026-11-29. It was not invented.
+The job text below is the live profile brief, first exported from the original account on 2026-11-29 and re-checked on Ari's account on 2026-12-03. The repo job text is still present in the live profile. It was not invented and was not rewritten.
 
 Compose the instructions as: [context/standing-rules.md](../../context/standing-rules.md) + [context/core-agent-rules.md](../../context/core-agent-rules.md) + the template Edgar confirms + this brief.
 

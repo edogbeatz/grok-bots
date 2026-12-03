@@ -1,4 +1,8 @@
-# Status: Ari (Grok Bot) (as of 2026-11-30, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-03, Asia/Yerevan)
+
+## Check on 2026-12-03, Asia/Yerevan
+
+On 2026-12-03 the live roster was 28 bots. `dokkodo-daily-three-questions` was created on 2026-12-02 and canceled on 2026-12-03 at Edgar's request. It was not added.
 
 ## Check on 2026-11-30, Asia/Yerevan
 

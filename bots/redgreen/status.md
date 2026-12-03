@@ -1,13 +1,16 @@
-# Status: RedGreen (as of 2026-11-29, Asia/Yerevan)
+# Status: RedGreen (as of 2026-12-03, Asia/Yerevan)
 
-Placeholder. The live profile description is empty. No brief was found. This note does not invent one.
+Placeholder. There is still no job brief. This note does not invent one.
 
-- Seen on the original account on 2026-11-29. Not confirmed on Ari's account.
-- Original-account local id: `a22c9bc7-7eec-4802-80a2-eaf98ad1e86d`
-- serverId: `31070480`
+- Confirmed live on Ari's account. Recreated 2026-11-29 22:23 Asia/Yerevan.
+- Live id: `c76d63a8-5d5e-4ea9-b0f2-8a5ee51b332e`
+- Live serverId: `31441671`
+- Original-account local id (kept as history): `a22c9bc7-7eec-4802-80a2-eaf98ad1e86d`
+- Original-account serverId: `31070480`
 - Name: RedGreen
-- Avatar: shape `sparkle`, color `cyan`
+- Avatar: original-account sparkle / cyan. Not set in the 2026-12-03 live profile on this box.
 - Title: none
-- Profile mtime: 2026-11-28 20:20 Asia/Yerevan
+- Live profile mtime: 2026-11-29 22:23 Asia/Yerevan
+- Live description length: 2021 characters. This is a wait-for-Edgar standing-rules wrapper only ("Waiting for Edgar's brief... Do not invent a job"). It is not a recovered original brief.
 - Routines: none found
-- Needs Edgar: a brief
+- Needs Edgar: a brief in his own words, or a decision to keep the bot out of a new-account rebuild.

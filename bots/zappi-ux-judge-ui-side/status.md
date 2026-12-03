@@ -1,3 +1,11 @@
+# Status: zappi-ux-judge-ui-side (as of 2026-12-03, Asia/Yerevan)
+
+- Not live on Ari's box as of 2026-12-03. The 2026-11-23 live id `033c1164-fc9b-42ec-8b8c-3fe7c8bb889d` (serverId `29129167`) is in `/home/box/agent-data/deleted-agents.json` with `upstream: done`. The agent folder is gone.
+- Keep this folder. The repo brief is intact (job text was 6438 characters when last live). Do not delete it and do not invent a replacement.
+- Ask Edgar before recreating.
+
+The 2026-11-23 note is kept below.
+
 # Status: zappi-ux-judge-ui-side (as of 2026-11-23, Asia/Yerevan)
 
 - Live id: `033c1164-fc9b-42ec-8b8c-3fe7c8bb889d`. New on 2026-11-23. Profile mtime 10:30.

@@ -1,13 +1,16 @@
-# Status: Zappi QA (as of 2026-11-29, Asia/Yerevan)
+# Status: Zappi QA (as of 2026-12-03, Asia/Yerevan)
 
-Placeholder. The live profile description is empty. No brief was found. This note does not invent one.
+Placeholder. There is still no job brief. This note does not invent one.
 
-- Seen on the original account on 2026-11-29. Not confirmed on Ari's account.
-- Original-account local id: `d9cc05ba-5841-47f6-9b56-5e26c865bd4c`
-- serverId: `31307141`
+- Confirmed live on Ari's account. Recreated 2026-11-29 22:23 Asia/Yerevan.
+- Live id: `6f960084-1fed-422f-b32e-782ff28dddef`
+- Live serverId: `31441569`
+- Original-account local id (kept as history): `d9cc05ba-5841-47f6-9b56-5e26c865bd4c`
+- Original-account serverId: `31307141`
 - Name: Zappi QA
-- Avatar: shape `teardrop`, color `violet`
+- Avatar: original-account teardrop / violet. Not set in the 2026-12-03 live profile on this box.
 - Title: none
-- Profile mtime: 2026-11-29 13:41 Asia/Yerevan
+- Live profile mtime: 2026-11-29 22:23 Asia/Yerevan
+- Live description length: 2021 characters. This is a wait-for-Edgar standing-rules wrapper only ("Waiting for Edgar's brief... Do not invent a job"). It is not a recovered original brief.
 - Routines: none found
-- Needs Edgar: a brief
+- Needs Edgar: a brief in his own words, or a decision to keep the bot out of a new-account rebuild.

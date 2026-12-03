@@ -202,6 +202,7 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 - FAM. The profile description is empty. Do not invent a brief. See [bots/fam/](bots/fam/).
 - The five folders added 2026-11-23 (`fam`, `zappi-daily-security`, `zappi-plugin-watch`, `zappi-ux-judge-agent-side`, `zappi-ux-judge-ui-side`). Their schedules are unconfirmed. Rebuild them from [BOOTSTRAP.md](BOOTSTRAP.md) after this file. Do not create the judge routines until Edgar's skill and one on-demand run are done.
 - The original-account folders added 2026-11-29 (`higgsfield`, `zappi-plugin-test`, `redgreen`, `zappi-qa`) have empty briefs. Do not invent briefs. Skip them until Edgar supplies a brief.
+- The original-account bots named on 2026-12-03 (`zappi-auth-flow-review`, Zappi UI, Contra) already have folders from the same-day Ari sync. `zappi-auth-flow-review` reviews the Zappi auth flow and reports Result, Changes, Proof, and Risks. This pass did not export a brief. Zappi UI and Contra have empty briefs. Do not invent briefs.
 - Edgar's email. The snapshot had one. This repo does not store email addresses.
 - Chat history. Only the facts in [bots/grok-bot/memory.md](bots/grok-bot/memory.md).
 - The old Monday 12:00 export idea in [SYNC.md](SYNC.md). Edgar replaced it with `grok-bots-daily-sync` at 22:00 Asia/Yerevan. `weekly-bot-design-check` is a different job. It does not export the repo.
@@ -212,3 +213,10 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 - `arman-slack-watch` is paused. Paused by 2026-11-29. Last run 2026-11-29 21:38 Asia/Yerevan. Prompt and schedule unchanged.
 - `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `weekly-bot-design-check` last ran 2026-11-30 10:00 Asia/Yerevan.
 - The rule 3 exception is unchanged. It is edogbeatz/grok-bots only.
+
+## 2026-12-03 scheduled sync
+
+- Skills: no change. The skills folder still has 16 skills. No skill file was edited.
+- `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused. Prompts and crons unchanged.
+- The rule 3 exception is unchanged. It is edogbeatz/grok-bots only.
+- The original account has `zappi-auth-flow-review`, Zappi UI, and Contra. They are now in the teammate list in [bots/grok-bot/bot.md](bots/grok-bot/bot.md). Folders already existed. `zappi-auth-flow-review` reviews the Zappi auth flow and reports Result, Changes, Proof, and Risks. This pass did not export a brief. Zappi UI and Contra have empty briefs.

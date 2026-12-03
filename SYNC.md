@@ -38,3 +38,18 @@ What this pass recorded:
 - `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `weekly-bot-design-check` last ran 2026-11-30 10:00 Asia/Yerevan.
 - Standing rules are unchanged. The rule 3 exception is still edogbeatz/grok-bots only.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
+
+## 2026-12-03 manual sync
+
+This was a manual sync from Ari's account, not a scheduled `grok-bots-daily-sync` run. The rule 3 exception still applies: the pull request may auto-merge to `main` on edogbeatz/grok-bots only when checks pass, the diff has no secrets, and there are no conflicts.
+
+What this pass recorded:
+
+- Skills: no change. All 16 folders still match `main`. No skill file was edited.
+- Live bots on Ari's box: 28. Repo folders after this sync: 31.
+- New folders: `zappi-auth-flow-review` (full brief, on-demand only), `contra` (empty brief), `zappi-ui` (empty brief). Briefs were not invented.
+- Confirmed on Ari's account, with new live ids: `zappi-legal` (job text kept byte-for-byte), Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA. The four empty briefs stay empty. Their live descriptions are wait-for-Edgar wrappers only.
+- Not live on this box. Folders and briefs kept: `zappi-daily-security`, `zappi-ux-judge-ui-side`, and `zappi-test-swarm`. `zappi-test-swarm` also records deleted recreate `68bb58cd-cce8-4212-8365-eadc7339d6b2` (serverId `31441537`).
+- `dokkodo-daily-three-questions` was created on 2026-12-02 and canceled on 2026-12-03 at Edgar's request. It was not added.
+- Ari's routines were not changed. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers. No `~/.zappi/` file contents were copied.

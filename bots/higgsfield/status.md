@@ -1,13 +1,16 @@
-# Status: Higgsfield (as of 2026-11-29, Asia/Yerevan)
+# Status: Higgsfield (as of 2026-12-03, Asia/Yerevan)
 
-Placeholder. The live profile description is empty. No brief was found. This note does not invent one.
+Placeholder. There is still no job brief. This note does not invent one.
 
-- Seen on the original account on 2026-11-29. Not confirmed on Ari's account.
-- Original-account local id: `063556f9-f32c-47a7-b9eb-c5d217014051`
-- serverId: `30244296`
+- Confirmed live on Ari's account. Recreated 2026-11-29 22:23 Asia/Yerevan.
+- Live id: `a974740b-f15c-43a9-90e5-c68e1b709826`
+- Live serverId: `31441642`
+- Original-account local id (kept as history): `063556f9-f32c-47a7-b9eb-c5d217014051`
+- Original-account serverId: `30244296`
 - Name: Higgsfield
-- Avatar: shape `heart`, color `gray`
+- Avatar: original-account heart / gray. Not set in the 2026-12-03 live profile on this box.
 - Title: none
-- Profile mtime: 2026-11-26 12:38 Asia/Yerevan on this box (this time is also the box restore time, so it may not be the creation time)
+- Live profile mtime: 2026-11-29 22:23 Asia/Yerevan
+- Live description length: 1750 characters. This is a wait-for-Edgar standing-rules wrapper only ("Waiting for Edgar's brief... Do not invent a job"). It is not a recovered original brief.
 - Routines: none found
-- Needs Edgar: a brief
+- Needs Edgar: a brief in his own words, or a decision to keep the bot out of a new-account rebuild.

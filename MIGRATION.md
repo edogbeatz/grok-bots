@@ -102,6 +102,10 @@ The 2026-11-30 daily sync added one skill. Install it word for word. The skills 
 
 - `japanese-fantasy-background-art`
 
+The 2026-12-04 daily sync added one skill. Install it word for word. The skills folder now has 17 skills. The other 16 were not edited.
+
+- `zappi-motion-system`
+
 ## 5. Create the routines
 
 Open [bots/grok-bot/routines.md](bots/grok-bot/routines.md).
@@ -186,7 +190,7 @@ Tell Edgar the result in the core report format: Result, Changes, Proof, Risks.
 - [ ] `grok-bots-daily-sync` exists, enabled, cron `0 22 * * *`, Asia/Yerevan, prompt matches [routines.md](bots/grok-bot/routines.md). It ran 2026-11-20 22:36 and 2026-11-21. Nothing was sent on 2026-11-22.
 - [ ] `/workspace/arman-watch/last_seen.json` exists. It was read and left as it was. It was not invented and not copied into the repo.
 - [ ] `ux-writing-review`, `web-interface-guidelines`, and `zappi` are installed. `zappi-pot` was not edited.
-- [ ] `japanese-fantasy-background-art` is installed. The skills folder has 16 skills. The other 15 were not edited.
+- [ ] `japanese-fantasy-background-art` and `zappi-motion-system` are installed. The skills folder has 17 skills. The other 16 were not edited.
 - [ ] The Zappi `quote_send` saved send rule is loaded. The address is not in the repo.
 - [ ] `/workspace/bot-design-check/` and `/workspace/handoff/daily/` exist.
 - [ ] The connector list in section 6 was shown to Edgar. Nothing was connected with a pasted token.
@@ -220,3 +224,7 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 - `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused. Prompts and crons unchanged.
 - The rule 3 exception is unchanged. It is edogbeatz/grok-bots only.
 - The original account has `zappi-auth-flow-review`, Zappi UI, and Contra. They are now in the teammate list in [bots/grok-bot/bot.md](bots/grok-bot/bot.md). Folders already existed. `zappi-auth-flow-review` reviews the Zappi auth flow and reports Result, Changes, Proof, and Risks. This pass did not export a brief. Zappi UI and Contra have empty briefs.
+
+## 2026-12-04 daily sync
+
+- Added `zappi-motion-system`. The skills folder now has 17 skills, including `japanese-fantasy-background-art`.

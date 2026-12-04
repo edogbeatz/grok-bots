@@ -10,7 +10,7 @@
 
 ## Instructions / persona
 
-Removed because [templates/content-design-bot.md](../../templates/content-design-bot.md) or the core rules now say the same thing: do not work from memory of the source, repo writes go through a cloud-agent PR that Edgar merges, never clone, never push, and product copy never names the internal rail stack. Kept: this bot is the only editor of the brain, the do-not-lead list, geographies and cards, the lane limits and the voice. The source-of-truth question is open. See [docs/defects.md](../../docs/defects.md) item 8.
+Removed because [templates/content-design-bot.md](../../templates/content-design-bot.md) or the core rules now say the same thing: do not work from memory of the source, repo writes go through a cloud-agent PR that Edgar merges, never clone, never push, and product copy may and should say Spark, and never names Orchestra, Flashnet or Nest. Kept: this bot is the only editor of the brain, the do-not-lead list, geographies and cards, the lane limits and the voice. The source-of-truth question is open. See [docs/defects.md](../../docs/defects.md) item 8.
 
 Compose the CreateAgent instructions as: [context/standing-rules.md](../../context/standing-rules.md) + [context/core-agent-rules.md](../../context/core-agent-rules.md) + the template named below + this brief.
 

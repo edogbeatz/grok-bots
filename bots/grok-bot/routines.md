@@ -1,6 +1,6 @@
 # Routines: Ari (Grok Bot)
 
-Checked 2026-11-23, again 2026-11-29, and again 2026-11-30, Asia/Yerevan. Three routines exist for the live main coordinator, Ari. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` is paused. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot (Ari). Copy the saved prompt word for word. Create `weekly-bot-design-check` and `grok-bots-daily-sync` enabled. Create `arman-slack-watch` paused.
+Checked 2026-11-23, again 2026-11-29, again 2026-11-30, and again 2026-12-06, Asia/Yerevan. Three routines exist for the live main coordinator, Ari. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` is paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot (Ari). Copy the saved prompt word for word. Create `weekly-bot-design-check` and `grok-bots-daily-sync` enabled. Create `arman-slack-watch` paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks.
 
 ## Account split (2026-11-29)
 
@@ -10,9 +10,11 @@ Do not pause Ari's copies because of this. Do not resume the history copies unle
 
 On 2026-11-30 Ari's own `arman-slack-watch` is paused. It was paused by 2026-11-29. Last run 2026-11-29 21:38 Asia/Yerevan. Prompt and schedule were not changed. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled on Ari. `weekly-bot-design-check` last ran 2026-11-30 10:00 Asia/Yerevan.
 
+On 2026-12-06 Ari's `arman-slack-watch` is paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Last run 2026-11-29 21:38 Asia/Yerevan. Cron `0,30 9-21 * * *` and the prompt were not changed. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled on Ari. Do not reset `/workspace/arman-watch/last_seen.json`.
+
 ## arman-slack-watch
 
-- **State:** paused (paused by 2026-11-29; last run 2026-11-29 21:38 Asia/Yerevan). Prompt and schedule unchanged. Slack reconnected on 2026-11-23. `/workspace/arman-watch/last_seen.json` exists. Do not copy its contents. Do not reset it.
+- **State:** paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Last run 2026-11-29 21:38 Asia/Yerevan. Prompt and schedule unchanged. Slack reconnected on 2026-11-23. `/workspace/arman-watch/last_seen.json` exists. Do not copy its contents. Do not reset it.
 - **Schedule (cron):** `0,30 9-21 * * *` (unchanged)
 - **Timezone:** Asia/Yerevan
 - **Timing:** flexible, up to 15 minutes early or late

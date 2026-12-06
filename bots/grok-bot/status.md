@@ -1,4 +1,11 @@
-# Status: Ari (Grok Bot) (as of 2026-12-03, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-06, Asia/Yerevan)
+
+## Check on 2026-12-06, Asia/Yerevan
+
+- `arman-slack-watch` is paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Last run 2026-11-29 21:38 Asia/Yerevan. Cron `0,30 9-21 * * *` and the prompt are unchanged.
+- `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled.
+- `/workspace/arman-watch/last_seen.json` was not reset.
+- Standing rules: no new rule. Rule 3 and rule 3b stay split. The grok-bots auto-merge exception is unchanged. It is edogbeatz/grok-bots only.
 
 ## Check on 2026-12-03, Asia/Yerevan
 
@@ -27,8 +34,8 @@ This check was made from the original-account history bot, after Edgar asked: "c
 - No secrets. No email addresses. No phone numbers. Arman's later DMs were not copied into this repo.
 - Skills: all 15 custom skill folders still match the live workflows byte for byte. No skill was added or edited.
 - Standing rules: no new rule. Rule 3 and rule 3b stay split. The grok-bots auto-merge exception is unchanged.
-- Ari remains the live main coordinator, id `46fc624e-4e27-4e05-a280-f79c6e0b71fa`. This folder stays `bots/grok-bot/`. Recreate Ari's three routines enabled.
-- The original-account history bot paused its copies of `arman-slack-watch`, `weekly-bot-design-check`, and `grok-bots-daily-sync` on 2026-11-29. Edgar's words: "Yes, pause all 3 of your routines." Reason: replaced. Ari already runs them. Do not pause Ari's copies because of this.
+- Ari remains the live main coordinator, id `46fc624e-4e27-4e05-a280-f79c6e0b71fa`. This folder stays `bots/grok-bot/`. Recreate `weekly-bot-design-check` and `grok-bots-daily-sync` enabled. Recreate `arman-slack-watch` paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks.
+- The original-account history bot paused its copies of `arman-slack-watch`, `weekly-bot-design-check`, and `grok-bots-daily-sync` on 2026-11-29. Edgar's words: "Yes, pause all 3 of your routines." Reason: replaced. On that day Ari still ran them. Do not pause Ari's other two routines because of this. Ari's `arman-slack-watch` is paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks.
 - This box's live agents belong to the original account. Ari's 2026-11-23 roster (FAM, the two UX judges, zappi-plugin-watch, Zappi daily security) was not on this box. Those folders stay. They were not deleted.
 - New or newly exported on the original account, not confirmed on Ari's account:
   - `zappi-legal` (brief exported). See [bots/zappi-legal/](../zappi-legal/).
@@ -44,8 +51,8 @@ This check was made from the original-account history bot, after Edgar asked: "c
 - Checked 2026-11-23. No secrets. No email addresses. No phone numbers.
 - Live name: Ari. Live id: `46fc624e-4e27-4e05-a280-f79c6e0b71fa`. Original-account id `9bce498a-82dd-46ba-a2a8-4c9e2248c738` stays as history. This folder stays `bots/grok-bot/`.
 - The main-bot move is done. Rebuild steps remain in [MIGRATION.md](../../MIGRATION.md).
-- Routines: 3 exist, 3 enabled, 0 paused. Prompts and crons are unchanged. See [routines.md](routines.md).
-- `arman-slack-watch` is enabled. It resumed on 2026-11-23 after Slack was reconnected. `/workspace/arman-watch/last_seen.json` exists. Do not paste its contents. Do not reset it. DM `D0CFX3D2TEZ` and #bots `C0CKZUSP03S` may stay in this repo. Cron stays `0,30 9-21 * * *`, Asia/Yerevan.
+- Routines on this 2026-11-23 check: 3 exist, 3 enabled, 0 paused. Prompts and crons are unchanged. See [routines.md](routines.md).
+- On this 2026-11-23 check, `arman-slack-watch` was enabled. It resumed on 2026-11-23 after Slack was reconnected. It is paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Last run 2026-11-29 21:38 Asia/Yerevan. `/workspace/arman-watch/last_seen.json` exists. Do not paste its contents. Do not reset it. DM `D0CFX3D2TEZ` and #bots `C0CKZUSP03S` may stay in this repo. Cron stays `0,30 9-21 * * *`, Asia/Yerevan. Prompt unchanged.
 - `weekly-bot-design-check` is enabled. First run completed about 09:53 Asia/Yerevan on 2026-11-23. Baseline: `/workspace/bot-design-check/2026-11-23.json`. No gate breaches. The first run sent a report, as required.
 - `grok-bots-daily-sync` is enabled. It ran 2026-11-20 22:36 and 2026-11-21. On 2026-11-22 nothing meaningful had changed, so it sent nothing. The 2026-11-23 pass is a manual mid-day snapshot.
 - Skills: the twelve skills already on main stay, including `zappi-pot` (not edited; 24666 bytes, sha256 `1726bc747b274998320351187ca9659fc647c891245a9f64cbe321a84050cc73`). Added 2026-11-23: `ux-writing-review`, `web-interface-guidelines`, `zappi`.

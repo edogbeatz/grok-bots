@@ -67,3 +67,24 @@ What this pass recorded:
 - `zappi-auth-flow-review` reviews the Zappi auth flow. It reports Result, Changes, Proof, and Risks. This pass did not export a brief. The Ari brief already in the folder was left as it is.
 - Zappi UI and Contra still have empty briefs. Briefs were not invented.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
+
+## 2026-12-04 daily sync
+
+This is the scheduled `grok-bots-daily-sync` from Ari's account. The rule 3 exception still applies: the pull request may auto-merge to `main` on edogbeatz/grok-bots only when checks pass, the diff has no secrets, and there are no conflicts.
+
+- Added skill `zappi-motion-system`. The skills folder went from 16 skills to 17. The other 16 were not edited.
+- Routines unchanged. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+
+## 2026-12-07 manual full sync
+
+A manual sync at Edgar's request ("push the grokbot to github dont miss briefings and info"). It is not a scheduled run. The rule 3 exception applies as above. It builds on `main` at `e2ef5da` (PR #14, the bot wiki notes). Earlier manual syncs in this period were PRs #10 to #13.
+
+What this pass recorded:
+
+- Skills: 17 folders on `main`. No skill file was edited. The stale "16 skills" text in `BOOTSTRAP.md` and `bots/grok-bot/skills.md` was fixed. Older dated lines that say 16 are history and stay.
+- Briefs: Edgar's first real requests are now recorded in `bot.md` for Zappi UI, Zappi QA, Contra, and FAM, quoted and dated. They are not confirmed briefs. RedGreen and zappi-explainer-animation got an observed-use note and a dated correction. Higgsfield and Zappi Plugin Test still have no instruction from Edgar.
+- Ari: memory and routines got the 2026-12-03 and 2026-12-04 syncs, PRs #10 to #14, and the pending usage-review suggestions. The suggestions are not a rule.
+- New wiki notes: scrubbed UX eval digest and a spec summary for `zappi-ux-judge-agent-side`, a test-loop checklist and log digest for `zappi-qa`, a discovery note for `zappi-test-swarm`, and an index for `zappi-researcher`. Pot names, ids, and balances were removed.
+- Left out on purpose: screenshots, raw test logs and vendor dumps, browser profiles, secrets folders, and large raw research files.
+- Secret scan: no secrets, tokens, email addresses, phone numbers, pot ids, or balances.

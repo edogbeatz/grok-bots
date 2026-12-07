@@ -53,3 +53,5 @@ Skipped again: `.library-fingerprint`. It is a hash list, not a skill.
 Checked 2026-11-29, Asia/Yerevan. All 15 skill folders in [skills/](../../skills/) still match `/home/box/agent-data/workflows/` byte for byte. No custom skill was added or edited. `.library-fingerprint` was skipped again. It is a hash list, not a skill.
 
 Added 2026-11-30: `japanese-fantasy-background-art`. The skills folder now has 16 skills. The other 15 were not edited. `.library-fingerprint` was skipped again. It is a hash list, not a skill.
+
+Added 2026-12-04: `zappi-motion-system`. The skills folder now has 17 skills. The other 16 were not edited. The 2026-11-30 line above ("16 skills") was true on that day and is kept as history.

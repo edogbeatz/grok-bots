@@ -74,6 +74,15 @@ Watch cursors live in `/workspace/arman-watch/last_seen.json` on the box. The fi
 - 13:13 Arman DM: send error "Flashnet quote missing a bitcoin amount out." Cause found: zappi-nest `quoteSparkUsdbToBtc` read `amountOut`. The vendor docs name the field `estimatedOut`. Fixed on zappi-nest `develop` by PR 317, merged 14:45. The code now uses `readQuoteDestinationAmount`. A Slack reply draft to Arman was made. That draft is out of date. Discard it.
 - 15:42 and 16:34 Arman DM: "Bitcoin deposits could not be read" (`CHAIN_UNAVAILABLE`). zappi-nest `static-btc-utxos` returns 502. Public blockstream.info returns 429 (700 requests an hour per IP). Web PR 652 (reuse Bitcoin deposit reads when Blockstream is limited) merged 16:24. The likely real fix is `BITCOIN_ESPLORA_URL` on dev Railway, set by Edgar or Arman to a keyed explorer. Not verified live.
 
+## 2026-12-07 additions (recorded by Ari, Asia/Yerevan)
+
+- Manual syncs after 2026-12-03, each at Edgar's request, were merged into `main` as pull requests #10 to #14: #10 `ff02ade`, #11 `90fef2e`, #12 `ec8023e` (17 skills), #13 `7f0d0f1`, #14 `e2ef5da`. #14 added the bot wiki notes. This later full-sync pull request builds on `e2ef5da`.
+- The scheduled `grok-bots-daily-sync` ran on 2026-12-03 and on 2026-12-04. The 2026-12-04 run added the skill `zappi-motion-system`. The skills folder has 17 skills.
+- Tracked task ARI-5 waits on Edgar: the RedGreen brief, the deleted bots, and the six Projects. ARI-7 (daily sync merge) is done.
+- Briefs that wait for Edgar's own text: Higgsfield and Zappi Plugin Test (no instruction found at all), RedGreen (observed use only), Zappi UI, Zappi QA, Contra, FAM (first requests recorded in each `bot.md`, not confirmed as briefs).
+- Usage review, 2026-12-07. Suggestions, no reply from Edgar yet, none applied. This is not a rule. Do not apply without Edgar's yes: move the daily Zappi plugin review to weekdays; move the rail incident check to weekday daytime; move `grok-bots-daily-sync` to weekdays.
+- The Dokkodo walk continues in chat. The next step is Precept 1 when Edgar is ready.
+
 ## Not a memory fact
 
 Open questions stay in [status.md](status.md). Do not save them as rules.

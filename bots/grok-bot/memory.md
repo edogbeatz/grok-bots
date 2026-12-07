@@ -9,13 +9,15 @@ The 2026-11-16 export had no memory block. These facts replace that empty note. 
 ## Profile
 
 - Edgar Yan. GitHub edogbeatz. Lives in Yerevan, Armenia. Timezone Asia/Yerevan (UTC+4). Report times in Yerevan time and name the zone.
-- Married, with a newborn. A move, visa, or residency plan must cover Edgar, his wife, and the baby.
+- Married, with a daughter born in Argentina (newborn as of November 2026). A move, visa, or residency plan must cover Edgar, his wife, and the baby.
 - Not a native English speaker. Write at about 80% ASD-STE100: short sentences, one idea each, common words, active voice. Lead with the result.
 - Slack display name Edog. Slack user id U0CG0CXMUR4. This repo does not store his email address.
 - github.com/edogbeatz/grok-bots is the source of truth for the bot system. No logins, keys, or connected accounts go in it.
 - (2026-11-22) Edgar works on Zappi Money (zappi.money) and builds bots for it, including marketing content and UX evaluation.
 - (2026-11-23) Edgar approved this bot using its own grokbot.com address for sign-ups, including a Zappi staging (dev.zappi.money) test account. Do not store the address.
 - (2026-11-19, recorded here 2026-11-23) Edgar has a tertiary degree from Da Vinci College in Argentina (most likely Escuela Da Vinci, Buenos Aires, a recognised non-university institute), finished within the last 10 years. Exact title, level, and graduation date are not known. He is also on the MIT executive education track (non-degree).
+- (2026-11-23) Edgar is an Armenian citizen.
+- (2026-12-01) Edgar's Zappi username is @edgar. This repo does not store the account email.
 
 ## Behavior rules
 
@@ -56,6 +58,8 @@ The 2026-11-16 export had no memory block. These facts replace that empty note. 
 - Zappi next steps, reported by the Zappi bot on 2026-11-19: retest Linear 1-1142 (fix PR 629) on dev. Blockers named: GitHub Actions billing, `LIGHTNING_ADDRESS_DOMAIN` unset on dev Railway, and 1-985 blocks 1-1132. Items the snapshot calls Edgar's decisions: 1-1135, 1-1137, 1-1136, quote lifetime, and closing zappi-nest PR #298. The Zappi bot wants 1-985, 1-1027, and 1-1125 next.
 - Real-estate-with-AI-agents research, 2026-11-19: Armenia means sell an AI assistant to Yerevan agencies, with no portal scraping. Other markets: start with Italy (agency subscriptions like Gate-away). Spain and Portugal are medium. Dubai and Japan are high. The snapshot does not include source links for this paragraph. Treat the market ranks as UNVERIFIED until a dated source is opened.
 - Merges on 2026-11-19: zappi-nest `develop` PRs 315 and 317-325. Zappi web `develop` PRs 642-653 and 655.
+- Dokkōdō walk, started 2026-12-02: Edgar asked the bot to walk Miyamoto Musashi's 21 precepts (Dokkōdō, The Path of Aloneness) together in the main chat, one precept at a time, beginning with Precept 1 when he is ready. On the same day a daily three-questions routine at 9:00 PM Asia/Yerevan was created, then canceled after research showed those questions are not part of Dokkōdō; Edgar said to cancel the routine but keep the Dokkōdō walk.
+- (2026-12-06) The skills folder on `main` has 17 skills, including `zappi-motion-system` (added in PR #12). The live teammate roster also includes `zappi-auth-flow-review`, `Contra`, and `Zappi UI` (added in PR #10).
 
 ## Infra
 

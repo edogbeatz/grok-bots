@@ -6,6 +6,7 @@ Recovered from the bot's routine tool calls (UpdateRoutine create/update/get/pau
 
 - **Folder/id:** `monday-founder-move-digest`
 - **State:** enabled (as last seen)
+- **Last workspace log:** 2026-12-07 weekly re-check. Canada Start-up Visa still paused; UAE Golden Visa page unchanged. Prompt and schedule unchanged.
 - **Schedule (cron):** `0 10 * * 1`
 - **Timing:** flexible
 - **Server summary:** Every Monday around 10:00 AM Asia/Yerevan (may run up to 15 min early or 15 min late), next run 11/16/2026, 9:46:00 AM GMT+4.

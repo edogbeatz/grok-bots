@@ -32,3 +32,9 @@ _(memory block was truncated in the middle by the transcript reader; remaining f
 - (journal) 2026-11-15: first full research pass done and grok bot's baseline page merged into /workspace/founder-move/tracker.md; the top route is the uae golden visa via hub71 incubator, canada's federal start-up visa has been paused since 30 jun 2026, and edgar's nationality, degree and funds are still unknown.
 - (profile) Edgar has a university degree from Argentina (graduation year not yet given) and is on the MIT executive education track.
 - (profile) Edgar finished his Argentina degree within the last 10 years (exact year not given).
+
+## Added 2026-12-07 (from the box tracker and weekly log)
+
+These notes come from `/workspace/founder-move/tracker.md` and `/workspace/founder-move/log.md` on the box. The full tracker and log are in [wiki/tracker.md](wiki/tracker.md) and [wiki/log.md](wiki/log.md).
+
+- Weekly re-checks on 2026-11-23, 2026-11-30, and 2026-12-07 (Asia/Yerevan): Canada Start-up Visa is still paused (closed to new applicants; valid 2025 commitment certificates had a 2026-06-30 deadline). UAE Golden Visa entrepreneur route is still listed as 5 years, and the page still says the holder can sponsor a spouse and children. Investors, free zones, and Canadian provincial streams were still not researched (UNVERIFIED). Official sources opened: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html and https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa.

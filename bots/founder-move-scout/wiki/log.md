@@ -1,0 +1,3 @@
+2026-11-23: first baseline. Canada SUV paused (deadline 2026-06-30 passed for new). UAE Golden Visa entrepreneur route confirmed; family sponsorship stated. Investors not researched yet.
+2026-11-30: weekly re-check. Canada SUV still Paused (same text). UAE Golden Visa page unchanged (page dated 28 Jul 2026; entrepreneur 5y, family sponsorship stated). No new openings or deadlines. Investors, free zones, provincial streams still not researched (UNVERIFIED).
+2026-12-07: weekly re-check. Canada SUV still Paused (same text). UAE Golden Visa page unchanged (entrepreneur 5y, family sponsorship stated). No changes, no deadlines. Investors, free zones, provincial streams still not researched (UNVERIFIED).

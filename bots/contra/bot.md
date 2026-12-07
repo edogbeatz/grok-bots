@@ -14,3 +14,13 @@
 Empty. The live profile description is empty. No brief was found on disk. Do not invent one.
 
 See [status.md](status.md).
+
+## What Edgar actually asked (from chat)
+
+Added 2026-12-07 (Asia/Yerevan). This is not a saved brief. Source: the Contra chat. The chat has 42 messages as of 2026-12-07.
+
+- 2026-12-03 11:21 AM Asia/Yerevan, Edgar (t0u): "help me with this https://contra.com/features/mcp"
+- The bot found that Contra has a hosted MCP server that uses OAuth sign-in. Edgar answered "Yes, add the Contra MCP server" on the card. The server was added and Edgar signed in.
+- 2026-12-03 4:22 PM Asia/Yerevan, Edgar (t1u): "what can you do". The bot listed what the Contra tools cover: hire and manage jobs, find work, proposals and projects, invoices and payments, profile and offerings, messages. Anything that sends a message, changes the account, or moves money shows a preview first.
+
+So the job in practice is: work with Edgar's Contra account through the Contra MCP tools. Still unknown: sources of truth, lane limits, schedule. Standing rules apply. Do not send, apply, pay, or sign up unless Edgar says yes in his own words.

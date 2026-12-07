@@ -16,3 +16,5 @@
 Empty. The live profile has no job brief. A 2026-11-29 wait-for-Edgar standing-rules wrapper is present (1750 characters). That wrapper only says the repo brief is empty and tells the bot not to invent a job. It is not a recovered brief. Do not invent one. Do not treat the wrapper as the missing original brief.
 
 See [status.md](status.md).
+
+Update 2026-12-07 (Asia/Yerevan): the brief is still empty. No instruction from Edgar was found in the Higgsfield chat as of 2026-12-07 (5 messages: the first-run hello and the bot's request for a brief). Do not invent a job.

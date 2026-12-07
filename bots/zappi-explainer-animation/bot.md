@@ -23,3 +23,15 @@ Inferred from its only message (2026-10-21): helps make Zappi's explainer animat
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See `../../context/bots-overview.md` for the roster. dr eggbot builds new bots; Grok Bot (main) coordinates.
+
+## Correction, 2026-12-07 (Asia/Yerevan)
+
+The lines above say "Chat size at export: 1 messages" and "Never actually used yet". They were true on 2026-10-21. They are not true now. The live bot has about 284 messages as of 2026-12-07. The brief is still unconfirmed. Do not invent it. Observed use, from the bot's chat:
+
+- Zappi showcase film work: script, beats and a fixed-stage animation plan for a short Zappi film (see [wiki/showcase-film.md](wiki/showcase-film.md) and the `zappi-motion-system` skill).
+- A Stacker News post draft for Zappi (tracked task ZEA-7), 2026-12-07. Edgar publishes. The bot only drafts. Edgar's words that day, in short:
+  - 11:35 AM Asia/Yerevan (t24u): he wants to post on Stacker News and asked the bot to get facts from the Zappi bot.
+  - 12:07 PM (t26u): "so i want to show a usecase of a pt that we can use for example to automate stacker news comments etc for example if its ethical".
+  - 3:33 PM (t29u): "I don't think this swap between Bitcoin and dollar with the quote upfront is a good selling point. Just swap between Bitcoin and dollars".
+  - 3:57 PM (t30u): "we also have spending limit for agent wallets".
+- Product copy rule applies: the public post must not name Spark, Orchestra, Flashnet or Nest. The Zappi bot flagged this on 2026-12-07 and asked Edgar to decide.

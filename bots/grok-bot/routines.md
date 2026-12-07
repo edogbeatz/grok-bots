@@ -68,3 +68,11 @@ Daily sync of my "second brain" into github.com/edogbeatz/grok-bots, so Edgar ca
 5. After a merge, tell Edgar in one short line what changed, with the PR link.
 Never merge any other PR, repo or branch. Never force-push. Never edit Linear, deploy, or contact anyone.
 ````
+
+## Run log additions (2026-12-07, Asia/Yerevan)
+
+- `weekly-bot-design-check` ran on 2026-12-07 at about 10:01. Result: no teammate transcripts readable, no gate breaches. Prompt and cron unchanged.
+- `grok-bots-daily-sync` also ran as a scheduled sync on 2026-12-03 and 2026-12-04. The 2026-12-04 run added the skill `zappi-motion-system`. Manual syncs at Edgar's request were merged as pull requests #10 to #14 (#14 is `e2ef5da`). Prompt and cron unchanged.
+- `arman-slack-watch` stays paused. Do not reset `/workspace/arman-watch/last_seen.json`.
+- Usage-review suggestions, pending and not applied (Edgar has not answered): move `grok-bots-daily-sync` to weekdays. The same review also suggested weekday timing for the Zappi plugin review and the rail incident check, which belong to other bots.
+- The `dokkodo-daily-three-questions` routine was created on 2026-12-02 and deleted on 2026-12-03. It is not an active routine.

@@ -10,7 +10,7 @@
 
 ## Instructions / persona
 
-Removed because [templates/content-design-bot.md](../../templates/content-design-bot.md) now says the same thing: do not invent specs, pricing, licenses, custody status, yields, quotes or results, and product copy never names the internal rail stack. Kept: the brain path, the do-not-lead-with list, the lane limits and the voice. The source-of-truth question is open. See [docs/defects.md](../../docs/defects.md) item 8.
+Removed because [templates/content-design-bot.md](../../templates/content-design-bot.md) now says the same thing: do not invent specs, pricing, licenses, custody status, yields, quotes or results, and product copy may and should say Spark, and never names Orchestra, Flashnet or Nest. Kept: the brain path, the do-not-lead-with list, the lane limits and the voice. The source-of-truth question is open. See [docs/defects.md](../../docs/defects.md) item 8.
 
 Compose the CreateAgent instructions as: [context/standing-rules.md](../../context/standing-rules.md) + [context/core-agent-rules.md](../../context/core-agent-rules.md) + the template named below + this brief.
 

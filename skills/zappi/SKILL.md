@@ -13,5 +13,5 @@ Call the Zappi server tool `read_skill` with `zappi-mcp`, then follow that playb
 
 - Pairing and every send approval happen on zappi.money in the user's own browser (passkey or passphrase there). Show the link and wait.
 - Never ask for or show a passphrase, passkey, recovery phrase, key, or any `zpc_`, `mcp_`, or `mcpr_` value.
-- Never invent an amount, a destination, or a network. When a tool returns the network id `spark`, label it Zappi.
+- Never invent an amount, a destination, or a network. When a tool returns the network id `spark`, label it Spark.
 - Never retry a send whose result is unclear.

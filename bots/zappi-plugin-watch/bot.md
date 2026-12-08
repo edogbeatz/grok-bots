@@ -51,7 +51,7 @@ Anti-jobs: no code, commits, PRs, comments or reviews on GitHub. No Linear write
 
 The daily routine is specified in the profile and is not confirmed as a live routine object. Schedule unconfirmed. See [routines.md](routines.md).
 
-In the brief, "rule 8" is the product-copy rule from that profile's own list (no Spark, Orchestra, Flashnet, or Nest in product copy; Dollars = USDB). In [context/standing-rules.md](../../context/standing-rules.md) that rule is item 11. Item 8 there is the regtest rule.
+In the brief, "rule 8" is the product-copy rule from that profile's own list. As of 2026-11-30 that rule is: product copy may and should say Spark; it never says Orchestra, Flashnet, or Nest; Dollars = USDB; network id spark is labelled "Spark". In [context/standing-rules.md](../../context/standing-rules.md) that rule is item 11. Item 8 there is the regtest rule. This file does not change the live Grok Bot profile.
 
 ## Teammates and handoffs
 

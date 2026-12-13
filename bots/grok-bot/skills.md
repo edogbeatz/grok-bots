@@ -55,3 +55,5 @@ Checked 2026-11-29, Asia/Yerevan. All 15 skill folders in [skills/](../../skills
 Added 2026-11-30: `japanese-fantasy-background-art`. The skills folder now has 16 skills. The other 15 were not edited. `.library-fingerprint` was skipped again. It is a hash list, not a skill.
 
 Added 2026-12-04: `zappi-motion-system`. The skills folder now has 17 skills. The other 16 were not edited. The 2026-11-30 line above ("16 skills") was true on that day and is kept as history.
+
+Checked 2026-12-13, Asia/Yerevan. The live skills folder has 18 skills. Added: `stacker-news` (live since 2026-12-09). Updated from the live copies, which are newer (2026-12-11): `zappi-pot`, `zappi-send-fee-check`, and `zappi-motion-system`. In `zappi-motion-system`, one copy-rule line was changed to the 2026-12-08 Spark rule. `zappi` and `zappi-rail-review` keep the repo text from PR 8, because the live copies are older (2026-12-06) and still have the old Spark wording. The skills folder now has 18 skills.

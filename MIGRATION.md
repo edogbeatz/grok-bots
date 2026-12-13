@@ -106,6 +106,10 @@ The 2026-12-04 daily sync added one skill. Install it word for word. The skills 
 
 - `zappi-motion-system`
 
+The 2026-12-13 usage-push sync added one skill. Install it word for word. The skills folder now has 18 skills.
+
+- `stacker-news`
+
 ## 5. Create the routines
 
 Open [bots/grok-bot/routines.md](bots/grok-bot/routines.md).
@@ -190,7 +194,7 @@ Tell Edgar the result in the core report format: Result, Changes, Proof, Risks.
 - [ ] `grok-bots-daily-sync` exists, enabled, cron `0 22 * * *`, Asia/Yerevan, prompt matches [routines.md](bots/grok-bot/routines.md). It ran 2026-11-20 22:36 and 2026-11-21. Nothing was sent on 2026-11-22.
 - [ ] `/workspace/arman-watch/last_seen.json` exists. It was read and left as it was. It was not invented and not copied into the repo.
 - [ ] `ux-writing-review`, `web-interface-guidelines`, and `zappi` are installed. `zappi-pot` was not edited.
-- [ ] `japanese-fantasy-background-art` and `zappi-motion-system` are installed. The skills folder has 17 skills. The other 16 were not edited.
+- [ ] `japanese-fantasy-background-art`, `zappi-motion-system`, and `stacker-news` are installed. The skills folder has 18 skills.
 - [ ] The Zappi `quote_send` saved send rule is loaded. The address is not in the repo.
 - [ ] `/workspace/bot-design-check/` and `/workspace/handoff/daily/` exist.
 - [ ] The connector list in section 6 was shown to Edgar. Nothing was connected with a pasted token.
@@ -228,6 +232,11 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 ## 2026-12-04 daily sync
 
 - Added `zappi-motion-system`. The skills folder now has 17 skills, including `japanese-fantasy-background-art`.
+
+## 2026-12-13 usage-push sync
+
+- Added `stacker-news`. The skills folder now has 18 skills.
+- Added bot folders `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-reddit`, `stacker-news`, and `telegram-zappi-ops`. The repo has 36 bot folders.
 
 ## 2026-12-06
 

@@ -3,7 +3,8 @@ name: zappi-motion-system
 description: >-
   Use when writing or reviewing Zappi Anime.js 5 showcase scripts, motion specs,
   beat-grid briefs, or editable HTML films (easings, product spring, press
-  scales, human tap pacing, focus zoom, and 60fps Playwright film workflow).
+  scales, human tap pacing, focus zoom, 60fps Playwright film workflow),
+  including music-led chat-UI promo films (push-in camera, slates, logo reveal).
 ---
 # Zappi Motion System (Anime.js 5 & Showcase Films)
 
@@ -80,7 +81,7 @@ const productSpring = spring({ mass: 1, stiffness: 460, damping: 30 })
 ### Step 1: Collect only missing inputs
 Ask only for what is not already fixed:
 1. **The product action** — one job, with a readable hold on the result.
-2. **Format and duration** — if not the established pot loop default (`1440×1440`, `60fps`, `14s`, `120 BPM`, `7 bars`, `28 beats`).
+2. **Format and duration** — if not the established Agent Wallet loop default (`1440×1440`, `60fps`, `14s`, `120 BPM`, `7 bars`, `28 beats`).
 3. **Sound** — silent, UI sounds only, or music (music must name the track and its license; `120 BPM` is the default grid).
 
 Do not ask for a song catalog, a color palette, or a list of unrelated components.
@@ -94,13 +95,13 @@ Before writing any code, present the state list mapped to the beat grid and wait
 - **Subtle camera focus-follow:** ease a gentle `1.06–1.10×` zoom toward the active control on tap (and back out) in log space with no `will-change`, so the film feels alive instead of like a flat slide deck.
 - Exact loop seam: last frame matches the first frame in both cursor position **and velocity**.
 
-### Reference pot loop grid (1440×1440, 60fps, 14s, 120 BPM, UI sounds, no music)
-- `0–2s`: Agent pot button, click, limit slider, grab
+### Reference Agent Wallet loop grid (1440×1440, 60fps, 14s, 120 BPM, UI sounds, no music)
+- `0–2s`: Agent Wallet button, click, limit slider, grab
 - `2–4s`: `$20`, then `$30` at `2.0`, `$40` at `2.5`, release, request capsule
 - `4–6s`: Example `$8` data API request, oversized Approve (~73% of square), press
 - `6–8s`: Release, loader, green check complete at `8.0` (~43% of square; represents permission, not a settled payment — must not look like reversing a payment)
 - `8–10s`: Approved. Agent can now send. Readable result
-- `10–12s`: Check retracts to the pot. Closing line enters ("Money for humans and agents")
+- `10–12s`: Check retracts to the Agent Wallet. Closing line enters ("Money for humans and agents")
 - `12–14s`: Closing, cursor returns, opening button, exact seam
 
 ### Step 3: Build & render
@@ -111,3 +112,41 @@ Before writing any code, present the state list mapped to the beat grid and wait
 5. **Beat-frame QA first:** render one frame per beat with Playwright and inspect for off-grid timing, crowding, or phone-size readability before rendering the full video.
 6. **Full render:** Playwright at 60fps, one sample per frame (`i / 60` for `i = 0 .. duration * 60 − 1`; do not append a duplicate first frame). No subframe blending and no `tmix`.
 7. **Verify:** confirm duration, resolution, and 60fps with `ffprobe` and show stills.
+
+## 5. Promo film mode (chat-UI product promo)
+
+Use when Edgar wants a longer, music-led promo where the real UI tells the story (style reference: the Grok Bot travel promo, https://x.com/bot/status/2123121401762918718, 36s, 1920×1080). Copy the *structure and camera language*, never the other product's colors, fonts or copy. Zappi's visual style (section 1), easings (section 2) and product spring (section 3) still win.
+
+Note: "pot" is now "Agent Wallet" in all scripts and on-screen copy.
+
+### Defaults (ask only if Edgar wants different)
+- `1920×1080` (also cut `1080×1920` for Stories if asked), `60fps`, `20–36s`, `120 BPM` grid (one beat = 0.5s, one bar = 2s).
+- Sound: a licensed music bed, no voiceover, no UI click sounds. Without a licensed track, render silent or clicks-only and say so. Never use a track whose licence you cannot show.
+
+### Structure
+1. **Hook (0–3s):** extreme close-up of a prompt field; the request types out letter by letter with a blinking caret, then the camera pulls back to the phone.
+2. **Act scenes (4–8s each):** phone frame centred on a soft canvas (`--muted` well on `--background`; no invented blue). Inside the app there are no cuts, only camera moves.
+3. **Slates between acts:** hard cut on a downbeat to a plain `--background` slate with one short line in Geist 500, `--foreground` ink. Hold 1.5–2s. Two to four words ("Set a limit.").
+4. **Payoff:** the result card holds readably (at least 1.5s), then the scene's UI cards spread into a calm collage (product spring, no particles, no glow) behind one line.
+5. **End:** closing line slate, then the Zappi mark scales in with the product spring and the wordmark slides out from behind it through a mask. Hold the logo for the last 2s.
+
+### Camera language
+- **Push-in to detail:** from full phone to a crop where the bezel leaves frame, in 0.4–0.5s, `--ease-emphasized` (`cubicBezier(0.2, 0, 0, 1)`), scaled in log space, no `will-change`. This replaces the 1.06–1.10× focus-follow for promo mode only.
+- **Read-pan:** once pushed in, pan down the content like a scroll over 1–1.5s with `out-quart`, landing on the button that gets pressed.
+- **Pull-back:** reverse push-in, same ease, 0.4s, right after the press settles.
+- No camera blur, no motion blur, no `tmix`.
+
+### UI moves
+- Typing: fixed characters per frame (seeded, no `Math.random()`), caret blinks on a 0.5s beat.
+- Chat bubbles and cards: enter with the product spring from their anchor corner (scale 0.92→1 plus fade). Never bouncier than the product spring.
+- Thinking state: one dot pulsing on the beat, ink colour.
+- Taps: start as a soft ink ripple on touch screens; use the cursor only for desktop scenes. Keep the 250–350ms hesitate before every press and the press scales from section 3.
+
+### Pacing
+- Every tap, push-in, bubble and hard cut lands on a beat; big changes on a bar downbeat.
+- Each beat holds 1–2s; never two new things in the same half-beat.
+- Show the beat-grid state list first and wait for Edgar's approval (section 4, step 2), then render stills per beat before the full render.
+
+### Copy rules
+- Example amounts and names are labelled synthetic in the brief; never real balances.
+- Product copy may and should say Spark. It never says Orchestra, Flashnet or Nest. Dollars = USDB. Only claims Edgar or the product source gave.

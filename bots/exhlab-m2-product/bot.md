@@ -51,3 +51,11 @@ On-demand: "research", "competitors", "who is this for", or a named product/pape
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See `../../context/bots-overview.md` for the roster. dr eggbot builds new bots; Grok Bot (main) coordinates.
+
+## Live profile check (2026-12-13)
+
+On 2026-12-13 (Asia/Yerevan) the live profile description of exhlab-m2-product was compared with the brief text above. The live profile file is dated 2026-12-06. The live text does not match the repo text word for word.
+
+Match is high (99%). Main differences (live text on the left, repo text on the right; "-" means nothing):
+
+- Live: "Every finding needs a dated link." | Repo: "-"

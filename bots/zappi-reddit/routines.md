@@ -1,3 +1,3 @@
 # Routines: zappi-reddit
 
-Not checked in the 2026-12-13 sync. This sync did not read this bot's routines. Do not invent a schedule.
+Checked 2026-12-13, Asia/Yerevan, from the bot chat (25 messages, last on 2026-12-11). No routine found. The brief says the bot is quiet when nothing is asked. Do not invent a schedule.

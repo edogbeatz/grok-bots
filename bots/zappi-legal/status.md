@@ -12,3 +12,5 @@
 - Routines: none by default. The brief says to offer a monthly product-vs-pages check only if Edgar wants it. Do not create that routine until he asks.
 - Skills: the account library has `legal-page-drafting`. The brief does not name a skill.
 - Needs Edgar: confirm the brief, and say if the monthly check should be created. The "is this bot on Ari's account?" question is now answered: yes.
+
+- 2026-12-13 check: the bot's chat shows a routine-style run on 2026-12-08 that reported Grok Bot usage ran out during the run. No routine definition was found. The earlier line "Routines: none by default" stays. Local notes are on the box in `/workspace/zappi-legal-watch-2026-12-08/` (not exported).

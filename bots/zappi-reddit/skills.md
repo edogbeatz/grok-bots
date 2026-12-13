@@ -1,3 +1,3 @@
 # Skills: zappi-reddit
 
-Not checked in the 2026-12-13 sync.
+No user skill. Checked 2026-12-13. Research notes are on the box in `/workspace/reddit-research/` (not exported).

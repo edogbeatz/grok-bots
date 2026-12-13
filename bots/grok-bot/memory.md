@@ -95,3 +95,10 @@ Open questions stay in [status.md](status.md). Do not save them as rules.
 - (2026-12-10) A private growth repo, zappi-growth, was created on Origin. It holds the AI reaction-hook playbook, the caption bank, the TikTok Claude Code research, and briefs for zappi-tiktok-scout and zappi-ugc-hooks. The kit files are not copied here.
 - (2026-12-10) Two new bots: zappi-tiktok-scout and zappi-ugc-hooks. See [bots/zappi-tiktok-scout/](../zappi-tiktok-scout/) and [bots/zappi-ugc-hooks/](../zappi-ugc-hooks/).
 - (2026-12-13) Routines: `grok-bots-daily-sync` is paused. `usage-95-push-to-github` is new and enabled. See [routines.md](routines.md).
+
+## 2026-12-13 second pass (Asia/Yerevan)
+
+- (2026-12-13) PR 16 merged the first 2026-12-13 sync as `a7a6909`. Edgar asked for a full pass: "all dont forget about briefings and the rest". This second pass covers live profile briefs, the five new bots, and the zappi-growth briefs. It is recorded in [SYNC.md](../../SYNC.md).
+- (2026-12-13) The saved prompt of `usage-95-push-to-github` is now in [routines.md](routines.md).
+- (2026-12-13) Eleven live profile descriptions differ from the repo brief text. The live text is kept as a dated "Live profile check" in each `bot.md`. Several live descriptions still ban the word Spark. They are older than Edgar's 2026-12-08 approval. Updating the live profiles is an open item for Edgar.
+- (2026-12-13) The seven briefs in the private Origin repo zappi-growth are added as "Growth role (2026-12-10)" sections: higgsfield, zappi-researcher, zappi-competitor-watch, zappi-product-marketer, zappi-content, zappi-tiktok-scout, zappi-ugc-hooks.

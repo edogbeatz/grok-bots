@@ -1,6 +1,6 @@
 # Status: zappi-reddit (as of 2026-12-13, Asia/Yerevan)
 
-- Live on this box. Added to this repo in the 2026-12-13 usage-push sync bundle.
-- Live id: 030e2345-a95a-4e71-9ac0-a0f1b3c061c7
-- Brief: exported from the live profile
-- Routines: not checked.
+- Live. Live id: `030e2345-a95a-4e71-9ac0-a0f1b3c061c7`. Profile last changed 2026-12-11.
+- Brief: exported from the live profile. See [bot.md](bot.md). Its line "Spark only once Edgar allows it" is older than Edgar's 2026-12-08 approval.
+- Last activity: 2026-12-11. Plan sent to Edgar. Nothing posted. Tracked task ZR-1 is for review.
+- Needs Edgar: his answers on the plan and a go for each post, in his own words.

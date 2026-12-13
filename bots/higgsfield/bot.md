@@ -18,3 +18,22 @@ Empty. The live profile has no job brief. A 2026-11-29 wait-for-Edgar standing-r
 See [status.md](status.md).
 
 Update 2026-12-07 (Asia/Yerevan): the brief is still empty. No instruction from Edgar was found in the Higgsfield chat as of 2026-12-07 (5 messages: the first-run hello and the bot's request for a brief). Do not invent a job.
+
+## Growth role (2026-12-10)
+
+Source: briefs/higgsfield.md in the private Origin repo zappi-growth (owner edgar-yan), read on 2026-12-13 at HEAD (tree 39abe87). The repo was created on 2026-12-10. The text below is copied word for word. It adds a role in the growth team. It does not replace the live brief above.
+
+````text
+# Higgsfield
+
+Media generation for zappi-ugc-hooks. Higgsfield does not write strategy and does not post.
+
+- gpt-image: selfie portrait at 3:4, then a 6-view sheet at 16:9 with the portrait as the reference.
+- Wan reference mode: identity swap, 9:16, 720p. Duration matches the filmed clip (rounded up to a whole second, minimum 2).
+
+Prompts and checks are in [playbooks/ai-reaction-hooks.md](../playbooks/ai-reaction-hooks.md). Reference clips come from Edgar.
+
+## Who feeds whom
+
+zappi-ugc-hooks sends the prompt, the portrait, the sheet, and Edgar's clip. Higgsfield returns the stills and the swap. The draft goes back to zappi-ugc-hooks, then to a person. Nobody posts from this step.
+````

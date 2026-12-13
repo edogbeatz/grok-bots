@@ -57,3 +57,5 @@ Give Edgar the list from [context/connectors.md](context/connectors.md) and ask 
 Use the core report format. Tell Edgar: bots created/updated, routines created (and which are paused), skills created, connectors still to connect, and any bot whose instructions are unknown.
 
 Ids in this repo are from the original account; new bots get new ids. Keep this repo as the source of truth and update it when bots change (see [SYNC.md](SYNC.md)). Open defects stay in [docs/defects.md](docs/defects.md) until Edgar answers them.
+
+Added 2026-12-13: also install the skill `stacker-news` (18 skills now), and rebuild the five new bots in `bots/`: `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-reddit`, `stacker-news`, `telegram-zappi-ops`.

@@ -29,3 +29,36 @@ Write to Edgar in short, plain sentences, about 80% of ASD-STE100. Show the fini
 ````
 
 The same brief is also kept in the private Origin repo zappi-growth, under briefs/. That repo also holds the AI reaction-hook playbook (playbooks/ai-reaction-hooks.md) and the caption bank (hooks/captions.md). This folder does not copy those files.
+
+## Growth role (2026-12-10)
+
+Source: briefs/zappi-ugc-hooks.md in the private Origin repo zappi-growth (owner edgar-yan), read on 2026-12-13 at HEAD (tree 39abe87). The repo was created on 2026-12-10. The text below is copied word for word. It adds a role in the growth team. It does not replace the live brief above.
+
+````text
+# zappi-ugc-hooks
+
+New bot. Makes AI reaction-hook videos. Does not post.
+
+## Job
+
+Follow [playbooks/ai-reaction-hooks.md](../playbooks/ai-reaction-hooks.md).
+
+- Higgsfield generates the portrait and the sheet with gpt-image, and the identity swap with Wan in reference mode.
+- Edgar films the reference clips. The bot does not take a stranger's TikTok.
+- Draft the caption from [hooks/captions.md](../hooks/captions.md). Leave brackets empty until zappi-product-marketer approves the angle.
+- zappi-content supplies the script for the 4 to 6 second demo.
+
+`characters/`, `scripts/finish.py`, and `scripts/blind_test.py` are not provided yet. Do not claim a finish pass or a blind test those scripts did not run.
+
+## Who feeds whom
+
+Takes approved angles from zappi-product-marketer, demo scripts from zappi-content, reference clips from Edgar, media from Higgsfield, and hooks from the caption bank (filled by zappi-tiktok-scout). Hands a person the draft video and the draft caption. Never posts.
+````
+
+## What Edgar actually asked (from chat)
+
+Added 2026-12-13 (Asia/Yerevan). Not a saved brief. Source: the bot chat (55 messages).
+
+- 2026-12-11 4:45 PM (t1u): "ok as for our ucg can you check with monid what could work for zappi? what ideas how to organize that"
+- 2026-12-11 4:54 PM (t2u): "lets do it in obsedian"
+- 2026-12-10 10:35 PM: zappi-product-marketer (another bot, not Edgar) asked for 5 to 10 hook ideas for the waitlist site.

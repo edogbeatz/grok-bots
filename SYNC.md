@@ -98,3 +98,15 @@ Edgar's routine `usage-95-push-to-github` started this sync. Edgar's words: "whe
 - Routines: `grok-bots-daily-sync` is paused. `usage-95-push-to-github` is new and enabled. `weekly-bot-design-check` is enabled. `arman-slack-watch` stays paused.
 - Facts recorded: the 2026-12-08 Spark approval and PR 8 merge, the 2026-12-10 close of zappi wiki PR 1104, and the 2026-12-10 zappi-growth repo.
 - Secret scan: no secrets, tokens, zpc_ values, private keys, email addresses, phone numbers, pot ids, or balances.
+
+## 2026-12-13 second pass (full sync, after PR 16)
+
+Edgar asked for a second, complete pass: "all dont forget about briefings and the rest". It builds on `main` at `a7a6909` (PR 16). This pass only prepared files. It did not commit, push, or open a pull request.
+
+- Live briefs: all 28 live profiles were compared with `bots/<slug>/bot.md`. 11 differ. Each got a dated "Live profile check" with the live text or the differences. Two (`zappi`, `caretrace-app`) got the full live text because it differs a lot. The live text for several bots still bans Spark. It is older than Edgar's 2026-12-08 approval. Not changed.
+- New bots: `routines.md`, `memory.md`, `skills.md`, and `status.md` were filled for the five bots from their chats. Edgar's own words are quoted and dated in `bot.md`. A Telegram bot token that Edgar pasted into a chat is not copied.
+- zappi-growth briefs: the seven briefs in `briefs/` (private Origin repo zappi-growth, read at HEAD, tree 39abe87) are added as "Growth role (2026-12-10)" sections.
+- Routine: the saved prompt of `usage-95-push-to-github` is in [bots/grok-bot/routines.md](bots/grok-bot/routines.md).
+- Other bots: a cheap search of 21 transcripts after 2026-12-07 found no routine or memory change. 14 had no activity since then. Not a deep read.
+- Counts: README, MIGRATION, and BOOTSTRAP now say 36 bot folders and 18 skills.
+- Secret scan: see the bundle summary.

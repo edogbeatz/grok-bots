@@ -1,3 +1,3 @@
 # Routines: Telegram Zappi Ops
 
-Not checked in the 2026-12-13 sync. This sync did not read this bot's routines. Do not invent a schedule.
+Checked 2026-12-13, Asia/Yerevan, from the bot chat (64 messages, last on 2026-12-10). No routine found. Do not invent a schedule.

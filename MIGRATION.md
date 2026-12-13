@@ -244,3 +244,5 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 - `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled.
 - `/workspace/arman-watch/last_seen.json` was not reset.
 - The rule 3 exception is unchanged. It is edogbeatz/grok-bots only.
+
+The 2026-12-13 sync added one skill, `stacker-news`. Install it word for word. The skills folder now has 18 skills. `zappi-pot`, `zappi-send-fee-check`, and `zappi-motion-system` were updated from newer live copies.

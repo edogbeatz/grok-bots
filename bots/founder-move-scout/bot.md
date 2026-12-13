@@ -37,3 +37,13 @@ Personal details: I don't store passport numbers, ID numbers, finances or the ba
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See `../../context/bots-overview.md` for the roster. dr eggbot builds new bots; Grok Bot (main) coordinates.
+
+## Live profile check (2026-12-13)
+
+On 2026-12-13 (Asia/Yerevan) the live profile description of founder-move-scout was compared with the brief text above. The live profile file is dated 2026-12-06. The live text does not match the repo text word for word.
+
+Match is high (97%). Main differences (live text on the left, repo text on the right; "-" means nothing):
+
+- Live: "Anything I can't confirm from a dated source is marked UNVERIFIED." | Repo: "-"
+- Live: "Anything older than 12 months is marked stale." | Repo: "-"
+- Live: "If nothing changed, I send nothing." | Repo: "-"

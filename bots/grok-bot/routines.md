@@ -84,6 +84,30 @@ Routine states checked on 2026-12-13. Earlier sections stay as history.
 - `weekly-bot-design-check`: enabled. Mondays 10:00 Asia/Yerevan. Last run 2026-11-23, failed.
 - `arman-slack-watch`: paused. Last run 2026-11-25.
 - `grok-bots-daily-sync`: paused. Daily 22:00 Asia/Yerevan. Last run 2026-11-24, failed.
-- `usage-95-push-to-github`: enabled. New since the last sync. Every 4 hours, from 9:00 to 21:00 Asia/Yerevan. Last run 2026-12-13 16:54, succeeded. Its saved prompt was not exported in this pass.
+- `usage-95-push-to-github`: enabled. New since the last sync. Every 4 hours, from 9:00 to 21:00 Asia/Yerevan. Last run 2026-12-13 16:54, succeeded. Its saved prompt is in the section `usage-95-push-to-github` below.
 
 Edgar's words for the usage push: "when grokbot reaches 95% of usage push to github".
+
+## usage-95-push-to-github
+
+- **State:** enabled (checked 2026-12-13).
+- **Schedule:** 9:00, 13:00, 17:00 and 21:00 Asia/Yerevan, in other words every 4 hours from 9:00 to 21:00. As a cron that is `0 9,13,17,21 * * *`. The cron is read from this schedule, not copied from the routine store.
+- **Timezone:** Asia/Yerevan
+- **Last run:** 2026-12-13 16:54, succeeded.
+- **Merge scope:** edogbeatz/grok-bots only, under the rule 3 exception in [context/standing-rules.md](../../context/standing-rules.md).
+- **Edgar's words:** "when grokbot reaches 95% of usage push to github"
+- **Marker file:** `/workspace/handoff/usage-push-last.txt` on the box holds the weekly reset window that was last pushed. Example: `2026-12-02T14:07+04:00 window pushed via PR 7 on 2026-11-29`. Do not copy it.
+
+**Saved prompt** (the intent line below is the saved text as the parent gave it on 2026-12-13; the behaviour list is the description given with it):
+
+````text
+Intent: when Edgar's weekly usage limit reaches 95% or more, push this bot's latest knowledge to the GitHub repo edogbeatz/grok-bots, once per weekly reset.
+````
+
+Behaviour, as described on 2026-12-13:
+
+- The routine runs at 9, 13, 17 and 21 Asia/Yerevan and checks usage first.
+- It stops if usage is below 95%.
+- It stops if `/workspace/handoff/usage-push-last.txt` already holds the current reset.
+- Otherwise it asks the main bot to sync, and it may merge to `main` under the grok-bots exception. The result is the same kind of pull request as PR 7 (2026-11-29) and PR 16 (2026-12-13).
+- Weekly reset on 2026-12-13: Wednesday 2026-12-16 at 14:07 Asia/Yerevan.

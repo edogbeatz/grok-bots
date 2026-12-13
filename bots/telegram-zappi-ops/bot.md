@@ -13,3 +13,13 @@
 ## Brief
 
 Empty. The live profile description is empty. No brief was found on disk. Do not invent one.
+
+## What Edgar actually asked (from chat)
+
+Added 2026-12-13 (Asia/Yerevan). Not a saved brief. Source: the bot chat (64 messages).
+
+- 2026-12-10 11:16 AM (t0u): he asked the bot to connect to Telegram and gave a bot token. The token is not copied here.
+- 2026-12-10 11:25 AM (t1u): "can you write something there like in fun way yo wassup hommies"
+- 2026-12-10 11:29 AM (t2u): "i added you to a group of zappi you had to post there"
+
+So the job in practice is: be Edgar's Telegram ops bot for Zappi, and post in the "Zappi Dev" group when he asks.

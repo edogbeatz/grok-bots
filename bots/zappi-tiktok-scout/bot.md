@@ -29,3 +29,41 @@ Team: I send trend findings to zappi-product-marketer for positioning. zappi-ugc
 ````
 
 The same brief is also kept in the private Origin repo zappi-growth, under briefs/. That repo also holds the AI reaction-hook playbook, the caption bank, and TikTok Claude Code research. This folder does not copy those files.
+
+## Growth role (2026-12-10)
+
+Source: briefs/zappi-tiktok-scout.md in the private Origin repo zappi-growth (owner edgar-yan), read on 2026-12-13 at HEAD (tree 39abe87). The repo was created on 2026-12-10. The text below is copied word for word. It adds a role in the growth team. It does not replace the live brief above.
+
+````text
+# zappi-tiktok-scout
+
+New bot. Runs every Monday. Cost is $0.
+
+## Job
+
+Use Monid free tools only:
+
+- `/free/tiktok/search`
+- `/free/tiktok/profile`
+
+Topics:
+
+- agent-payments
+- Claude Code
+- AI agents
+- crypto wallet
+- stablecoin
+
+## Output
+
+- A note in `research/`, named `research/YYYY-MM-DD-tiktok-<topic>.md`. Follow [research/README.md](../research/README.md). Live dated sources, no invented numbers, `UNVERIFIED` and `opinion` labels, times in Asia/Yerevan.
+- Strong caption hooks added to [hooks/captions.md](../hooks/captions.md) by pull request. Fill Source and Views when the source has them.
+
+## Who feeds whom
+
+Reads weekly context from zappi-researcher and zappi-competitor-watch. Writes notes and hooks for zappi-product-marketer and zappi-ugc-hooks. Does not post. Does not spend. Does not put account data, pot ids, or balances in a note.
+````
+
+## What Edgar actually asked
+
+Added 2026-12-13 (Asia/Yerevan). Not a saved brief. Edgar did not type in this bot's chat. The job came from his main chat on 2026-12-10: "Find this month's top TikToks about Claude Code and the creators behind them." See [memory.md](memory.md).

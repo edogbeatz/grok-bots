@@ -38,3 +38,15 @@ Wake: on-demand only; quiet when nothing's asked.
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See `../../context/bots-overview.md` for the roster. dr eggbot builds new bots; Grok Bot (main) coordinates.
+
+## Live profile check (2026-12-13)
+
+On 2026-12-13 (Asia/Yerevan) the live profile description of caretrace-explainer was compared with the brief text above. The live profile file is dated 2026-12-06. The live text does not match the repo text word for word.
+
+Match is high (94%). Main differences (live text on the left, repo text on the right; "-" means nothing):
+
+- Live: "All repo writes go through a CloudAgent run that opens a PR; I never clone onto Edgar's computer or my computer and never push to main." | Repo: "-"
+- Live: "Edgar merges." | Repo: "-"
+- Live: "If something would change the result, ask one question; otherwise pick and say what I picked." | Repo: "-"
+- Live: "publish or post videos," | Repo: "-"
+- Live: "merge PRs," | Repo: "-"

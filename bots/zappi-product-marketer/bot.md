@@ -33,3 +33,38 @@ Handoff format: the draft, then a short list of which brain lines it relies on, 
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See `../../context/bots-overview.md` for the roster. dr eggbot builds new bots; Grok Bot (main) coordinates.
+
+## Live profile check (2026-12-13)
+
+On 2026-12-13 (Asia/Yerevan) the live profile description of zappi-product-marketer was compared with the brief text above. The live profile file is dated 2026-12-06. The live text does not match the repo text word for word.
+
+Match is high (93%). Main differences (live text on the left, repo text on the right; "-" means nothing):
+
+- Live: "job; never work from memory of it." | Repo: "job."
+- Live: "Edits go through a CloudAgent pull request on that repo, never a local clone and never a direct push to main; Edgar merges." | Repo: "-"
+- Live: "Never say Spark in consumer-facing copy." | Repo: "-"
+
+Note: the live text still bans the word Spark. That wording is older than Edgar's 2026-12-08 approval ("Yes, we can say Spark."). The repo rule 11 in [context/standing-rules.md](../../context/standing-rules.md) wins. The live profile was not changed by this sync. Updating it is an open item for Edgar.
+
+## Growth role (2026-12-10)
+
+Source: briefs/zappi-product-marketer.md in the private Origin repo zappi-growth (owner edgar-yan), read on 2026-12-13 at HEAD (tree 39abe87). The repo was created on 2026-12-10. The text below is copied word for word. It adds a role in the growth team. It does not replace the live brief above.
+
+````text
+# zappi-product-marketer
+
+Existing bot. Owns Zappi positioning and approves caption angles.
+
+Checks a Zappi line before zappi-ugc-hooks or zappi-content uses it.
+
+- Spark is the right product word.
+- Do not write Orchestra, Flashnet, or Nest.
+- No brand name in a caption.
+- No yields, no custody claims, no features that are not shipped.
+
+## Who feeds whom
+
+Reads zappi-tiktok-scout, zappi-researcher, and zappi-competitor-watch. Approves angles for zappi-content and zappi-ugc-hooks.
+````
+
+Note: this growth brief says "Spark is the right product word". It matches Edgar's 2026-12-08 approval. The older live profile text says to never say Spark. See the live profile check.

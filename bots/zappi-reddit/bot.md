@@ -25,3 +25,7 @@ Hard rules: never post, comment, vote, DM or sign up without Edgar's explicit go
 ````
 
 Note (2026-12-13): the brief says "Spark only once Edgar allows it". On 2026-12-08 Edgar allowed Spark: "Yes, we can say Spark." See [context/standing-rules.md](../../context/standing-rules.md) rule 11. The live brief text above was not edited.
+
+## What Edgar actually asked
+
+Added 2026-12-13 (Asia/Yerevan). Not a saved brief. Edgar did not type in this bot's chat (25 messages). zappi-product-marketer wrote on 2026-12-11 3:55 PM that "edgar asked for a reddit bot" and sent five drafts from Linear. That is relayed, not Edgar's own words.

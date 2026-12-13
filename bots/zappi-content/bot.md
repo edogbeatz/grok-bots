@@ -31,3 +31,29 @@ Handoff format: title, target reader, the draft, then sources used and anything 
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See `../../context/bots-overview.md` for the roster. dr eggbot builds new bots; Grok Bot (main) coordinates.
+
+## Live profile check (2026-12-13)
+
+On 2026-12-13 (Asia/Yerevan) the live profile description of zappi-content was compared with the brief text above. The live profile file is dated 2026-12-06. The live text does not match the repo text word for word.
+
+Match is high (93%). Main differences (live text on the left, repo text on the right; "-" means nothing):
+
+- Live: "rules: never invent specs, pricing, licenses, custody status, yields, customer quotes, or results. Never say Spark in consumer-facing content. Follow" | Repo: "rule: follow"
+
+Note: the live text still bans the word Spark. That wording is older than Edgar's 2026-12-08 approval ("Yes, we can say Spark."). The repo rule 11 in [context/standing-rules.md](../../context/standing-rules.md) wins. The live profile was not changed by this sync. Updating it is an open item for Edgar.
+
+## Growth role (2026-12-10)
+
+Source: briefs/zappi-content.md in the private Origin repo zappi-growth (owner edgar-yan), read on 2026-12-13 at HEAD (tree 39abe87). The repo was created on 2026-12-10. The text below is copied word for word. It adds a role in the growth team. It does not replace the live brief above.
+
+````text
+# zappi-content
+
+Existing bot. Writes the demo script for the 4 to 6 second demo in an AI reaction video.
+
+The demo shows one shipped moment. The script matches a caption angle zappi-product-marketer has approved. No brand name if the line is a caption. No yields, no custody claims, no features that are not shipped.
+
+## Who feeds whom
+
+Takes the approved angle from zappi-product-marketer and market context from zappi-researcher. Feeds the demo script to zappi-ugc-hooks. Does not generate the face and does not post.
+````

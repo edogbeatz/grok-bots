@@ -33,6 +33,11 @@
 | Zappi UI | `bots/zappi-ui/` | live `a073371e-dfd7-49c6-923e-5901d10f3fb4` (serverId `42661240`) | (not in live settings) | New on Ari's account 2026-12-03. Empty brief. Not invented. Avatar teardrop violet. |
 | zappi-ux-judge-agent-side | `bots/zappi-ux-judge-agent-side/` | live `8927a6b6-95fd-479f-b5ff-761e0a192b4c` | (not in live settings) | Judge Zappi MCP UX as a human user. Renamed from zappi-ux-judge (same id). Weekly routine waits for Edgar's skill and one on-demand run. |
 | zappi-ux-judge-ui-side | `bots/zappi-ux-judge-ui-side/` | 2026-11-23 live `033c1164-fc9b-42ec-8b8c-3fe7c8bb889d` (serverId `29129167`); deleted on Ari's box as of 2026-12-03 | (not in live settings) | Not live on Ari's box. Judge the Zappi web app on staging (dev.zappi.money) as a human user. Folder and brief kept. Weekly routine waits for Edgar's skill and one on-demand run. |
+| zappi-tiktok-scout | `bots/zappi-tiktok-scout/` | `5d4ba9dd-d2ff-4b0f-9147-7185ccf94c4d` (serverId `46678483`) | (not in live settings) | Added 2026-12-13. Created 2026-12-10. Finds what works on TikTok for Zappi marketing, with Monid free tools. Brief exported. |
+| zappi-ugc-hooks | `bots/zappi-ugc-hooks/` | `bc8711be-5613-4513-b643-1c6b30a0b25e` (serverId `46678505`) | (not in live settings) | Added 2026-12-13. Created 2026-12-10. Makes short AI reaction-hook videos for Zappi ads. Brief exported. |
+| zappi-reddit | `bots/zappi-reddit/` | `030e2345-a95a-4e71-9ac0-a0f1b3c061c7` (serverId `47044563`) | (not in live settings) | Added 2026-12-13. Zappi organic presence on Reddit. Posts only after Edgar says go. Brief exported. |
+| stacker.news | `bots/stacker-news/` | `d121a86f-a060-4d45-bffe-53d0f95ee090` (serverId `46214641`) | (not in live settings) | Added 2026-12-13. Empty brief. Not invented. |
+| Telegram Zappi Ops | `bots/telegram-zappi-ops/` | `38ea73da-cc66-43e5-aebb-4fa8750c25c3` (serverId `46589884`) | (not in live settings) | Added 2026-12-13. Empty brief. Not invented. |
 
 ## Routines
 

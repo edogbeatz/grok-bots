@@ -1,6 +1,6 @@
 # Routines: Ari (Grok Bot)
 
-Checked 2026-11-23, again 2026-11-29, again 2026-11-30, and again 2026-12-06, Asia/Yerevan. Three routines exist for the live main coordinator, Ari. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` is paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot (Ari). Copy the saved prompt word for word. Create `weekly-bot-design-check` and `grok-bots-daily-sync` enabled. Create `arman-slack-watch` paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks.
+Checked 2026-11-23, again 2026-11-29, again 2026-11-30, and again 2026-12-06, Asia/Yerevan. Three routines exist for the live main coordinator, Ari. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. Checked again 2026-12-13, Asia/Yerevan: four routines exist. `weekly-bot-design-check` is enabled. `grok-bots-daily-sync` is now paused. `arman-slack-watch` stays paused. `usage-95-push-to-github` is new and enabled. See the 2026-12-13 section at the end. `arman-slack-watch` is paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Prompts, crons, and timezone are unchanged. Times are Asia/Yerevan. Recreate each with UpdateRoutine `action: create` from inside the main bot (Ari). Copy the saved prompt word for word. Create `weekly-bot-design-check` and `grok-bots-daily-sync` enabled. Create `arman-slack-watch` paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks.
 
 ## Account split (2026-11-29)
 
@@ -14,7 +14,7 @@ On 2026-12-06 Ari's `arman-slack-watch` is paused as of 2026-12-06; resume with 
 
 ## arman-slack-watch
 
-- **State:** paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Last run 2026-11-29 21:38 Asia/Yerevan. Prompt and schedule unchanged. Slack reconnected on 2026-11-23. `/workspace/arman-watch/last_seen.json` exists. Do not copy its contents. Do not reset it.
+- **State:** paused as of 2026-12-06; resume with UpdateRoutine resume when Edgar asks. Last run 2026-11-29 21:38 Asia/Yerevan. The 2026-12-13 check shows it still paused; its last run there is 2026-11-25. Prompt and schedule unchanged. Slack reconnected on 2026-11-23. `/workspace/arman-watch/last_seen.json` exists. Do not copy its contents. Do not reset it.
 - **Schedule (cron):** `0,30 9-21 * * *` (unchanged)
 - **Timezone:** Asia/Yerevan
 - **Timing:** flexible, up to 15 minutes early or late
@@ -37,7 +37,7 @@ Send results only to Edgar in this Grok Bot chat. If there is nothing new, send 
 - **Schedule (cron):** `0 10 * * 1` (unchanged)
 - **Timezone:** Asia/Yerevan
 - **Timing:** flexible, up to 15 minutes early or late
-- **Last run:** 2026-12-07 about 10:01 Asia/Yerevan. Result: no teammate transcripts readable ("no data"), no gate breaches, same as the week before. Prompt and schedule unchanged. Previous run: 2026-11-30 10:00 Asia/Yerevan.
+- **Last run (check of 2026-12-13):** the last run was 2026-11-23 and it failed. This does not match the 2026-12-07 line below. Earlier record: 2026-12-07 about 10:01 Asia/Yerevan. Result: no teammate transcripts readable ("no data"), no gate breaches, same as the week before. Prompt and schedule unchanged. Previous run: 2026-11-30 10:00 Asia/Yerevan.
 - **First run:** completed about 09:53 Asia/Yerevan on 2026-11-23. Baseline `/workspace/bot-design-check/2026-11-23.json`. No gate breaches. The first run sent a report, as required. Prompt and cron unchanged.
 - **Delivers to:** this chat, only on the conditions in the prompt
 
@@ -49,7 +49,7 @@ Weekly check of whether Edgar's bots follow the new design from grok-bots main (
 
 ## grok-bots-daily-sync
 
-- **State:** enabled
+- **State:** paused as of the 2026-12-13 check (it was enabled in earlier checks). Last run 2026-11-24 failed. Daily 22:00 Asia/Yerevan. Prompt and cron unchanged.
 - **Schedule (cron):** `0 22 * * *` (unchanged)
 - **Timezone:** Asia/Yerevan
 - **Timing:** flexible, up to 15 minutes early or 30 minutes late
@@ -76,3 +76,14 @@ Never merge any other PR, repo or branch. Never force-push. Never edit Linear, d
 - `arman-slack-watch` stays paused. Do not reset `/workspace/arman-watch/last_seen.json`.
 - Usage-review suggestions, pending and not applied (Edgar has not answered): move `grok-bots-daily-sync` to weekdays. The same review also suggested weekday timing for the Zappi plugin review and the rail incident check, which belong to other bots.
 - The `dokkodo-daily-three-questions` routine was created on 2026-12-02 and deleted on 2026-12-03. It is not an active routine.
+
+## Check on 2026-12-13 (Asia/Yerevan)
+
+Routine states checked on 2026-12-13. Earlier sections stay as history.
+
+- `weekly-bot-design-check`: enabled. Mondays 10:00 Asia/Yerevan. Last run 2026-11-23, failed.
+- `arman-slack-watch`: paused. Last run 2026-11-25.
+- `grok-bots-daily-sync`: paused. Daily 22:00 Asia/Yerevan. Last run 2026-11-24, failed.
+- `usage-95-push-to-github`: enabled. New since the last sync. Every 4 hours, from 9:00 to 21:00 Asia/Yerevan. Last run 2026-12-13 16:54, succeeded. Its saved prompt was not exported in this pass.
+
+Edgar's words for the usage push: "when grokbot reaches 95% of usage push to github".

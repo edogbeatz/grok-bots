@@ -88,3 +88,13 @@ What this pass recorded:
 - New wiki notes: scrubbed UX eval digest and a spec summary for `zappi-ux-judge-agent-side`, a test-loop checklist and log digest for `zappi-qa`, a discovery note for `zappi-test-swarm`, and an index for `zappi-researcher`. Pot names, ids, and balances were removed.
 - Left out on purpose: screenshots, raw test logs and vendor dumps, browser profiles, secrets folders, and large raw research files.
 - Secret scan: no secrets, tokens, email addresses, phone numbers, pot ids, or balances.
+
+## 2026-12-13 usage-push sync bundle
+
+Edgar's routine `usage-95-push-to-github` started this sync. Edgar's words: "when grokbot reaches 95% of usage push to github". This pass only prepared files. It did not commit, push, or open a pull request. The rule 3 exception still applies to edogbeatz/grok-bots only.
+
+- Skills: added `stacker-news` (18 skills now). Updated `zappi-pot`, `zappi-send-fee-check`, and `zappi-motion-system` from the newer live copies. Kept the PR 8 Spark wording in `zappi` and `zappi-rail-review`.
+- New bot folders: `zappi-tiktok-scout`, `zappi-ugc-hooks` (briefs from the live profiles), `zappi-reddit` (brief from the live profile), `stacker-news`, and `telegram-zappi-ops` (empty briefs; not invented). The repo now has 36 bot folders.
+- Routines: `grok-bots-daily-sync` is paused. `usage-95-push-to-github` is new and enabled. `weekly-bot-design-check` is enabled. `arman-slack-watch` stays paused.
+- Facts recorded: the 2026-12-08 Spark approval and PR 8 merge, the 2026-12-10 close of zappi wiki PR 1104, and the 2026-12-10 zappi-growth repo.
+- Secret scan: no secrets, tokens, zpc_ values, private keys, email addresses, phone numbers, pot ids, or balances.

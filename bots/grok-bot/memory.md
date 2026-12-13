@@ -86,3 +86,12 @@ Watch cursors live in `/workspace/arman-watch/last_seen.json` on the box. The fi
 ## Not a memory fact
 
 Open questions stay in [status.md](status.md). Do not save them as rules.
+
+## 2026-12-13 additions (Asia/Yerevan)
+
+- (2026-12-08) Edgar approved the Spark wording. His answer on the widget: "Yes, we can say Spark. Merge PR 8." grok-bots PR 8, "Say Spark in product copy", merged to main as 8903355.
+- (2026-12-08) Product copy may and should say Spark. It never says Orchestra, Flashnet, or Nest. Network id spark is labelled "Spark". See [context/standing-rules.md](../../context/standing-rules.md) rule 11.
+- (2026-12-10) Edgar closed zappi wiki PR 1104 without merging. That PR added the AI reactions kit to the zappi repo wiki.
+- (2026-12-10) A private growth repo, zappi-growth, was created on Origin. It holds the AI reaction-hook playbook, the caption bank, the TikTok Claude Code research, and briefs for zappi-tiktok-scout and zappi-ugc-hooks. The kit files are not copied here.
+- (2026-12-10) Two new bots: zappi-tiktok-scout and zappi-ugc-hooks. See [bots/zappi-tiktok-scout/](../zappi-tiktok-scout/) and [bots/zappi-ugc-hooks/](../zappi-ugc-hooks/).
+- (2026-12-13) Routines: `grok-bots-daily-sync` is paused. `usage-95-push-to-github` is new and enabled. See [routines.md](routines.md).

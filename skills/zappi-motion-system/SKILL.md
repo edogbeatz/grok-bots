@@ -149,4 +149,4 @@ Note: "pot" is now "Agent Wallet" in all scripts and on-screen copy.
 
 ### Copy rules
 - Example amounts and names are labelled synthetic in the brief; never real balances.
-- Product copy may and should say Spark. It never says Orchestra, Flashnet or Nest. Dollars = USDB. Only claims Edgar or the product source gave.
+- Product copy may and should say Spark, and may say USDB. Text never says Orchestra, Flashnet or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). Dollars = USDB. Network id `spark` is labelled "Spark". Only claims Edgar or the product source gave.

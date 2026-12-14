@@ -34,7 +34,7 @@ One all-in quote and one confirm, showing gross, then network fee, then net rece
 - `scanner_unavailable` shows as PanelError with a 60 s stale time.
 - Spark invoices fail closed on paste.
 - The 501 paste fallback must not sign locally after `broadcastStarted`.
-- Say Spark in UI copy. Do not say Orchestra, Flashnet, or Nest. Label network id spark "Spark".
+- Say Spark in UI copy, and USDB may be said. Text never says Orchestra, Flashnet, or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). Label network id spark "Spark".
 
 ## Report
 Lead with a verdict: aligned, wiki stale, code stale, or vendor changed. State the refs and SHAs read, and say if this skill's repo copy is missing. Then a markdown table sorted by severity with columns Severity, Layer (article / wiki / web / nest), Location, Finding. Each finding gives the article URL and fetch date, wiki vs code vs article, wallet vs pot, and whether the fee is shown, quoted, deducted, or recorded. Keep implemented, tested, merged, and deployed distinct. Terse, tables over prose.

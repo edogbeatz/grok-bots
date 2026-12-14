@@ -34,4 +34,4 @@ The lines above say "Chat size at export: 1 messages" and "Never actually used y
   - 12:07 PM (t26u): "so i want to show a usecase of a pt that we can use for example to automate stacker news comments etc for example if its ethical".
   - 3:33 PM (t29u): "I don't think this swap between Bitcoin and dollar with the quote upfront is a good selling point. Just swap between Bitcoin and dollars".
   - 3:57 PM (t30u): "we also have spending limit for agent wallets".
-- Product copy rule applies: the public post must not name Spark, Orchestra, Flashnet or Nest. The Zappi bot flagged this on 2026-12-07 and asked Edgar to decide.
+- Product copy rule applies: the public post may and should say Spark, and may say USDB. Text never says Orchestra, Flashnet or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). The Zappi bot flagged the old ban on 2026-12-07 and asked Edgar to decide.

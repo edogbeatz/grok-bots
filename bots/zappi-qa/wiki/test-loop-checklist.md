@@ -9,9 +9,10 @@ Hard limits (every run): move no money (no send, swap, withdraw, deposit), creat
 
 Copy rules to assert on every user-visible surface:
 
-- Never say Spark, Orchestra, Flashnet, or Nest in product copy.
+- Product copy may and should say Spark, and may say USDB. Text never says Orchestra, Flashnet, or Nest.
+- Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money).
 - Dollars = USDB.
-- Network id `spark` shows as "Zappi".
+- Network id `spark` is labelled "Spark".
 - Internal type names, file names, and API fields may keep vendor names.
 
 ## Connector and live catalog

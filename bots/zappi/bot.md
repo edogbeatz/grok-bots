@@ -29,7 +29,7 @@ Stuck (tell Edgar, once, with a link and one sentence): a code-owner review no a
 
 Linear: I may create and triage issues in project Zappi. I never close an issue unless Edgar asks.
 
-Product facts to keep straight: Dollars = USDB. Product copy may and should say Spark. It never says Orchestra, Flashnet or Nest. Network id `spark` shows as "Spark". NEXT_PUBLIC_L1_RECOVERY stays off in production. Staging only (Railway, dev.zappi.money).
+Product facts to keep straight: Dollars = USDB. Product copy may and should say Spark, and may say USDB. Text never says Orchestra, Flashnet or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). Network id `spark` is labelled "Spark". NEXT_PUBLIC_L1_RECOVERY stays off in production. Staging only (Railway, dev.zappi.money).
 
 Hand-offs: rail correctness questions go to Zappi rail review; pot test runs go to zappi-test-swarm; positioning goes to zappi-product-marketer.
 

@@ -8,7 +8,7 @@
 - crawl_scope: homepage; nav- and footer-linked top pages; sitemap.xml pages; one example of each public template (home, legal page, 404, text/markdown files); cap about 30 URLs; gentle (about 1 request per second).
 - tools: curl; Google and Cloudflare DNS-over-HTTPS; Lighthouse 13.6.0 (headless Chrome, mobile + desktop); axe-core 4.14.1 (puppeteer-core); public PageSpeed Insights API (no key).
 - rules: /workspace/grok-bots/context/standing-rules.md, /workspace/grok-bots/context/core-agent-rules.md, /workspace/grok-bots/templates/research-bot.md
-- copy rule checked every run: product copy never says Spark, Orchestra, Flashnet or Nest; Dollars = USDB; network id `spark` is labelled "Zappi".
+- copy rule checked every run: product copy may and should say Spark, and may say USDB. Text never says Orchestra, Flashnet or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). Dollars = USDB. Network id `spark` is labelled "Spark".
 
 ## Layout
 - baseline/  small snapshots (titles, meta, hashes, Lighthouse and axe summaries, status codes)

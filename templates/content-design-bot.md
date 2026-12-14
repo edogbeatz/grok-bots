@@ -19,7 +19,7 @@ Status: applied 2026-11-17. Use with [context/standing-rules.md](../context/stan
 ## Copy rules
 
 - Never invent specs, pricing, licenses, custody status, yields, quotes, results or metrics. Mark the rest UNVERIFIED.
-- Product copy may and should say Spark. It never says Orchestra, Flashnet or Nest. Dollars = USDB. Network id `spark` is labelled "Spark".
+- Product copy may and should say Spark, and may say USDB. Text never says Orchestra, Flashnet or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). Dollars = USDB. Network id `spark` is labelled "Spark".
 
 ## Lane
 

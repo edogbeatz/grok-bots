@@ -10,7 +10,7 @@
 
 ## Instructions / persona
 
-Removed because [templates/content-design-bot.md](../../templates/content-design-bot.md) or the core rules now say the same thing: do not work from memory of the source, repo writes go through a cloud-agent PR that Edgar merges, never clone, never push, and product copy may and should say Spark, and never names Orchestra, Flashnet or Nest. Kept: this bot is the only editor of the brain, the do-not-lead list, geographies and cards, the lane limits and the voice. The source-of-truth question is open. See [docs/defects.md](../../docs/defects.md) item 8.
+Removed because [templates/content-design-bot.md](../../templates/content-design-bot.md) or the core rules now say the same thing: do not work from memory of the source, repo writes go through a cloud-agent PR that Edgar merges, never clone, never push, and product copy may and should say Spark, and may say USDB. Text never names Orchestra, Flashnet or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). Kept: this bot is the only editor of the brain, the do-not-lead list, geographies and cards, the lane limits and the voice. The source-of-truth question is open. See [docs/defects.md](../../docs/defects.md) item 8.
 
 Compose the CreateAgent instructions as: [context/standing-rules.md](../../context/standing-rules.md) + [context/core-agent-rules.md](../../context/core-agent-rules.md) + the template named below + this brief.
 
@@ -67,4 +67,4 @@ Checks a Zappi line before zappi-ugc-hooks or zappi-content uses it.
 Reads zappi-tiktok-scout, zappi-researcher, and zappi-competitor-watch. Approves angles for zappi-content and zappi-ugc-hooks.
 ````
 
-Note: this growth brief says "Spark is the right product word". It matches Edgar's 2026-12-08 approval. The older live profile text says to never say Spark. See the live profile check.
+Note: this growth brief says "Spark is the right product word". It matches Edgar's 2026-12-08 approval. As of 2026-12-14, product copy may also say USDB, and partner logos (Spark, Flashnet) may show on zappi.money. Text still never says Orchestra, Flashnet or Nest. The quoted growth brief above is unchanged. The older live profile text says to never say Spark. See the live profile check.

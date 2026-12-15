@@ -125,3 +125,8 @@ Edgar asked: "can you push all the info to grok bot to github and merge it". Thi
 - Not added: WarWin frontend and VPN files, large research copies, images, and bundles. WarWin VPN files hold access settings and are never copied.
 - Secret scan: see the bundle summary.
 
+## 2026-12-15 skill sync
+
+- Added skill `zappi-chat-ui-cards`. The skills folder went from 18 skills to 19. The other 18 were not edited.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

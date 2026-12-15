@@ -5,12 +5,16 @@ description: >-
   beat-grid briefs, or editable HTML films (easings, product spring, press
   scales, human tap pacing, focus zoom, 60fps Playwright film workflow),
   including music-led chat-UI promo films (push-in camera, slates, logo reveal).
+  Also use it to prepare or review a film that an AI model (GPT-6.3 Astra)
+  writes as code, to use the Zappi design and motion tokens, or to add the 3D
+  depth camera.
 ---
 # Zappi Motion System (Anime.js 5 & Showcase Films)
 
 Superminimal product motion for Zappi showcases: warm paper, ink, Geist, one job on screen.
 
 Source of truth: `.agents/skills/motion-system/` in `edogbeatz/zappi-www` (`SKILL.md`, `easing.md`, `springs.md`, `film.md`).
+Motion kit: `zappi-motion-kit/` (box: `/workspace/zappi-motion-kit/`). It holds the tokens, the Astra prompt kit, the storyboard template and the critique checklist. See sections 5 to 8.
 Scope split: Landing-page product-sheet vignettes (contacts, Grokbot, swap, key wave) stay on GSAP in `.agents/skills/preview-motion/SKILL.md` and `components/home/preview-motion.ts`. Do not add a second spring to a vignette. Use this skill for shared curves, Anime.js 5 animations, and rendered showcase films.
 
 ## 1. Visual style
@@ -105,15 +109,56 @@ Before writing any code, present the state list mapped to the beat grid and wait
 - `12–14s`: Closing, cursor returns, opening button, exact seam
 
 ### Step 3: Build & render
-1. **One editable HTML file** using Anime.js 5 and a paused timeline. `seek(t)` sets every visible property deterministically. No CSS transitions, no timers, no internal clock.
-2. **Parameterized timing constants:** define every beat duration and keyframe offset as named constants so re-cutting length (e.g. 14s ↔ 20s) reflows the whole timeline cleanly.
+1. **One editable HTML file** using Anime.js 5 and a paused timeline. `seek(t)` sets every visible property deterministically. No CSS transitions, no timers, no internal clock. Expose `window.seek(t)`, `window.__seek`, `window.DURATION`, `window.CLICKS`, `window.TIME` and `window.ready` (contract: `explainer-video-render` section 1).
+2. **Parameterized timing constants:** define every beat duration and keyframe offset as named constants built from tokens (section 5) so re-cutting length (e.g. 14s ↔ 20s) reflows the whole timeline cleanly.
 3. **Eases & springs:** imported `cubicBezier(...)` helpers and `productSpring` (use `.stretch(ms)` to fit a beat). No `onComplete` on scrubbed springs.
 4. **Sound placement:** lock UI click sounds to beat transients (`start = visualTime − peakOffset`). When music is added, measure the downbeat, start on it, and tune UI click pitches to the track's key. Clicks-only (zero music) remains a valid minimal finish.
 5. **Beat-frame QA first:** render one frame per beat with Playwright and inspect for off-grid timing, crowding, or phone-size readability before rendering the full video.
 6. **Full render:** Playwright at 60fps, one sample per frame (`i / 60` for `i = 0 .. duration * 60 − 1`; do not append a duplicate first frame). No subframe blending and no `tmix`.
 7. **Verify:** confirm duration, resolution, and 60fps with `ffprobe` and show stills.
 
-## 5. Promo film mode (chat-UI product promo)
+## 5. Tokens (one source for color, type, space, motion)
+
+Every Zappi film reads its values from `zappi-motion-kit/tokens/`: `tokens.json` (W3C-style, each token names its source file and line), `tokens.css` (CSS variables) and `tokens.js` (ES module for Anime.js).
+
+- Groups: color (palette, light, dark), typography (family, weight, ui roles, film roles), space, radius, border, shadow, motion (duration, delay, easing, spring, press, film, camera, camera3d), depth, audio.
+- **Rule:** no raw hex, no raw milliseconds, no invented easing, spring, size or radius in a scene. Use `var(--token)` in CSS and `tokens.js` in tweens. Build easings with `makeEases({ cubicBezier, spring })`.
+- A value with no token goes in a `PROPOSALS` block in the script, with a reason. It is also listed for Edgar. It is not a token until Edgar agrees.
+- Lint: `node zappi-motion-kit/tokens/validate-tokens.mjs <scene.html>`.
+- The tokens come from `edogbeatz/zappi-www` (`app/globals.css`, `components/home/preview-motion.ts`, `video/website/*`). Gaps are in `tokens/TOKENS-GAPS.md`. Rebuild with `node tokens/build-tokens.mjs` when the repo changes.
+- Tokens beat this skill if they differ. Then fix the skill.
+
+## 6. Astra workflow (an AI model writes the film)
+
+Edgar runs GPT-6.3 Astra himself, in ChatGPT Work or Codex. No agent calls it. The pattern is: storyboard, code, render, give the video back to the model for critique, fix.
+
+1. **Storyboard.** Fill `STORYBOARD-TEMPLATE.md` (time, beat, camera move, depth focus, UI action, sound cue, copy). Edgar approves it.
+2. **Code.** Edgar attaches `tokens.js`, `tokens.css`, `camera3d.js`, `CAMERA3D.md`, the storyboard and the checklist. He pastes the system prompt and the step B prompt from `ASTRA-PROMPT-KIT.md`.
+3. **Hand back.** Edgar sends the HTML file and Astra's notes. The reviewer checks it against `CRITIQUE-CHECKLIST.md`. Blockers: contract, tokens, seam, copy.
+4. **Critique and fix.** Astra watches the render (video and sound) and scores itself. Then the fix prompt. Repeat until no blocker fails.
+5. **Render and verify** only when Edgar says so (section 4, steps 5 to 7).
+
+Rules for the prompt and the review:
+- The storyboard is the source of truth for timing and copy. Astra adds no copy, number or claim.
+- Astra claims a check only if it ran it. Otherwise it writes "not run".
+- One hero shot may use persistent mode. Give it a pass/fail target.
+- Copy rules: follow standing rule 11 in `context/standing-rules.md` (Spark and USDB are allowed; never Orchestra, Flashnet or Nest). Use only the words the storyboard gives. Swap copy is "Swap between Bitcoin and dollars".
+
+## 7. 3D depth camera
+
+Spec: `motion/CAMERA3D.md`. Code: `motion/camera3d.js` (in `/workspace/zappi-showcase-film/` for now). It is a draft from this project.
+
+- 5 named depth planes (px): `bg` 0, `surface` 14, `content` 30, `action` 50, `overlay` 64. Put `data-z` on containers. A child's value is relative to its parent plane.
+- Moves: `tilt`, `drift`, `settle`, `pushIn`, `explode`, `restack`, `assemble`, `liftAway`, `resetDepth`. Add them in time order per property.
+- Limits: tilt 14° or less; front pose (3° or less) while the cursor taps; no camera move while the cursor arrives or hesitates; one exploded moment per film; opacity on flat leaves only; no `will-change`, blur or glow.
+- Seek-safe: after every seek call `cam.apply()`. After the last move call `cam.assertSeam()`.
+- Use the 3D camera when depth is the point (layers, "separate Agent Wallet"). Use the 2D focus zoom (section 4) when it is not.
+
+## 8. Review
+
+Score every film file with `CRITIQUE-CHECKLIST.md` (sections R contract, Z tokens, T timing, C camera, D depth, X quality, S seam, A sound, K copy). Any FAIL in R, S, K or Z blocks. Mark a check "not checked" when it needs a render that has not run. Do not guess.
+
+## 9. Promo film mode (chat-UI product promo)
 
 Use when Edgar wants a longer, music-led promo where the real UI tells the story (style reference: the Grok Bot travel promo, https://x.com/bot/status/2123121401762918718, 36s, 1920×1080). Copy the *structure and camera language*, never the other product's colors, fonts or copy. Zappi's visual style (section 1), easings (section 2) and product spring (section 3) still win.
 

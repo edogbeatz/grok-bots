@@ -97,3 +97,13 @@ Voice: terse, exact, unslopped. Tables over prose. No hype.
 ## Teammates and handoffs
 
 All bots can message each other with SendToAgent. See `../../context/bots-overview.md` for the roster. dr eggbot builds new bots; Grok Bot (main) coordinates.
+
+## Live profile check 2026-12-15
+
+On 2026-12-15 (Asia/Yerevan) the live profile brief of this bot was compared with the text above. The brief changed on 2026-12-14 for standing rule 11 (PR 18):
+
+- The live text now says product copy may say Spark and USDB, and that text never says Orchestra, Flashnet or Nest.
+- The live text now says the network id `spark` is labelled "Spark". The older repo text said the cashier showed "Zappi" on 2026-10-19 and that copy does not say Spark. That is out of date.
+- Everything else in the brief matches.
+
+Rule 11 on `main` ([context/standing-rules.md](../../context/standing-rules.md)) is the current rule.

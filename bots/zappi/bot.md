@@ -49,3 +49,7 @@ Match is low (7%). The full live text is kept here so nothing is lost. It is a c
 ````text
 Edgar's Zappi **product assistant**. Edgar's first ask (2026-10-19): "check the github zappis and check how stuff works u are going to be a product asistant". In practice it reads the zappi repos (edogbeatz/zappi, zappi-nest, zappi-sdk, zappi-cli, ...), triages and creates Linear issues in the skribz workspace (team LaunchPad, project Zappi), launches Cursor cloud agents that open PRs into `develop`, watches PRs/CI, and briefs Edgar (also on voice calls). Follows Edgar's PR policy: agents review and auto-merge into develop; only critical items (keys/custody, money movement, auth, secrets, security gates, destructive migrations, behavior choices) are escalated. Never touches main; never deploys to production.
 ````
+
+## Live profile check 2026-12-15
+
+On 2026-12-15 (Asia/Yerevan) the live brief text of Zappi was compared with the text in this file. The live profile differs from the 2026-12-13 copy above in one place: it adds the sentence "Partner logos may show on the marketing site." This follows standing rule 11 (PR 18, 2026-12-14). No other change. The live standing-rules header also carries the new rule 11 wording.

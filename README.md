@@ -47,3 +47,6 @@ The 2026-11-19 snapshot names a live bot `zappi-legal`. This repo has a folder f
 Tell the new Grok Bot: *"Read github.com/edogbeatz/grok-bots and follow MIGRATION.md, then BOOTSTRAP.md."*
 
 Update 2026-12-13: the repo has 36 bot folders and 18 skills. `stacker-news` is the 18th skill. Five bots were added on 2026-12-13: `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-reddit`, `stacker-news`, and `telegram-zappi-ops`. Growth roles from the private Origin repo zappi-growth are in the `bot.md` of seven bots.
+
+Update 2026-12-15: the repo now has 39 bot folders and 18 skills. Three bot folders were added on 2026-12-15 from the live profiles, with empty briefs: `zappo`, `zap`, and `bot`. `stacker-news` was recreated on 2026-12-14 with a new live id. Eight repo bot folders are not on the live profile list of Ari's account. See [context/bots-overview.md](context/bots-overview.md) and [SYNC.md](SYNC.md).
+

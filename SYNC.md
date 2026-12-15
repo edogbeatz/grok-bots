@@ -110,3 +110,18 @@ Edgar asked for a second, complete pass: "all dont forget about briefings and th
 - Other bots: a cheap search of 21 transcripts after 2026-12-07 found no routine or memory change. 14 had no activity since then. Not a deep read.
 - Counts: README, MIGRATION, and BOOTSTRAP now say 36 bot folders and 18 skills.
 - Secret scan: see the bundle summary.
+
+## 2026-12-15 full sync (manual, after PR 18)
+
+Edgar asked: "can you push all the info to grok bot to github and merge it". This pass builds on `main` at `b679491` (PR 18, 2026-12-14). A cloud agent opens the pull request. This pass only prepared files. It did not commit, push, or open a pull request.
+
+- Rule 11: PR 18 changed product copy rule 11 (Spark and USDB allowed; partner logos on zappi.money; never Orchestra, Flashnet or Nest). Live profile checks were added to `zappi`, `zappi-rail-review`, and `zappi-ux-judge-agent-side`. They are the only briefs whose live text changed since 2026-12-13. The other live briefs still match. The live briefs of RedGreen, Zappi QA, Zappi Plugin Test, Higgsfield, zappi-explainer-animation, and warwin.casino are short or say "unknown". The repo holds more text for them (from chats). Not changed. The other live briefs match the repo.
+- `stacker-news`: recreated 2026-12-14. Old id `d121a86f` is gone. New id `390956f3`. Live brief copied into `bots/stacker-news/bot.md` as a dated section.
+- New bot folders from the live profiles, with empty briefs and short "observed use" notes (not invented): `zappo`, `zap`, `bot`. The repo now has 39 bot folders.
+- Live roster: 31 live bots. Eight repo folders are not on the live list: `zappi-daily-security`, `zappi-plugin-watch`, `zappi-reddit`, `zappi-test-swarm`, `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-ux-judge-ui-side`, `telegram-zappi-ops`. Folders stay. NEEDS EDGAR.
+- Skills: `zappi-motion-system` merged (live sections 5 to 8: tokens, Astra workflow, 3D camera, review; the promo film section from `main` kept as section 9; "Agent Wallet" wording from `main` kept; the old copy rule line was replaced with a pointer to rule 11). `explainer-video-render` updated from the live copy (Anime.js and Astra review notes). `zappi`, `zappi-pot`, `zappi-rail-review`, `zappi-send-fee-check`: the live copies are older than `main` (they still say "Don't name Spark" or lack the allowance text), so `main` is kept. `stacker-news` is on `main` but not on the live skill list (17 live, 18 on `main`). Counts stay at 18.
+- Ari: routines checked live on 2026-12-15 (`grok-bots-daily-sync` is enabled; `usage-95-push-to-github` is not on Ari's live list). Memory got a 2026-12-15 section.
+- Wiki (text only): RedGreen banner notes; Zappi motion kit and 3D camera notes; Spark, Flashnet and x402 research for pots paying Monid.
+- Not added: WarWin frontend and VPN files, large research copies, images, and bundles. WarWin VPN files hold access settings and are never copied.
+- Secret scan: see the bundle summary.
+

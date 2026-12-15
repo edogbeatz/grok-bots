@@ -92,3 +92,12 @@
 - **Warwin:** warwin-marketer (go-to-market plan, calendar, copy for Argentina) briefs warwin.casino (the designer bot) and relays Edgar's picks.
 - **CareTrace:** caretrace-app (small verified PRs on CareTraceApp via Cursor cloud agents), caretrace-explainer (explainer videos, PRs to CareTraceVideo).
 - **Other:** exhlab-m2-product (EXHLAB M2 app research), esp-toy-research (ESP voice toy), founder-move-scout (UAE/Canada visas and investors; tracker in /workspace/founder-move/). Contra and Zappi UI are new on Ari's account as of 2026-12-03. Both briefs are empty. Do not invent them.
+
+## Live roster check 2026-12-15
+
+Checked on 2026-12-15 (Asia/Yerevan) against the live profile files of Ari's account. The table above is not changed.
+
+- `stacker.news`: the old id `d121a86f-a060-4d45-bffe-53d0f95ee090` is gone. The bot was recreated on 2026-12-14 with the live id `390956f3-f451-4ee5-851d-02454ca00362` (serverId `47931235`). It has a brief now. See [bots/stacker-news/bot.md](../bots/stacker-news/bot.md).
+- New live bots, empty briefs, not invented: Zappo (`1b21a355-213c-4ef6-93f6-f81b57491d65`, serverId `48170668`) in [bots/zappo/](../bots/zappo/); Zap (`7172d05b-d5c8-426e-823b-b76f5460a0ea`, serverId `48185472`) in [bots/zap/](../bots/zap/); Bot (`c9739434-bed0-470f-8f0f-5304916ad022`, serverId `48367825`) in [bots/bot/](../bots/bot/).
+- Not on the live profile list: `zappi-daily-security`, `zappi-plugin-watch`, `zappi-reddit`, `zappi-test-swarm`, `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-ux-judge-ui-side`, `telegram-zappi-ops`. Their folders and rows stay. Not known whether they were deleted. NEEDS EDGAR.
+- Live profile count: 31 bots, including Ari. The repo has 36 older folders plus 3 new ones (39).

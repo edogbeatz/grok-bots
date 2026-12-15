@@ -51,3 +51,7 @@ The weekly routine is not confirmed live. See [routines.md](routines.md).
 ## Teammates and handoffs
 
 Sibling: [zappi-ux-judge-ui-side](../zappi-ux-judge-ui-side/) judges the web app. This bot judges the Zappi MCP. Ari coordinates. See [context/bots-overview.md](../../context/bots-overview.md).
+
+## Live profile check 2026-12-15
+
+On 2026-12-15 (Asia/Yerevan) the live brief was compared with the text above. One change: the live text now says "internal words (Orchestra, Flashnet, Nest)" are the words to flag in copy. It no longer lists Spark as a banned word. This follows standing rule 11 (PR 18, 2026-12-14). Everything else matches.

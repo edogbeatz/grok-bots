@@ -111,3 +111,14 @@ Behaviour, as described on 2026-12-13:
 - It stops if `/workspace/handoff/usage-push-last.txt` already holds the current reset.
 - Otherwise it asks the main bot to sync, and it may merge to `main` under the grok-bots exception. The result is the same kind of pull request as PR 7 (2026-11-29) and PR 16 (2026-12-13).
 - Weekly reset on 2026-12-13: Wednesday 2026-12-16 at 14:07 Asia/Yerevan.
+
+## 2026-12-15 check (Asia/Yerevan)
+
+Live states of Ari's routines, read on 2026-12-15 at 17:40 Asia/Yerevan. This section wins over older statements above that disagree. Nothing above was deleted.
+
+- `weekly-bot-design-check`: enabled. Mondays 10:00 Asia/Yerevan. Last run 2026-12-14 10:00, succeeded. Prompt and cron unchanged.
+- `grok-bots-daily-sync`: enabled. Daily 22:00 Asia/Yerevan. Last run 2026-12-14 22:32, succeeded. The 2026-12-13 section above says "paused". That is wrong for Ari's account: the routine is enabled. Prompt and cron unchanged.
+- `arman-slack-watch`: paused. Every 30 minutes from 9:00 to 21:30 Asia/Yerevan. Last run 2026-11-29. Do not reset `/workspace/arman-watch/last_seen.json`.
+- `usage-95-push-to-github`: not on Ari's live routine list as of 2026-12-15. The section above that describes it stays as history. The routine may belong to another bot or session. Do not recreate it unless Edgar asks. His words for the idea were: "when grokbot reaches 95% of usage push to github".
+
+The 2026-12-15 full sync was a manual pass. It followed Edgar's ask: "can you push all the info to grok bot to github and merge it". The PR is opened by a cloud agent.

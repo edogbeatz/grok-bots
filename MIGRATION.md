@@ -110,6 +110,10 @@ The 2026-12-13 usage-push sync added one skill. Install it word for word. The sk
 
 - `stacker-news`
 
+The 2026-12-15 skill sync added one skill. Install it word for word. The skills folder now has 19 skills.
+
+- `zappi-chat-ui-cards`
+
 ## 5. Create the routines
 
 Open [bots/grok-bot/routines.md](bots/grok-bot/routines.md).
@@ -195,6 +199,7 @@ Tell Edgar the result in the core report format: Result, Changes, Proof, Risks.
 - [ ] `/workspace/arman-watch/last_seen.json` exists. It was read and left as it was. It was not invented and not copied into the repo.
 - [ ] `ux-writing-review`, `web-interface-guidelines`, and `zappi` are installed. `zappi-pot` was not edited.
 - [ ] `japanese-fantasy-background-art`, `zappi-motion-system`, and `stacker-news` are installed. The skills folder has 18 skills.
+- [ ] `zappi-chat-ui-cards` is installed. The skills folder has 19 skills.
 - [ ] The Zappi `quote_send` saved send rule is loaded. The address is not in the repo.
 - [ ] `/workspace/bot-design-check/` and `/workspace/handoff/daily/` exist.
 - [ ] The connector list in section 6 was shown to Edgar. Nothing was connected with a pasted token.
@@ -246,3 +251,5 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 - The rule 3 exception is unchanged. It is edogbeatz/grok-bots only.
 
 The 2026-12-13 sync added one skill, `stacker-news`. Install it word for word. The skills folder now has 18 skills. `zappi-pot`, `zappi-send-fee-check`, and `zappi-motion-system` were updated from newer live copies.
+
+The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it word for word. The skills folder now has 19 skills.

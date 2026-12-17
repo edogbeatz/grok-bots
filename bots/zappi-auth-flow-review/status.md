@@ -1,3 +1,8 @@
+# Status: zappi-auth-flow-review (as of 2026-12-17, Asia/Yerevan)
+
+- Not in the live bot list as of 2026-12-17. The folder stays. Do not delete it. The deleted-agents record was updated 2026-12-17 21:25 Asia/Yerevan and does not store names, so the deletion is UNVERIFIED by name.
+- The brief below this note is the 2026-12-03 copy. It was not rewritten.
+
 # Status: zappi-auth-flow-review (as of 2026-12-03, Asia/Yerevan)
 
 - New on Ari's account. Not in edogbeatz/grok-bots main before this sync.

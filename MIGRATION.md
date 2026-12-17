@@ -253,3 +253,14 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 The 2026-12-13 sync added one skill, `stacker-news`. Install it word for word. The skills folder now has 18 skills. `zappi-pot`, `zappi-send-fee-check`, and `zappi-motion-system` were updated from newer live copies.
 
 The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it word for word. The skills folder now has 19 skills.
+
+## 2026-12-17 daily sync
+
+- Date: 2026-12-17 (Asia/Yerevan). No skill was added or removed. The skills folder still has 19 skills.
+- `explainer-video-render` now includes sections 6 to 10 from the live skill. Two cross-references point at the renumbered `zappi-motion-system` sections (film vault is 11, React Bits is 12).
+- `zappi-motion-system` was merged. The promo film section stays as section 9. "Agent Wallet" wording stays. The section 6 copy-rules line still points at standing rule 11. New sections 10 to 15 come from the live skill.
+- Live roster: 32 bots. SimpleBook and Voice Agent Implementation are new. Empty. Do not invent one. No brief and no folder. `zappi-auth-flow-review` is not in the live list as of 2026-12-17. Its folder stays. The repo still has 39 bot folders.
+- Connectors, names only: Twilio-docs is connected. Elevenlabs needs auth. See [context/connectors.md](context/connectors.md).
+- Routines were not edited. Prompts and schedules are unchanged from 2026-12-16.
+- Memory: 2026-12-16 profile facts and the workstream `wife-armenian-residency-and-citizenship` are in [bots/grok-bot/memory.md](bots/grok-bot/memory.md). No email address was added.
+- Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only.

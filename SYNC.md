@@ -130,3 +130,15 @@ Edgar asked: "can you push all the info to grok bot to github and merge it". Thi
 - Added skill `zappi-chat-ui-cards`. The skills folder went from 18 skills to 19. The other 18 were not edited.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-17 daily sync
+
+Scheduled `grok-bots-daily-sync` for 2026-12-17. This pass prepares a pull request against `main`. It does not merge. It does not push to `main`.
+
+- Skills: still 19. No skill added or removed. `explainer-video-render` replaced with the live file (only new sections 6 to 10; two cross-references retargeted). `zappi-motion-system` merged: repo promo film section stays as section 9, Agent Wallet wording stays, section 6 copy-rules line stays, live sections added as 10 to 15.
+- Memory: 2026-12-16 profile facts and workstream `wife-armenian-residency-and-citizenship` added to [bots/grok-bot/memory.md](bots/grok-bot/memory.md). No email address.
+- Bots: live count 32. SimpleBook and Voice Agent Implementation added to the lists. Empty. Do not invent one. No brief and no folder. `zappi-auth-flow-review` marked as not in the live list as of 2026-12-17. Folder stays. Repo still has 39 bot folders.
+- Connectors, names only: Twilio-docs connected. Elevenlabs needs auth.
+- Routines: unchanged. Prompts were not edited.
+- Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

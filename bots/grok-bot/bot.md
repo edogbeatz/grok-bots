@@ -101,9 +101,14 @@ The 2026-11-23 Ari roster has 22 live agent folders: Ari plus these 21 teammates
 
 On 2026-12-03 the original account also had three teammates that were missing from the list above. Folders already exist from the same-day Ari sync. This pass does not add a second copy and does not invent a brief.
 
-- `zappi-auth-flow-review`: reviews the Zappi auth flow. Reports Result, Changes, Proof, and Risks. This scheduled pass did not export a brief. The Ari brief already in [bots/zappi-auth-flow-review/bot.md](../zappi-auth-flow-review/bot.md) stays. See [status.md](../zappi-auth-flow-review/status.md).
+- `zappi-auth-flow-review`: reviews the Zappi auth flow. Reports Result, Changes, Proof, and Risks. This scheduled pass did not export a brief. The Ari brief already in [bots/zappi-auth-flow-review/bot.md](../zappi-auth-flow-review/bot.md) stays. See [status.md](../zappi-auth-flow-review/status.md). As of 2026-12-17 it is not in the live bot list. The folder stays. Deletion by name is UNVERIFIED.
 - Zappi UI: empty brief. See [bots/zappi-ui/status.md](../zappi-ui/status.md).
 - Contra: empty brief. See [bots/contra/status.md](../contra/status.md).
+
+On 2026-12-17 the live list has 32 bots. Two are new. Both descriptions are empty. Empty. Do not invent one. No brief and no folder were created.
+
+- SimpleBook. Profile created 2026-12-17 11:16 Asia/Yerevan.
+- Voice Agent Implementation. Profile created 2026-12-17 12:07 Asia/Yerevan.
 
 ## Open items
 

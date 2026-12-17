@@ -55,3 +55,10 @@ Ask Edgar before Agent Vault or Composio. Do not connect Railway unless Edgar as
 | Railway (skill) | Zappi staging | dev.zappi.money runs on server `railway-hikari`. The 17:10 addendum says the main bot has no Railway access. Do not connect it unless Edgar asks. |
 
 Box state worth recreating: `/workspace/founder-move/` (tracker.md, log.md), `/home/box/agent-data/rail-watch/` (rail snapshot), `/workspace/warwin/` (exports, routine_state), `/workspace/site-audit/SETUP.md`, `/workspace/arman-watch/last_seen.json` (exists as of 2026-11-23 and was not reset on 2026-11-29; do not copy it into this repo; do not reset it; DM `D0CFX3D2TEZ`, #bots `C0CKZUSP03S`), `/workspace/bot-design-check/` (weekly JSON; first baseline 2026-11-23, no gate breaches), `/workspace/handoff/daily/` (daily sync snapshots).
+
+## Status list 2026-12-17 (names only)
+
+Added from the 2026-12-17 status list. Names only. No tokens. The older sections above were not rewritten.
+
+- Twilio-docs: connected. It is a docs connector.
+- Elevenlabs: needs auth.

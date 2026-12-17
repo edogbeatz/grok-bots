@@ -1,4 +1,13 @@
-# Status: Ari (Grok Bot) (as of 2026-12-06, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-17, Asia/Yerevan)
+
+## Check on 2026-12-17, Asia/Yerevan
+
+- Routines unchanged from 2026-12-16. Prompts were not edited. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused.
+- Skills: 19 skills. None added or removed. `explainer-video-render` and `zappi-motion-system` were updated. Standing rules were not edited.
+- Live roster: 32 bots, including Ari. The repo still has 39 bot folders.
+- New live bots, empty descriptions: SimpleBook (profile created 2026-12-17 11:16 Asia/Yerevan) and Voice Agent Implementation (profile created 2026-12-17 12:07 Asia/Yerevan). Empty. Do not invent one. No brief and no folder.
+- `zappi-auth-flow-review` is not in the live bot list as of 2026-12-17. The folder stays. The deleted-agents record does not store names, so the deletion is UNVERIFIED by name.
+- Connectors, names only: Twilio-docs is connected. Elevenlabs needs auth. See [context/connectors.md](../../context/connectors.md).
 
 ## Check on 2026-12-06, Asia/Yerevan
 

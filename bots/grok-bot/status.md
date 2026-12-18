@@ -1,4 +1,13 @@
-# Status: Ari (Grok Bot) (as of 2026-12-17, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-18, Asia/Yerevan)
+
+## Check on 2026-12-18, Asia/Yerevan
+
+- Routines unchanged from 2026-12-17. Prompts were not edited. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused.
+- Skills: unchanged. The live skills folder is identical to 2026-12-17. Still 19 skills. None added or removed. Standing rules were not edited.
+- Live roster: still 32 bots, including Ari. Same list as 2026-12-17. No bot added or removed. The repo still has 39 bot folders. SimpleBook and Voice Agent Implementation still have empty descriptions. No brief.
+- Memory: a 2026-12-17 profile fact (Edgar has a Mac; rendering shaders on his Mac is fine), a 2026-12-18 profile fact (full legal name in Armenia), and workstream `daughter-argentine-birth-certificate` are in [memory.md](memory.md). The memory read cuts that workstream fact at 500 characters. Nothing after "registered the b" is recorded.
+- Connectors, names only: Railway appears in the status list and needs auth. Do not connect Railway unless Edgar asks. See [context/connectors.md](../../context/connectors.md).
+- PR #21 (2026-12-17 daily sync) is still open. This branch builds on it. `main` is still `bc1da4d`. The merge approval card for PR #21 expired on 2026-12-18 at 18:16 Asia/Yerevan without an answer.
 
 ## Check on 2026-12-17, Asia/Yerevan
 

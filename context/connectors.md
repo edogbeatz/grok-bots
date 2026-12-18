@@ -62,3 +62,9 @@ Added from the 2026-12-17 status list. Names only. No tokens. The older sections
 
 - Twilio-docs: connected. It is a docs connector.
 - Elevenlabs: needs auth.
+
+## Status list 2026-12-18 (names only)
+
+Added from the 2026-12-18 status list. Names only. No tokens. The older sections above were not rewritten.
+
+- (2026-12-18) Railway appears in the connector status list and needs auth. Do not connect Railway unless Edgar asks.

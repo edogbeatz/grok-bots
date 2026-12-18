@@ -130,3 +130,28 @@ Edgar asked: "can you push all the info to grok bot to github and merge it". Thi
 - Added skill `zappi-chat-ui-cards`. The skills folder went from 18 skills to 19. The other 18 were not edited.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-17 daily sync
+
+Scheduled `grok-bots-daily-sync` for 2026-12-17. This pass prepares a pull request against `main`. It does not merge. It does not push to `main`.
+
+- Skills: still 19. No skill added or removed. `explainer-video-render` replaced with the live file (only new sections 6 to 10; two cross-references retargeted). `zappi-motion-system` merged: repo promo film section stays as section 9, Agent Wallet wording stays, section 6 copy-rules line stays, live sections added as 10 to 15.
+- Memory: 2026-12-16 profile facts and workstream `wife-armenian-residency-and-citizenship` added to [bots/grok-bot/memory.md](bots/grok-bot/memory.md). No email address.
+- Bots: live count 32. SimpleBook and Voice Agent Implementation added to the lists. Empty. Do not invent one. No brief and no folder. `zappi-auth-flow-review` marked as not in the live list as of 2026-12-17. Folder stays. Repo still has 39 bot folders.
+- Connectors, names only: Twilio-docs connected. Elevenlabs needs auth.
+- Routines: unchanged. Prompts were not edited.
+- Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+
+## 2026-12-18 daily sync
+
+Scheduled `grok-bots-daily-sync` for 2026-12-18. This pass prepares a pull request against `main`. It builds on open PR #21 (branch `cursor/daily-sync-2026-12-17-1eff`). It does not merge. It does not push to `main`. It does not edit PR #21.
+
+- Skills: unchanged. The live skills folder is identical to 2026-12-17. Still 19. No skill added or removed.
+- Memory: profile facts for 2026-12-17 (Edgar has a Mac; rendering shaders on his Mac is fine) and 2026-12-18 (full legal name in Armenia), plus workstream `daughter-argentine-birth-certificate`, added to [bots/grok-bot/memory.md](bots/grok-bot/memory.md). The memory read cuts that workstream fact at 500 characters. Nothing after "registered the b" is recorded. No document numbers.
+- Bots: live count still 32. Same list as 2026-12-17. No bot added or removed.
+- Connectors, names only: Railway appears in the status list and needs auth. Do not connect Railway unless Edgar asks.
+- Routines: unchanged. Prompts were not edited.
+- Repo: PR #21 is still open. This branch builds on it. `main` is still `bc1da4d`.
+- Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

@@ -18,7 +18,7 @@
 | Zappi | `bots/zappi/` | `cdff0cfc-2ade-47d9-b08b-68132696d5ae` | Marketing | Inferred from chat history (not saved instructions): Edgar's Zappi **product assistant**. Edgar's first ask (2026-10-19): "check the github … |
 | Zappi daily security | `bots/zappi-daily-security/` | 2026-11-23 live `58cd4089-a183-4b26-a87f-d2a7047a88a6` (serverId `29162965`); deleted on Ari's box as of 2026-12-03 | (not in live settings) | Not live on Ari's box. Daily read-only security review of edogbeatz/zappi develop pull requests and recent topic branches. Report only. Folder and brief kept. |
 | Zappi rail review | `bots/zappi-rail-review/` | `0d6c7816-e8c6-44c8-a5bc-55cf47b5f764` | Zappi Product | My only job: keep Zappi's rails honest against the live Spark, Flashnet and Orchestra docs. I have two on-demand modes. "review" (or "run it… |
-| zappi-auth-flow-review | `bots/zappi-auth-flow-review/` | live `1595266b-4ccd-4d1a-bca3-a0e9b252caf3` (serverId `42560934`) | (not in live settings) | New on Ari's account 2026-12-03. Read-only review of auth, wallet creation, restore, passkey PRF, and passphrase flows. On-demand only. Full brief copied. |
+| zappi-auth-flow-review | `bots/zappi-auth-flow-review/` | live `1595266b-4ccd-4d1a-bca3-a0e9b252caf3` (serverId `42560934`) | (not in live settings) | New on Ari's account 2026-12-03. Read-only review of auth, wallet creation, restore, passkey PRF, and passphrase flows. On-demand only. Full brief copied. Not in the live bot list as of 2026-12-17. Folder stays. Deletion by name is UNVERIFIED. |
 | zappi-competitor-watch | `bots/zappi-competitor-watch/` | `9f21027b-840f-49e2-9f8e-2e84444b3ca3` | Unassigned | My only job: watch Zappi's competitors and report who is building what in agentic and crypto-first payments. I report in my own chat and now… |
 | zappi-content | `bots/zappi-content/` | `ba54d60d-ebf7-4316-98a3-75ddd87244d4` | Marketing | My only job: draft Zappi's owned content for the agent-payments path, meaning docs intros and demo walkthrough scripts, partner explainers, … |
 | zappi-explainer-animation | `bots/zappi-explainer-animation/` | `919c79bc-2513-42c5-88af-69ff3f364771` | Marketing | Inferred from its only message (2026-10-21): helps make Zappi's explainer animation, from script and storyboard through to finished video. N… |
@@ -38,6 +38,8 @@
 | zappi-reddit | `bots/zappi-reddit/` | `030e2345-a95a-4e71-9ac0-a0f1b3c061c7` (serverId `47044563`) | (not in live settings) | Added 2026-12-13. Zappi organic presence on Reddit. Posts only after Edgar says go. Brief exported. |
 | stacker.news | `bots/stacker-news/` | `d121a86f-a060-4d45-bffe-53d0f95ee090` (serverId `46214641`) | (not in live settings) | Added 2026-12-13. Empty brief. Not invented. |
 | Telegram Zappi Ops | `bots/telegram-zappi-ops/` | `38ea73da-cc66-43e5-aebb-4fa8750c25c3` (serverId `46589884`) | (not in live settings) | Added 2026-12-13. Empty brief. Not invented. |
+| SimpleBook | (no folder) | (not in this snapshot) | (not in live settings) | New on 2026-12-17. Empty. Do not invent one. Profile created 2026-12-17 11:16 Asia/Yerevan. No brief. |
+| Voice Agent Implementation | (no folder) | (not in this snapshot) | (not in live settings) | New on 2026-12-17. Empty. Do not invent one. Profile created 2026-12-17 12:07 Asia/Yerevan. No brief. |
 
 ## Routines
 
@@ -71,7 +73,9 @@
 | zappi-site-audit | Weekly audit self-improve | paused |
 | zappi-test-swarm | (none found) | not live on Ari's box as of 2026-12-03; folder and brief kept; 2026-11-29 original-account bot named Zappi Rail Test had an empty brief |
 | zappi-legal | (none by default) | confirmed on Ari's account 2026-12-03; job text intact; offer a monthly check only if Edgar asks |
-| zappi-auth-flow-review | (none) | on-demand only; do not create a schedule unless Edgar asks |
+| zappi-auth-flow-review | (none) | on-demand only; not in the live bot list as of 2026-12-17; folder stays; do not create a schedule unless Edgar asks |
+| SimpleBook | (none) | Empty. Do not invent one. No routine found. |
+| Voice Agent Implementation | (none) | Empty. Do not invent one. No routine found. |
 | Higgsfield | (none) | confirmed on Ari's account 2026-12-03; empty brief; no routine found |
 | Zappi Plugin Test | (none) | confirmed on Ari's account 2026-12-03; empty brief; no routine found |
 | RedGreen | (none) | confirmed on Ari's account 2026-12-03; empty brief; no routine found |
@@ -88,7 +92,7 @@
 - The 2026-11-19 snapshot names a live bot `zappi-legal` and a live bot "Zappi Rail Test". `zappi-legal` now has a folder. On 2026-12-03 it was confirmed on Ari's account, and the job text is still in the live profile. "Zappi Rail Test" is not a folder name. The rail-test export is `zappi-test-swarm`. On 2026-11-29 a live original-account bot with that name was present, with an empty brief. On 2026-12-03 `zappi-test-swarm` is still not live on Ari's box (deleted recreate `68bb58cd-cce8-4212-8365-eadc7339d6b2`, serverId `31441537`). The folder stays. Do not invent a brief.
 - **Zappi** (product assistant) owns Linear triage and cloud-agent PRs for zappi web/Nest; asked dr eggbot for zappi-competitor-watch.
 - **Zappi marketing team:** zappi-researcher (weekly market brief) feeds "suggest for the brain" items to zappi-product-marketer (positioning, wiki/marketing/ in the zappi repo), which feeds zappi-content (docs intros, demo scripts). zappi-competitor-watch is competitors only. zappi-site-audit audits the site. zappi-explainer-animation is unused so far.
-- **Zappi engineering checks:** Zappi rail review (vendor docs vs wiki vs code, daily rail watch, files LaunchPad tasks). zappi-test-swarm (pot/account test matrix) remains the rail-test folder and is not live on Ari's box; a live original-account bot named Zappi Rail Test was present on 2026-11-29 with an empty brief. Zappi daily security reports on edogbeatz/zappi develop diffs and does not implement. It is not live on Ari's box as of 2026-12-03. The folder and brief stay. zappi-auth-flow-review reviews auth, wallet creation, restore, passkey PRF, and passphrase flows. It is on-demand only and does not repeat the daily security audit. zappi-plugin-watch suggests plugin updates and does not implement. zappi-legal drafts legal-page pull requests to edogbeatz/zappi-www; Edgar merges. It is confirmed on Ari's account. zappi-ux-judge-agent-side waits for Edgar's skill before it runs. zappi-ux-judge-ui-side is not live on Ari's box. The folder and brief stay.
+- **Zappi engineering checks:** Zappi rail review (vendor docs vs wiki vs code, daily rail watch, files LaunchPad tasks). zappi-test-swarm (pot/account test matrix) remains the rail-test folder and is not live on Ari's box; a live original-account bot named Zappi Rail Test was present on 2026-11-29 with an empty brief. Zappi daily security reports on edogbeatz/zappi develop diffs and does not implement. It is not live on Ari's box as of 2026-12-03. The folder and brief stay. zappi-auth-flow-review reviews auth, wallet creation, restore, passkey PRF, and passphrase flows. It is on-demand only and does not repeat the daily security audit. As of 2026-12-17 it is not in the live bot list. The folder stays. Deletion by name is UNVERIFIED. zappi-plugin-watch suggests plugin updates and does not implement. zappi-legal drafts legal-page pull requests to edogbeatz/zappi-www; Edgar merges. It is confirmed on Ari's account. zappi-ux-judge-agent-side waits for Edgar's skill before it runs. zappi-ux-judge-ui-side is not live on Ari's box. The folder and brief stay.
 - **Warwin:** warwin-marketer (go-to-market plan, calendar, copy for Argentina) briefs warwin.casino (the designer bot) and relays Edgar's picks.
 - **CareTrace:** caretrace-app (small verified PRs on CareTraceApp via Cursor cloud agents), caretrace-explainer (explainer videos, PRs to CareTraceVideo).
 - **Other:** exhlab-m2-product (EXHLAB M2 app research), esp-toy-research (ESP voice toy), founder-move-scout (UAE/Canada visas and investors; tracker in /workspace/founder-move/). Contra and Zappi UI are new on Ari's account as of 2026-12-03. Both briefs are empty. Do not invent them.
@@ -101,3 +105,13 @@ Checked on 2026-12-15 (Asia/Yerevan) against the live profile files of Ari's acc
 - New live bots, empty briefs, not invented: Zappo (`1b21a355-213c-4ef6-93f6-f81b57491d65`, serverId `48170668`) in [bots/zappo/](../bots/zappo/); Zap (`7172d05b-d5c8-426e-823b-b76f5460a0ea`, serverId `48185472`) in [bots/zap/](../bots/zap/); Bot (`c9739434-bed0-470f-8f0f-5304916ad022`, serverId `48367825`) in [bots/bot/](../bots/bot/).
 - Not on the live profile list: `zappi-daily-security`, `zappi-plugin-watch`, `zappi-reddit`, `zappi-test-swarm`, `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-ux-judge-ui-side`, `telegram-zappi-ops`. Their folders and rows stay. Not known whether they were deleted. NEEDS EDGAR.
 - Live profile count: 31 bots, including Ari. The repo has 36 older folders plus 3 new ones (39).
+
+## Live roster check 2026-12-17
+
+Checked on 2026-12-17 (Asia/Yerevan) from the daily snapshot. The 2026-12-15 section above stays.
+
+- Live profile count: 32 bots, including Ari. The repo still has 39 bot folders. No skill was added or removed. The skills folder has 19 skills.
+- New live bots. The description is empty. Empty. Do not invent one. No folder and no brief were created, because the snapshot has no id and no job text. SimpleBook (profile created 2026-12-17 11:16 Asia/Yerevan). Voice Agent Implementation (profile created 2026-12-17 12:07 Asia/Yerevan).
+- `zappi-auth-flow-review` is not in the live bot list as of 2026-12-17. The folder stays. The deleted-agents record was updated 2026-12-17 21:25 Asia/Yerevan and does not store names, so the deletion is UNVERIFIED by name.
+- Not on the live profile list: the eight from 2026-12-15, plus `zappi-auth-flow-review`. That is nine folders. 39 folders minus those nine, plus the two new bots with no folder, is 32.
+- Routines: unchanged from 2026-12-16. Prompts were not edited.

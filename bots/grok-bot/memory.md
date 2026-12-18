@@ -18,6 +18,10 @@ The 2026-11-16 export had no memory block. These facts replace that empty note. 
 - (2026-11-19, recorded here 2026-11-23) Edgar has a tertiary degree from Da Vinci College in Argentina (most likely Escuela Da Vinci, Buenos Aires, a recognised non-university institute), finished within the last 10 years. Exact title, level, and graduation date are not known. He is also on the MIT executive education track (non-degree).
 - (2026-11-23) Edgar is an Armenian citizen.
 - (2026-12-01) Edgar's Zappi username is @edgar. This repo does not store the account email.
+- (2026-12-16) Edgar's daughter is an Armenian citizen (Edgar confirmed on 2026-12-16); she was born in Argentina.
+- (2026-12-16) Edgar's wife is Marisoleidys Diaz Barboza (Armenian: ՄԱՐԻՍՈԼԵՅԴԻՍ ԴԻԱԶ ԲԱՐԲՈԶԱ; her notarized Armenian passport translation spells the second surname ԲԱՐԲՈՍԱ), a Colombian national. Edgar and his wife are married in Armenia.
+- (2026-12-17) Edgar has a Mac (said on 2026-12-17). He said rendering shaders on his Mac is fine.
+- (2026-12-18) Edgar's full legal name in Armenia is Edgar Arayi Mkrtchyan (Armenian: Մկրտչյան Էդգար Արայի).
 
 ## Behavior rules
 
@@ -60,6 +64,9 @@ The 2026-11-16 export had no memory block. These facts replace that empty note. 
 - Merges on 2026-11-19: zappi-nest `develop` PRs 315 and 317-325. Zappi web `develop` PRs 642-653 and 655.
 - Dokkōdō walk, started 2026-12-02: Edgar asked the bot to walk Miyamoto Musashi's 21 precepts (Dokkōdō, The Path of Aloneness) together in the main chat, one precept at a time, beginning with Precept 1 when he is ready. On the same day a daily three-questions routine at 9:00 PM Asia/Yerevan was created, then canceled after research showed those questions are not part of Dokkōdō; Edgar said to cancel the routine but keep the Dokkōdō walk.
 - (2026-12-06) The skills folder on `main` has 17 skills, including `zappi-motion-system` (added in PR #12). The live teammate roster also includes `zappi-auth-flow-review`, `Contra`, and `Zappi UI` (added in PR #10).
+- (2026-12-16) Workstream `wife-armenian-residency-and-citizenship`: Edgar's wife, Marisoleidys Diaz Barboza (Colombian), is in Armenia and her visa has expired; they are married in Armenia, and their daughter is an Armenian citizen. Edgar is seeking temporary residence for her as the spouse of an Armenian citizen and asked how she can get citizenship; the daughter-of-a-citizen route was discussed. The online platform mcs-permits.am asked for her ՀԾՀ, which they could not get because her visa expired. The 2026-12-17 snapshot ends in the middle of the next sentence, so nothing after that is recorded here.
+- (2026-12-17) Workstream `daughter-argentine-birth-certificate`: Daughter's Argentine birth certificate, 2026-12-17: Edgar was presenting his daughter's Argentine birth certificate in Armenia and had the bot combine the document images into a PDF (the bot reported 8 pages: Armenian translation, apostille, notary page, Spanish birth certificate, stamped back page). He was filling a form field for the registration territorial department (ՏԲ); he said there is no dropdown, and the discussion treated it as a text box for the Argentine office that registered the b
+- Note: the memory read cuts this fact at 500 characters. Nothing after "registered the b" is recorded.
 
 ## Infra
 

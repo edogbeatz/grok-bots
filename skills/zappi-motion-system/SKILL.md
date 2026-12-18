@@ -15,6 +15,7 @@ Superminimal product motion for Zappi showcases: warm paper, ink, Geist, one job
 
 Source of truth: `.agents/skills/motion-system/` in `edogbeatz/zappi-www` (`SKILL.md`, `easing.md`, `springs.md`, `film.md`).
 Motion kit: `zappi-motion-kit/` (box: `/workspace/zappi-motion-kit/`). It holds the tokens, the Astra prompt kit, the storyboard template and the critique checklist. See sections 5 to 8.
+Film vault (second brain): `/workspace/zappi-film-brain/`. It holds the storyboards, decisions, tokens, copy rules and references. See sections 10 and 11.
 Scope split: Landing-page product-sheet vignettes (contacts, Grokbot, swap, key wave) stay on GSAP in `.agents/skills/preview-motion/SKILL.md` and `components/home/preview-motion.ts`. Do not add a second spring to a vignette. Use this skill for shared curves, Anime.js 5 animations, and rendered showcase films.
 
 ## 1. Visual style
@@ -195,3 +196,86 @@ Note: "pot" is now "Agent Wallet" in all scripts and on-screen copy.
 ### Copy rules
 - Example amounts and names are labelled synthetic in the brief; never real balances.
 - Product copy may and should say Spark, and may say USDB. Text never says Orchestra, Flashnet or Nest. Partner logos (Spark, Flashnet) may show on the marketing site (zappi.money). Dollars = USDB. Network id `spark` is labelled "Spark". Only claims Edgar or the product source gave.
+
+## 10. Process: storyboard frames first, then tools
+
+Edgar's words (2026-12-17): "the good part is to do frames first like raskadrovka and then understand what are we going to use for the best results may be back and forth a bit".
+
+1. **Storyboard frames first.** Make still keyframes, one per beat (6 to 12). Under each frame write: the time range, what the viewer sees, the exact copy, the camera move, the tokens, the sound cue, and the tool options. Use STORYBOARD-TEMPLATE.md. Save the storyboard in the vault (section 11). Stills only. This is not a video render.
+2. **Back and forth.** Show the frames to Edgar. Change, cut or merge beats as he asks. Repeat until Edgar OKs the frames.
+3. **Pick the tool for each beat**, after the frames are agreed. Options: GPT-6.3 Astra (Edgar runs it), our own renderer (Anime.js 5 scene, section 4), the CSS 3D depth camera (section 7), a ported React Bits look (section 12), a WebGL2 shader layer, or an optional Metal layer from Edgar's Mac (section 13).
+4. **Then code** (section 4, step 3, and section 6).
+5. **Then stills, then video.** Render video only after Edgar OKs the storyboard frames and says go.
+
+No code and no render before Edgar OKs the frames. The beat-grid state list in section 4, step 2, is part of this storyboard step.
+
+## 11. Second brain: the film vault
+
+- The vault is `/workspace/zappi-film-brain`. Edgar asked for a second brain on 2026-12-17. It holds the storyboards (Films/<slug>/Storyboard.md and its frames), Decisions.md, Tokens.md, Copy rules.md, Process.md and References.md.
+- Read the vault before you storyboard or change a film. The vault Decisions.md is the log of what Edgar decided.
+- Log every decision there with the date (Yerevan time, UTC+4) and its source. Quote Edgar's own words when a decision comes from him.
+- Local git only. Sync (Obsidian Sync or a private GitHub repo) is Edgar's later pick.
+- No secrets in the vault.
+
+## 12. React Bits (free and Pro): a source of looks
+
+- Treat React Bits as a source of looks, not as drop-in code. Pick an effect from an agreed storyboard frame.
+- Read the component source as a reference for the look: the motion idea, the shapes and the timing feel.
+- Port the effect to a small seekable module. Drive it with film time t: effect.seek(t), or tweens on the scene's paused Anime.js timeline. Set shader time to t.
+- Replace its colours, radii, durations and easings with Zappi tokens. Use a fixed seed, not Math.random(). No requestAnimationFrame, timer or CSS transition inside the module.
+- Do not run the React Bits React components with their own free clock. They use requestAnimationFrame, performance.now(), timers, scroll, pointer input or CSS transitions, so the film cannot jump to an exact frame.
+- Check a port with the seam hash and a revisit seek (seek t, seek other times, seek t again: same pixels).
+- Licence limits (our reading, not legal advice; licences opened 2026-12-17): keep Pro source, and ported Pro code, out of public repos. The free library also names "a ported version" as redistribution. Do not show component source in a video. The finished video is fine to publish.
+- Shortlist (opinion): Count Up, Counter, Split Text, Animated List, Status Mark, Stepper, Card Swap, Aurora or Silk backgrounds, and Pro Device. Blur Text conflicts with the no-blur rule.
+- Research: `/workspace/zappi-motion-kit/research/REACTBITS-THREEJS.md`.
+
+## 13. Hybrid camera and shader layers
+
+**Camera: hybrid.**
+- Keep the CSS 3D depth camera (section 7) for UI cards and text.
+- Use WebGL2 (Three.js is allowed) only for backgrounds, particles and shaders. Put the layer behind the UI. Drive it with film time t, never with a clock.
+- Three.js CSS3DRenderer uses the same DOM 3D transforms, so it does not fix soft text.
+- Three.js with the UI as textures is not recommended for UI and text. It adds a pipeline and a sharpness test has not been done.
+
+**Shaders on the box.**
+- WebGL2 runs in our headless Chromium with default flags, and it is deterministic when time = t.
+- WebGPU canvas is blank there, even with --enable-unsafe-webgpu. Only offscreen render plus readback works. For the readback, bytesPerRow must be a multiple of 256 (1440 × 4 = 5760 is not). The offscreen path was deterministic.
+- Dither (about ±0.5 level of noise) helps gradients. Dither makes PNG frames larger and screenshots slower, so use it only on gradient or shader areas (opinion).
+- A shader layer follows section 1: no glow, no blur, no gradient on chrome. Use it only on a beat whose agreed storyboard needs it. Edgar picks the beats.
+
+**Apple Metal (optional, on Edgar's Mac).**
+- Metal shaders are allowed as an optional layer rendered on Edgar's Mac (Edgar said so on 2026-12-17: "shader i got mac").
+- Render the Metal layer as a frame-stepped, deterministic image sequence keyed to t (for example SwiftUI ImageRenderer or an offline Metal loop). Then composite the frames on the box.
+- Never use a screen recording.
+- Check the composite with the seam hash and a revisit seek.
+
+Research: `/workspace/zappi-motion-kit/research/METAL-HIFPS.md`.
+
+## 14. Frame rate and the X export
+
+- X is the main channel (Edgar, 2026-12-17: "the videos are going to be on x mostly").
+- Master and exports are 60fps, or lower if X's verified limit needs it. X's developer docs say the frame rate "must be 60 FPS or less" and recommend 30 or 60 FPS (opened 2026-12-17).
+- 120fps is only for slow-motion sources. Make the 120fps source, then down-convert to 60fps for delivery. 120fps costs about 2x the frame rendering.
+
+**X export preset** (from the X developer docs, opened 2026-12-17):
+- Container MP4. Video H.264 High Profile, progressive scan, closed GOP, pixel format yuv420p (only 4:2:0 is supported).
+- Frame rate 60fps (limit: 60 FPS or less).
+- Size: recommended 1280×720 landscape, 720×1280 portrait, 720×720 square. The docs also say dimensions "must be between 32x32 and 1280x1024", and that subscribed users can upload 1080p and get 1080p playback. See the risk below.
+- Bitrate: the docs recommend a "Minimum Video Bitrate" of 5,000 kbps. Keep the current CRF 16 encode if its bitrate is at least that. Check with ffprobe.
+- Audio: AAC LC, mono or stereo, at least 128 kbps (the current 192k is fine).
+- Duration: at least 0.5 s, at most 20 minutes (default accounts) or 6 hours (Premium or verified). File size: at most 512 MB (default) or 16 GB (Premium or verified).
+- Aspect ratio between 1:3 and 3:1. Pixel aspect ratio 1:1.
+
+ffmpeg (proposal, not run):
+```bash
+ffmpeg -i out/<slug>.mp4 -c:v libx264 -profile:v high -preset slow -crf 16 -pix_fmt yuv420p -r 60 -flags +cgop -c:a aac -b:a 192k -movflags +faststart out/<slug>-x.mp4
+```
+
+Risk: the 1440×1440 showcase is larger than 1280×1024 on both sides. How X treats it on upload is UNVERIFIED. A 720×720 square export fits the recommended size. Edgar picks the export size.
+
+Sources: https://docs.x.com/x-api/media/quickstart/best-practices and https://docs.x.com/x-api/media/introduction (both opened 2026-12-17). The X help center (https://help.x.com/en/using-x/x-videos) returned HTTP 403 on 2026-12-17, so any help-center value is UNVERIFIED.
+
+## 15. Motion blur
+
+- Motion blur and subframe blending (tmix) stay banned until Edgar decides.
+- Measured cost (2026-12-17, stills only): 8 samples took about 8x one frame (548 ms for one output frame on scene.html, 934 ms on scene-3d.html). The blur was subtle on our scenes.

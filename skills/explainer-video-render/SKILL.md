@@ -78,3 +78,58 @@ For a Zappi film that GPT-6.3 Astra wrote, review before any render. Edgar runs 
 5. **Prove it** (section 4). Add: seam hash of frame 0 and the last frame, token lint result, checklist score sheet.
 
 Prompts, template and checklist: `ASTRA-PROMPT-KIT.md`, `STORYBOARD-TEMPLATE.md`, `CRITIQUE-CHECKLIST.md`. Render only when Edgar says so.
+
+## 6. Process: storyboard frames first, then tools
+
+1. **Storyboard frames first.** Make still keyframes, one per beat. Under each frame write: the time, what the viewer sees, the exact copy, the camera move, and the tool options. Save the storyboard where the project keeps its notes. For Zappi this is the film vault, `/workspace/zappi-film-brain` (see `zappi-motion-system` section 11). Stills only. This is not a video render.
+2. **Back and forth.** Show the frames to the owner. Change, cut or merge beats as they ask. Repeat until the owner OKs the frames.
+3. **Pick the tool for each beat**, after the frames are agreed (for example our own renderer, an AI model that writes the scene, a 3D camera, a ported effect, or a shader layer).
+4. **Then code** the scene (section 1).
+5. **Then stills** (section 2), **then the full render** (section 3), only when the owner says so.
+
+No code and no video render before the owner OKs the storyboard frames. Log decisions in the project's notes with the date and the source.
+
+## 7. Effects from UI libraries (for example React Bits)
+
+- Treat a UI effect library as a source of looks, not as drop-in code.
+- Port the chosen effect to a small seekable module. Drive it with film time `t`: `effect.seek(t)`, or tweens on the scene's paused timeline. Set shader time to `t`.
+- Use the product's tokens for colours, sizes, durations and easings. Use a fixed seed. No `requestAnimationFrame`, timer or CSS transition inside the module.
+- Do not run library components (for example React components) that keep their own free clock. Timers, `requestAnimationFrame`, scroll, pointer input and CSS transitions break seeking.
+- Check a port with the seam hash and a revisit seek (seek `t`, seek other times, seek `t` again: same pixels).
+- Licence: read the library's licence before you port. Keep licensed source out of public repos if the licence says so. A finished video is normally fine to publish, but check. This is not legal advice. For React Bits (free and Pro), see `zappi-motion-system` section 12.
+
+## 8. Shader layers, 3D and Metal
+
+- **Camera: hybrid.** Keep DOM/CSS 3D for UI and text. Use WebGL2 (Three.js is allowed) only for backgrounds, particles and shaders, behind the UI, driven by `t`. Three.js `CSS3DRenderer` uses the same DOM 3D transforms, so it does not fix soft text.
+- **WebGL2** runs in headless Chromium with default flags, and it is deterministic when time = `t`.
+- **WebGPU** canvas is blank in our headless Chromium. Only offscreen render plus readback works, and it is deterministic. For the readback, `bytesPerRow` must be a multiple of 256.
+- A canvas layer must draw from `t` inside `seek(t)`, before the screenshot. It must not animate on its own.
+- **Apple Metal** shaders are allowed as an optional layer rendered on a Mac, when the owner allows it (for Zappi, Edgar said so on 2026-12-17). Render the layer as a frame-stepped, deterministic image sequence keyed to `t`. Then composite the frames with ffmpeg or in the scene. Never use a screen recording.
+- **Frame sequences from outside:** name them `f%05d.png`, use the same fps and size as the film, and check the frame count equals `DURATION*fps`.
+
+## 9. Frame rate, motion blur and the X export
+
+- 60 fps is the default for the master and for exports. X is the main channel for Zappi films, and X's developer docs say the frame rate "must be 60 FPS or less" (opened 2026-12-17).
+- 120 fps is only for slow-motion sources. Down-convert to 60 fps for delivery: `ffmpeg -i master-120.mp4 -vf fps=60 ...`. 120 fps costs about 2x the frame rendering.
+- Motion blur and subframe blending (`tmix`) stay banned for Zappi films until the owner decides. Measured cost (2026-12-17): 8 samples cost about 8x one frame.
+
+**X export preset** (from the X developer docs, opened 2026-12-17):
+- MP4. H.264 High Profile, progressive scan, closed GOP (`-flags +cgop`), `yuv420p` (only 4:2:0 is supported).
+- 60 fps or less.
+- Recommended size: 1280×720 landscape, 720×1280 portrait, 720×720 square. The docs also say dimensions "must be between 32x32 and 1280x1024", and that subscribed users can upload 1080p. A larger master may need a scaled export. How X treats a larger file is UNVERIFIED.
+- The docs recommend a "Minimum Video Bitrate" of 5,000 kbps. Check the export bitrate with `ffprobe`.
+- Audio: AAC LC, mono or stereo, at least 128 kbps.
+- Duration: 0.5 s to 20 minutes (default accounts) or 6 hours (Premium or verified). File size: up to 512 MB (default) or 16 GB (Premium or verified).
+- Aspect ratio between 1:3 and 3:1. Pixel aspect ratio 1:1.
+
+```bash
+ffmpeg -i out/<slug>.mp4 -c:v libx264 -profile:v high -preset slow -crf 16 -pix_fmt yuv420p -r 60 -flags +cgop -c:a aac -b:a 192k -movflags +faststart out/<slug>-x.mp4
+```
+(Proposal, not run.)
+
+Sources: https://docs.x.com/x-api/media/quickstart/best-practices and https://docs.x.com/x-api/media/introduction (opened 2026-12-17). The X help center returned HTTP 403 on 2026-12-17, so help-center values are UNVERIFIED.
+
+## 10. Copy
+
+- Follow the product's current copy rules.
+- Zappi (standing rule 11, 2026-12-14): product copy may say Spark and USDB. It must never say Orchestra, Flashnet or Nest. The network id `spark` is labelled "Spark". Swap copy is exactly "Swap between Bitcoin and dollars."

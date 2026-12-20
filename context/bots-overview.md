@@ -115,3 +115,10 @@ Checked on 2026-12-17 (Asia/Yerevan) from the daily snapshot. The 2026-12-15 sec
 - `zappi-auth-flow-review` is not in the live bot list as of 2026-12-17. The folder stays. The deleted-agents record was updated 2026-12-17 21:25 Asia/Yerevan and does not store names, so the deletion is UNVERIFIED by name.
 - Not on the live profile list: the eight from 2026-12-15, plus `zappi-auth-flow-review`. That is nine folders. 39 folders minus those nine, plus the two new bots with no folder, is 32.
 - Routines: unchanged from 2026-12-16. Prompts were not edited.
+
+## Live roster check 2026-12-20
+
+Checked on 2026-12-20 (Asia/Yerevan) from the daily snapshot. The 2026-12-17 section above stays.
+
+- Live profile count: 33 bots, including Ari.
+- Ecommerce is new. Profile created 2026-12-20 16:05 Asia/Yerevan. Live id `36cb2580-cddb-43f8-b404-2fe3657271bf`, serverId `50320543`. The description is empty. Empty. Do not invent one. No folder or brief was created.

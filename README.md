@@ -56,3 +56,5 @@ Update 2026-12-17: daily sync. The skills folder still has 19 skills. `explainer
 
 Update 2026-12-18: daily sync. It builds on open PR #21. PR #21 is still open. Skills are unchanged and identical to 2026-12-17. Routines were not edited. The live list is still 32 bots. Railway appears in the connector status list and needs auth. Do not connect it unless Edgar asks. Profile facts for 2026-12-17 and 2026-12-18, and workstream `daughter-argentine-birth-certificate`, are in [bots/grok-bot/memory.md](bots/grok-bot/memory.md). The memory read cuts that workstream fact at 500 characters.
 
+Update 2026-12-20: daily sync. Skills, routines, connectors, and memory are unchanged. The live list has 33 bots, including Ari. Ecommerce is new. Empty. Do not invent one. No brief and no folder. PR #21 is still open. It is now clean after a merge-from-main commit on 2026-12-20 21:20 Asia/Yerevan. It has no file changes against main.
+

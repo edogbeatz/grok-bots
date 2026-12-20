@@ -142,3 +142,16 @@ Scheduled `grok-bots-daily-sync` for 2026-12-17. This pass prepares a pull reque
 - Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-18 daily sync
+
+Scheduled `grok-bots-daily-sync` for 2026-12-18. This pass prepares a pull request against `main`. It builds on open PR #21 (branch `cursor/daily-sync-2026-12-17-1eff`). It does not merge. It does not push to `main`. It does not edit PR #21.
+
+- Skills: unchanged. The live skills folder is identical to 2026-12-17. Still 19. No skill added or removed.
+- Memory: profile facts for 2026-12-17 (Edgar has a Mac; rendering shaders on his Mac is fine) and 2026-12-18 (full legal name in Armenia), plus workstream `daughter-argentine-birth-certificate`, added to [bots/grok-bot/memory.md](bots/grok-bot/memory.md). The memory read cuts that workstream fact at 500 characters. Nothing after "registered the b" is recorded. No document numbers.
+- Bots: live count still 32. Same list as 2026-12-17. No bot added or removed.
+- Connectors, names only: Railway appears in the status list and needs auth. Do not connect Railway unless Edgar asks.
+- Routines: unchanged. Prompts were not edited.
+- Repo: PR #21 is still open. This branch builds on it. `main` is still `bc1da4d`.
+- Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

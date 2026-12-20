@@ -273,3 +273,10 @@ The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it wor
 - Connectors, names only: Railway appears in the status list and needs auth. Do not connect Railway unless Edgar asks. See [context/connectors.md](context/connectors.md).
 - PR #21 (2026-12-17 daily sync) is still open. This branch builds on it. `main` is still `bc1da4d`.
 - Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only.
+
+## 2026-12-20 daily sync
+
+- Date: 2026-12-20 (Asia/Yerevan). Skills are unchanged. Routines, connectors, and memory are unchanged.
+- Live roster: 33 bots, including Ari. Ecommerce is new. Empty. Do not invent one. No brief and no folder. SimpleBook and Voice Agent Implementation still have empty descriptions.
+- PR #21 is still open. It is now clean after a merge-from-main commit on 2026-12-20 21:20 Asia/Yerevan. It has no file changes against main.
+- Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only.

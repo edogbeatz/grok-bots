@@ -1,4 +1,11 @@
-# Status: Ari (Grok Bot) (as of 2026-12-18, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-20, Asia/Yerevan)
+
+## Check on 2026-12-20, Asia/Yerevan
+
+- Routines unchanged. Prompts were not edited. `weekly-bot-design-check` and `grok-bots-daily-sync` stay enabled. `arman-slack-watch` stays paused.
+- Skills unchanged. Connectors unchanged. Memory unchanged. Standing rules were not edited.
+- Live roster: 33 bots, including Ari. New empty bot Ecommerce. Profile created 2026-12-20 16:05 Asia/Yerevan. Empty. Do not invent one. No brief and no folder. SimpleBook and Voice Agent Implementation still have empty descriptions. No brief.
+- PR #21 is still open. It is now clean after a merge-from-main commit on 2026-12-20 21:20 Asia/Yerevan. It has no file changes against main.
 
 ## Check on 2026-12-18, Asia/Yerevan
 

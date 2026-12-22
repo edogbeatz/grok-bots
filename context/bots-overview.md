@@ -44,6 +44,7 @@
 | SimpleBook | `bots/simplebook/` | live `f2359a32-9c7b-4321-8df9-2421def0256c` | (not in live settings) | Draft brief added 2026-12-22. Waits for Edgar's approval. Live description still empty. |
 | Ecommerce | `bots/ecommerce/` | live `36cb2580-cddb-43f8-b404-2fe3657271bf` (serverId `50320543`) | (not in live settings) | Draft brief added 2026-12-22. Waits for Edgar's approval. Live description still empty. |
 | NightBell | `bots/nightbell/` | live `ae4023c3-dba7-43cc-812e-ff2375e62e02` | (not in live settings) | Draft brief added 2026-12-22. Waits for Edgar's approval. Live description still empty. |
+| elevenlabs-watch | `bots/elevenlabs-watch/` | live `878db9b5-3490-4c9d-aa7b-b2aff5f93688` (serverId `51064084`) | (not given in this pass) | Added 2026-12-22. Follows ElevenLabs releases for Nightbell. Real live brief. Title and avatar empty. |
 | Voice Agent Implementation | (no folder) | (not in this snapshot) | (not in live settings) | New on 2026-12-17. Empty. Do not invent one. Profile created 2026-12-17 12:07 Asia/Yerevan. No brief. In the live list on 2026-12-21. Not live on 2026-12-22. No folder was created. |
 
 ## Routines
@@ -82,6 +83,7 @@
 | SimpleBook | (none) | draft brief added 2026-12-22; waits for Edgar's approval; no routine found |
 | Ecommerce | (none) | draft brief added 2026-12-22; waits for Edgar's approval; no routine found |
 | NightBell | (none) | draft brief added 2026-12-22; waits for Edgar's approval; no routine found |
+| elevenlabs-watch | weekday ElevenLabs watch (name not inspected) | reported in the bot's own chat: weekdays about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible; first run 2026-12-23; saved routine not inspected |
 | Voice Agent Implementation | (none) | Not live on 2026-12-22. Empty. Do not invent one. No routine found. |
 | Higgsfield | (none) | placeholder draft added 2026-12-22; no known job; waits for Edgar; no routine found |
 | Zappi Plugin Test | (none) | placeholder draft added 2026-12-22; no known job; waits for Edgar; no routine found |
@@ -103,6 +105,7 @@
 - **Warwin:** warwin-marketer (go-to-market plan, calendar, copy for Argentina) briefs warwin.casino (the designer bot) and relays Edgar's picks.
 - **CareTrace:** caretrace-app (small verified PRs on CareTraceApp via Cursor cloud agents), caretrace-explainer (explainer videos, PRs to CareTraceVideo).
 - **Other:** exhlab-m2-product (EXHLAB M2 app research), esp-toy-research (ESP voice toy), founder-move-scout (UAE/Canada visas and investors; tracker in /workspace/founder-move/). Contra and Zappi UI are new on Ari's account as of 2026-12-03. Both briefs are empty. Do not invent them.
+- **Nightbell:** NightBell runs the Nightbell build. elevenlabs-watch follows ElevenLabs releases for Nightbell and reports to Edgar.
 
 ## Live roster check 2026-12-15
 
@@ -153,3 +156,16 @@ This is the current brief state after the draft-brief pass. The dated roster che
 - The main bot keeps these unfinished briefs updated. See the section "Finish and update the draft briefs" in [bots/grok-bot/bot.md](../bots/grok-bot/bot.md).
 - Zappi still has an older draft brief that Edgar must confirm. That is separate from the 15 drafts above.
 - Telegram Zappi Ops is not live. Its `bot.md` still has no real brief. Do not invent one.
+
+## Live roster 2026-12-22 (elevenlabs-watch)
+
+This is the current roster after elevenlabs-watch was added. The dated roster checks and the draft-brief notes above stay as history.
+
+- Live profile count: 34 bots, including Ari. The repo now has 43 bot folders.
+- elevenlabs-watch is new on 2026-12-22. Live id `878db9b5-3490-4c9d-aa7b-b2aff5f93688`. serverId `51064084`. Created about 15:15 Asia/Yerevan by the NightBell bot, after Edgar asked for a bot that follows ElevenLabs releases. Title, avatar shape, and avatar color are empty. Folder [bots/elevenlabs-watch/](../bots/elevenlabs-watch/) added. The live brief is real. It is not a draft.
+- Brief state: 19 real, 12 draft, 3 placeholder, 0 missing.
+- Drafts still waiting for Edgar: FAM, Contra, Zappi UI, SimpleBook, Ecommerce, NightBell, Zappi QA, RedGreen, Zappo, Bot, warwin.casino, zappi-explainer-animation.
+- Placeholders still waiting for Edgar: Higgsfield, Zappi Plugin Test, Zap.
+- Routine, as reported in the bot's own chat: weekdays about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible timing, delivered to Edgar in the bot's own chat. First run 2026-12-23. The saved routine was not inspected.
+- All other live descriptions and all live skills match the full sync of 2026-12-22. Skills stay at 19.
+- Nine folders are still not on the live list. Those folders stay.

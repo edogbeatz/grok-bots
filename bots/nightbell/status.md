@@ -1,5 +1,6 @@
 # Status: NightBell (as of 2026-12-22, Asia/Yerevan)
 
+- 2026-12-22: elevenlabs-watch follows ElevenLabs releases for NightBell. See [bots/elevenlabs-watch/](../elevenlabs-watch/).
 - 2026-12-22: draft brief added. State: draft. Waits for Edgar's approval.
 - The live description is still empty or a placeholder. The draft is not applied to the live bot until Edgar approves it in his own words.
 - Older notes below stay as history.

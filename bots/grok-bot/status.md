@@ -1,5 +1,15 @@
 # Status: Ari (Grok Bot) (as of 2026-12-22, Asia/Yerevan)
 
+## Check on 2026-12-22, Asia/Yerevan (elevenlabs-watch)
+
+- elevenlabs-watch is live. Live id `878db9b5-3490-4c9d-aa7b-b2aff5f93688`. serverId `51064084`. Created about 15:15 Asia/Yerevan by the NightBell bot, after Edgar asked for a bot that follows ElevenLabs releases.
+- Live roster: 34 bots, including Ari. The repo now has 43 bot folders. Nine folders are not on the live list. Those folders stay.
+- Brief state: 19 real, 12 draft, 3 placeholder, 0 missing. elevenlabs-watch has a real live brief. It is not a draft. It is not in the unfinished-briefs table.
+- Title, avatar shape, and avatar color are empty.
+- Routine, as reported in the bot's own chat: weekdays about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible timing, delivered to Edgar in the bot's own chat. First run 2026-12-23. The saved routine was not inspected.
+- All other live descriptions and all live skills match the full sync of 2026-12-22. Skills stay at 19. Standing rules were not edited.
+- The dated checks below stay as history.
+
 ## Draft briefs on 2026-12-22, Asia/Yerevan
 
 - Fifteen live bots now have a draft or placeholder brief marked "DRAFT 2026-12-22, not yet approved by Edgar". They wait for Edgar's approval.

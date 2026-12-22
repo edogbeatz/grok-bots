@@ -297,3 +297,11 @@ The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it wor
 - A new main bot must read the section "Finish and update the draft briefs" in [bots/grok-bot/bot.md](bots/grok-bot/bot.md). Keep those unfinished briefs updated. Do not invent a job. Apply a brief to a live bot only after Edgar approves it in his own words.
 - Higgsfield, Zappi Plugin Test, and Zap stay placeholders with no known job.
 - Standing rules were not edited. PR #21 was not edited.
+
+## 2026-12-22 elevenlabs-watch
+
+- Date: 2026-12-22 (Asia/Yerevan). elevenlabs-watch is live. Live id `878db9b5-3490-4c9d-aa7b-b2aff5f93688`. serverId `51064084`.
+- Live roster: 34 bots, including Ari. The repo now has 43 bot folders.
+- Brief state: 19 real, 12 draft, 3 placeholder, 0 missing. The elevenlabs-watch brief is real. It is not a draft.
+- Rebuild it from [BOOTSTRAP.md](BOOTSTRAP.md) after this file. Copy the live brief word for word. Do not invent a saved routine prompt.
+- Skills stay at 19. Standing rules were not edited.

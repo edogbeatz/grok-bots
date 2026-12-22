@@ -37,6 +37,7 @@ Read these files before you change anything:
 3. [context/core-agent-rules.md](context/core-agent-rules.md)
 4. [templates/orchestrator.md](templates/orchestrator.md)
 5. [bots/grok-bot/bot.md](bots/grok-bot/bot.md)
+6. The section "Finish and update the draft briefs" in [bots/grok-bot/bot.md](bots/grok-bot/bot.md). That section is the main bot's instruction for unfinished teammate briefs.
 
 ## 2. Set the profile
 
@@ -46,6 +47,7 @@ Read these files before you change anything:
    - [context/core-agent-rules.md](context/core-agent-rules.md)
    - [templates/orchestrator.md](templates/orchestrator.md)
    - the brief inside [bots/grok-bot/bot.md](bots/grok-bot/bot.md)
+   - the section "Finish and update the draft briefs" in [bots/grok-bot/bot.md](bots/grok-bot/bot.md)
 3. Use avatar shape `blob` and color `black` if the tool allows it.
 4. Sidebar section: Unassigned.
 
@@ -185,7 +187,7 @@ Slack ids to expect after connect:
 Tell Edgar the result in the core report format: Result, Changes, Proof, Risks.
 
 - [ ] The short description is the stock line.
-- [ ] The instructions include standing rules, core rules, the orchestrator template, and the brief.
+- [ ] The instructions include standing rules, core rules, the orchestrator template, the brief, and the section "Finish and update the draft briefs".
 - [ ] Rule 3 and rule 3b are both present, and they stay split.
 - [ ] The rule 3 exception quotes Edgar: "Auto-merge the daily grok-bots update to main. Add this as a rule 3 exception for grok-bots only." It covers edogbeatz/grok-bots only.
 - [ ] The zappi-nest auto-merge note is still an open question. It is not a rule. You did not auto-merge that repo.
@@ -212,10 +214,10 @@ Then follow [BOOTSTRAP.md](BOOTSTRAP.md) for the teammate bots.
 
 - `zappi-legal` is no longer missing a folder. Export is in [bots/zappi-legal/](bots/zappi-legal/), from the original-account brief on 2026-11-29. Rebuild it from [BOOTSTRAP.md](BOOTSTRAP.md) if Edgar wants it on this account. It is not confirmed on Ari's account. Do not create the optional monthly check until Edgar asks.
 - "Zappi Rail Test" as its own bot name. The repo folder for rail tests is [bots/zappi-test-swarm/](bots/zappi-test-swarm/). On 2026-11-29 a live original-account bot with that name was present, with an empty brief. Keep the folder. Do not invent a brief. Do not recreate it on Ari unless Edgar asks.
-- FAM. The profile description is empty. Do not invent a brief. See [bots/fam/](bots/fam/).
+- FAM. The live profile description is still empty. A draft brief was added on 2026-12-22. It waits for Edgar's approval. Do not invent a job. See [bots/fam/](bots/fam/) and the section "Finish and update the draft briefs" in [bots/grok-bot/bot.md](bots/grok-bot/bot.md).
 - The five folders added 2026-11-23 (`fam`, `zappi-daily-security`, `zappi-plugin-watch`, `zappi-ux-judge-agent-side`, `zappi-ux-judge-ui-side`). Their schedules are unconfirmed. Rebuild them from [BOOTSTRAP.md](BOOTSTRAP.md) after this file. Do not create the judge routines until Edgar's skill and one on-demand run are done.
-- The original-account folders added 2026-11-29 (`higgsfield`, `zappi-plugin-test`, `redgreen`, `zappi-qa`) have empty briefs. Do not invent briefs. Skip them until Edgar supplies a brief.
-- The original-account bots named on 2026-12-03 (`zappi-auth-flow-review`, Zappi UI, Contra) already have folders from the same-day Ari sync. `zappi-auth-flow-review` reviews the Zappi auth flow and reports Result, Changes, Proof, and Risks. This pass did not export a brief. Zappi UI and Contra have empty briefs. Do not invent briefs.
+- The original-account folders added 2026-11-29 (`higgsfield`, `zappi-plugin-test`, `redgreen`, `zappi-qa`) now have draft or placeholder briefs from 2026-12-22. Higgsfield and Zappi Plugin Test still have no known job. RedGreen and Zappi QA have drafts. All four wait for Edgar's approval. Do not invent a job. Do not apply a draft to a live bot until Edgar approves it in his own words. See "Finish and update the draft briefs" in [bots/grok-bot/bot.md](bots/grok-bot/bot.md).
+- The original-account bots named on 2026-12-03 (`zappi-auth-flow-review`, Zappi UI, Contra) already have folders from the same-day Ari sync. `zappi-auth-flow-review` reviews the Zappi auth flow and reports Result, Changes, Proof, and Risks. This pass did not export a brief. Zappi UI and Contra now have draft briefs from 2026-12-22. They wait for Edgar's approval. Do not invent a job.
 - Edgar's email. The snapshot had one. This repo does not store email addresses.
 - Chat history. Only the facts in [bots/grok-bot/memory.md](bots/grok-bot/memory.md).
 - The old Monday 12:00 export idea in [SYNC.md](SYNC.md). Edgar replaced it with `grok-bots-daily-sync` at 22:00 Asia/Yerevan. `weekly-bot-design-check` is a different job. It does not export the repo.
@@ -288,3 +290,10 @@ The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it wor
 - Routines were not edited.
 - PR #21 was not edited.
 - Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only.
+
+## 2026-12-22 draft briefs
+
+- Date: 2026-12-22 (Asia/Yerevan). Fifteen live bots now have a draft or placeholder brief marked "DRAFT 2026-12-22, not yet approved by Edgar". They wait for Edgar's approval.
+- A new main bot must read the section "Finish and update the draft briefs" in [bots/grok-bot/bot.md](bots/grok-bot/bot.md). Keep those unfinished briefs updated. Do not invent a job. Apply a brief to a live bot only after Edgar approves it in his own words.
+- Higgsfield, Zappi Plugin Test, and Zap stay placeholders with no known job.
+- Standing rules were not edited. PR #21 was not edited.

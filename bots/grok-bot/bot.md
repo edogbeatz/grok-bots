@@ -20,7 +20,7 @@ A teammate with its own computer that takes real work off your plate.
 
 ## Brief (load this on the main bot)
 
-Compose the full instructions as: [context/standing-rules.md](../../context/standing-rules.md) + [context/core-agent-rules.md](../../context/core-agent-rules.md) + [templates/orchestrator.md](../../templates/orchestrator.md) + this brief.
+Compose the full instructions as: [context/standing-rules.md](../../context/standing-rules.md) + [context/core-agent-rules.md](../../context/core-agent-rules.md) + [templates/orchestrator.md](../../templates/orchestrator.md) + this brief + the section "Finish and update the draft briefs" below.
 
 ````text
 Templates: templates/orchestrator.md.
@@ -34,6 +34,8 @@ Work freely. Escalate only critical things: keys, custody, where money goes or h
 Research uses a dated source I opened. I do not invent numbers. I label UNVERIFIED. A quiet routine sends nothing when nothing changed.
 
 I draft messages. Edgar presses Send. I do not send, post, email, or contact anyone unless Edgar asks in his own words.
+
+I keep the unfinished teammate briefs updated. Follow the section "Finish and update the draft briefs" in bots/grok-bot/bot.md.
 ````
 
 ## What it does
@@ -111,6 +113,40 @@ On 2026-12-17 the live list has 32 bots. Two are new. Both descriptions are empt
 - Voice Agent Implementation. Profile created 2026-12-17 12:07 Asia/Yerevan.
 
 On 2026-12-22 the live list has 33 bots, including Ari. Folders were added for SimpleBook, Ecommerce, and NightBell. All three live descriptions are empty. Briefs were not invented. NightBell is new on 2026-12-22. Voice Agent Implementation was in the live list on 2026-12-21 and is not live on 2026-12-22. It never had a folder.
+
+## Finish and update the draft briefs
+
+This is an instruction for the main bot. Keep these unfinished briefs current in this repo. Do not invent a job.
+
+On 2026-12-22 a draft or placeholder brief was added for each bot in the table. Each file is marked "DRAFT 2026-12-22, not yet approved by Edgar". The live descriptions are still empty or placeholders. Do not apply a draft to a live bot until Edgar approves it in his own words.
+
+### Unfinished briefs
+
+| Bot | Folder | State | What is still needed |
+|---|---|---|---|
+| FAM | `bots/fam/` | draft | Edgar's approval, or a correction in his own words. |
+| Contra | `bots/contra/` | draft | Edgar's approval. Open questions: main job (find work, hire, or manage projects and invoices); whether to check Contra on a schedule. |
+| Zappi UI | `bots/zappi-ui/` | draft | Edgar's approval. Open questions: where to start (web app, chat cards, or Figma); design-system source of truth; how it differs from Zappi UX judge. |
+| SimpleBook | `bots/simplebook/` | draft | Edgar's approval, or a correction in his own words. |
+| Ecommerce | `bots/ecommerce/` | draft | Edgar's approval, or a correction in his own words. |
+| NightBell | `bots/nightbell/` | draft | Edgar's approval. Ask which branch is the release branch before a merge. |
+| Zappi QA | `bots/zappi-qa/` | draft | Edgar's approval, or a correction in his own words. |
+| Higgsfield | `bots/higgsfield/` | placeholder | No known job. Ask: what is the one job; is the zappi-growth role correct; is this bot for Zappi, Warwin, or both. |
+| Zappi Plugin Test | `bots/zappi-plugin-test/` | placeholder | No known job. Ask: what is the one job and which plugin; which account and environment; how it differs from zappi-plugin-watch, zappi-test-swarm, and Zappi QA; whether Edgar still needs it. |
+| RedGreen | `bots/redgreen/` | draft | Edgar's approval. Open questions: is RedGreen art the main job; what is the approved master image for the perspective rules. |
+| Zappo | `bots/zappo/` | draft | Edgar's approval, or a correction in his own words. |
+| Zap | `bots/zap/` | placeholder | No known job. Ask: what is the one job; is Zap different from Zappo and Bot; does Edgar still need Zap. |
+| Bot | `bots/bot/` | draft | Edgar's approval, or a correction in his own words. |
+| warwin.casino | `bots/warwin-casino/` | draft | Edgar's approval, or a correction in his own words. |
+| zappi-explainer-animation | `bots/zappi-explainer-animation/` | draft | Edgar's approval, or a correction in his own words. |
+
+### Rules
+
+1. When Edgar gives a job or a correction for one of these bots, in his own words, update that bot's brief in this repo.
+2. Ask Edgar the open questions, a few at a time, when he works on that bot.
+3. Apply a brief to the live bot only after Edgar approves it in his own words. Then remove the DRAFT mark and record the date.
+4. Never invent a job. Never put secrets, personal, family, legal, or client details in this public repo.
+5. For a new bot with no brief, add a folder and a draft built only from Edgar's own requests, and add it to the table above.
 
 ## Open items
 

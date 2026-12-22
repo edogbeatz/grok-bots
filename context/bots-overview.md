@@ -36,10 +36,15 @@
 | zappi-tiktok-scout | `bots/zappi-tiktok-scout/` | `5d4ba9dd-d2ff-4b0f-9147-7185ccf94c4d` (serverId `46678483`) | (not in live settings) | Added 2026-12-13. Created 2026-12-10. Finds what works on TikTok for Zappi marketing, with Monid free tools. Brief exported. |
 | zappi-ugc-hooks | `bots/zappi-ugc-hooks/` | `bc8711be-5613-4513-b643-1c6b30a0b25e` (serverId `46678505`) | (not in live settings) | Added 2026-12-13. Created 2026-12-10. Makes short AI reaction-hook videos for Zappi ads. Brief exported. |
 | zappi-reddit | `bots/zappi-reddit/` | `030e2345-a95a-4e71-9ac0-a0f1b3c061c7` (serverId `47044563`) | (not in live settings) | Added 2026-12-13. Zappi organic presence on Reddit. Posts only after Edgar says go. Brief exported. |
-| stacker.news | `bots/stacker-news/` | `d121a86f-a060-4d45-bffe-53d0f95ee090` (serverId `46214641`) | (not in live settings) | Added 2026-12-13. Empty brief. Not invented. |
-| Telegram Zappi Ops | `bots/telegram-zappi-ops/` | `38ea73da-cc66-43e5-aebb-4fa8750c25c3` (serverId `46589884`) | (not in live settings) | Added 2026-12-13. Empty brief. Not invented. |
-| SimpleBook | (no folder) | (not in this snapshot) | (not in live settings) | New on 2026-12-17. Empty. Do not invent one. Profile created 2026-12-17 11:16 Asia/Yerevan. No brief. |
-| Voice Agent Implementation | (no folder) | (not in this snapshot) | (not in live settings) | New on 2026-12-17. Empty. Do not invent one. Profile created 2026-12-17 12:07 Asia/Yerevan. No brief. |
+| stacker.news | `bots/stacker-news/` | live `390956f3-f451-4ee5-851d-02454ca00362` (serverId `47931235`); old `d121a86f-a060-4d45-bffe-53d0f95ee090` (serverId `46214641`) | (not in live settings) | Recreated 2026-12-14. Live brief copied 2026-12-15. |
+| Telegram Zappi Ops | `bots/telegram-zappi-ops/` | `38ea73da-cc66-43e5-aebb-4fa8750c25c3` (serverId `46589884`) | (not in live settings) | Added 2026-12-13. Empty brief. Not invented. Not on the live list as of 2026-12-15. Folder stays. |
+| Zappo | `bots/zappo/` | live `1b21a355-213c-4ef6-93f6-f81b57491d65` (serverId `48170668`) | (not in live settings) | Added 2026-12-15. Empty brief. Not invented. |
+| Zap | `bots/zap/` | live `7172d05b-d5c8-426e-823b-b76f5460a0ea` (serverId `48185472`) | (not in live settings) | Added 2026-12-15. Empty brief. Not invented. |
+| Bot | `bots/bot/` | live `c9739434-bed0-470f-8f0f-5304916ad022` (serverId `48367825`) | (not in live settings) | Added 2026-12-15. Empty brief. Not invented. |
+| SimpleBook | `bots/simplebook/` | live `f2359a32-9c7b-4321-8df9-2421def0256c` | (not in live settings) | Added 2026-12-22. Profile created 2026-12-17 11:16 Asia/Yerevan. Empty brief. Not invented. |
+| Ecommerce | `bots/ecommerce/` | live `36cb2580-cddb-43f8-b404-2fe3657271bf` (serverId `50320543`) | (not in live settings) | Added 2026-12-22. Profile created 2026-12-20 16:05 Asia/Yerevan. Empty brief. Not invented. |
+| NightBell | `bots/nightbell/` | live `ae4023c3-dba7-43cc-812e-ff2375e62e02` | (not in live settings) | New on 2026-12-22. Empty brief. Not invented. |
+| Voice Agent Implementation | (no folder) | (not in this snapshot) | (not in live settings) | New on 2026-12-17. Empty. Do not invent one. Profile created 2026-12-17 12:07 Asia/Yerevan. No brief. In the live list on 2026-12-21. Not live on 2026-12-22. No folder was created. |
 
 ## Routines
 
@@ -75,7 +80,9 @@
 | zappi-legal | (none by default) | confirmed on Ari's account 2026-12-03; job text intact; offer a monthly check only if Edgar asks |
 | zappi-auth-flow-review | (none) | on-demand only; not in the live bot list as of 2026-12-17; folder stays; do not create a schedule unless Edgar asks |
 | SimpleBook | (none) | Empty. Do not invent one. No routine found. |
-| Voice Agent Implementation | (none) | Empty. Do not invent one. No routine found. |
+| Ecommerce | (none) | Empty. Do not invent one. No routine found. |
+| NightBell | (none) | Empty. Do not invent one. No routine found. |
+| Voice Agent Implementation | (none) | Not live on 2026-12-22. Empty. Do not invent one. No routine found. |
 | Higgsfield | (none) | confirmed on Ari's account 2026-12-03; empty brief; no routine found |
 | Zappi Plugin Test | (none) | confirmed on Ari's account 2026-12-03; empty brief; no routine found |
 | RedGreen | (none) | confirmed on Ari's account 2026-12-03; empty brief; no routine found |
@@ -122,3 +129,16 @@ Checked on 2026-12-20 (Asia/Yerevan) from the daily snapshot. The 2026-12-17 sec
 
 - Live profile count: 33 bots, including Ari.
 - Ecommerce is new. Profile created 2026-12-20 16:05 Asia/Yerevan. Live id `36cb2580-cddb-43f8-b404-2fe3657271bf`, serverId `50320543`. The description is empty. Empty. Do not invent one. No folder or brief was created.
+
+## Live roster check 2026-12-22
+
+Checked on 2026-12-22 (Asia/Yerevan) from the full-sync snapshot. The 2026-12-20 section above stays.
+
+- Live profile count: 33 bots, including Ari. The repo now has 42 bot folders.
+- NightBell is new on 2026-12-22. Live id `ae4023c3-dba7-43cc-812e-ff2375e62e02`. The description is empty. Empty. Do not invent one. Folder [bots/nightbell/](../bots/nightbell/) added.
+- Voice Agent Implementation was in the live list on 2026-12-21. It is not live on 2026-12-22. It never had a folder. No folder was created. Do not invent a brief.
+- Folders added for live bots that had none: [bots/simplebook/](../bots/simplebook/), [bots/ecommerce/](../bots/ecommerce/), [bots/nightbell/](../bots/nightbell/). All three live descriptions are empty. Briefs were not invented.
+- Live ids that differ from the original-account ids in the table above: caretrace-app `348badce-d260-4177-a8f7-fe2e247b9197`; caretrace-explainer `5c58f32d-1465-4bae-bb9f-54876e37c490`; dr eggbot `57291f4c-d809-470d-8cf5-a974c8cd075c`; esp-toy-research `60ba6bf8-63d2-4578-afee-aee7fc48a482`; exhlab-m2-product `5f837ee9-d649-4ff7-bece-08dc801d63e6`; founder-move-scout `dbaee4c4-c4bf-461e-84ae-9e0346b13ad7`; warwin-marketer `fbaad5ef-0331-4e07-8bbe-73f70f2f01ae`; warwin.casino `d2c6966a-d0d3-403c-8f2b-98c186f8daed`; Zappi `b5461885-6980-4061-971e-c98e9b7f1cbc`; Zappi rail review `07821f64-00c4-4f44-9e67-80e07ab47611`; zappi-competitor-watch `96ccbaf3-4b6a-4e91-a307-f1df9736c48f`; zappi-content `4b863d5c-519d-43d2-b760-faffd278d871`; zappi-explainer-animation `ef4ea2fe-db6a-496a-a6d0-3c12d791f899`; zappi-product-marketer `e4d1e1ad-4093-4cd1-bb43-c0ecc0ddd07d`; zappi-researcher `01951ccf-5797-4c52-948e-b9b4ed6b2036`; zappi-site-audit `b9cce7c8-265c-47ae-8598-8c6057dd6146`. Original ids stay as history.
+- Briefs: most live job texts match the repo. Three live briefs are older or shorter than the repo (Zappi, Zappi rail review, zappi-ux-judge-agent-side). The repo wording stays. Wait-for-Edgar wrappers on Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA are not recovered briefs. Repo notes stay.
+- Not on the live list. Folders stay: `zappi-daily-security`, `zappi-plugin-watch`, `zappi-reddit`, `zappi-test-swarm`, `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-ux-judge-ui-side`, `telegram-zappi-ops`, `zappi-auth-flow-review`.
+- Skills: still 19 in this repo. Live skill folder has 18. `stacker-news` stays in the repo. Live copies of `zappi`, `zappi-pot`, `zappi-rail-review`, `zappi-send-fee-check`, `zappi-motion-system`, and `explainer-video-render` are older than `main` or lack deliberate repo edits. Repo skill files were not replaced.

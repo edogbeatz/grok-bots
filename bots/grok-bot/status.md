@@ -1,4 +1,13 @@
-# Status: Ari (Grok Bot) (as of 2026-12-20, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-22, Asia/Yerevan)
+
+## Check on 2026-12-22, Asia/Yerevan
+
+- Full sync. Routines were not edited. Standing rules were not edited. The rule 3 exception stays.
+- Skills: still 19 in this repo. Live skill folder has 18. `stacker-news` stays. Live copies that are older than `main` were not copied over the repo files. The promo film section and "Agent Wallet" wording in `zappi-motion-system` stay.
+- Live roster: 33 bots, including Ari. NightBell is new on 2026-12-22. Empty. Do not invent one. Folders added: `simplebook`, `ecommerce`, `nightbell`. Voice Agent Implementation was in the live list on 2026-12-21 and is not live on 2026-12-22. It never had a folder.
+- The repo now has 42 bot folders. Nine folders are not on the live list. Those folders stay.
+- Three live briefs are older or shorter than the repo (Zappi, Zappi rail review, zappi-ux-judge-agent-side). Repo wording stays.
+- PR #21 was not edited.
 
 ## Check on 2026-12-20, Asia/Yerevan
 

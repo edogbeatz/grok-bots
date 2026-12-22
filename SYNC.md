@@ -155,3 +155,16 @@ Scheduled `grok-bots-daily-sync` for 2026-12-18. This pass prepares a pull reque
 - Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-22 full sync
+
+Edgar asked on 2026-12-22: "push and merge all our bots". This pass prepares a pull request against `main`. It does not merge. It does not push to `main`. It does not edit PR #21.
+
+- Live roster: 33 bots, including Ari. NightBell is new on 2026-12-22. Empty. Do not invent one.
+- Voice Agent Implementation was in the live list on 2026-12-21. It is not live on 2026-12-22. It never had a folder.
+- Folders added: `simplebook`, `ecommerce`, `nightbell`. Live descriptions are empty. Briefs were not invented. The repo now has 42 bot folders.
+- Briefs: most live job texts match the repo. Three live briefs are older or shorter than the repo (Zappi, Zappi rail review, zappi-ux-judge-agent-side). Repo wording stays. Wait-for-Edgar wrappers were not treated as recovered briefs.
+- Skills: still 19 in this repo. Live skill folder has 18. `stacker-news` stays. Live copies of `zappi`, `zappi-pot`, `zappi-rail-review`, `zappi-send-fee-check`, `zappi-motion-system`, and `explainer-video-render` are older than `main` or lack deliberate repo edits. Repo files were not replaced. The promo film section and "Agent Wallet" wording in `zappi-motion-system` stay.
+- Routines: not edited.
+- Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

@@ -18,6 +18,7 @@ The 2026-11-16 export had no memory block. These facts replace that empty note. 
 - (2026-11-19, recorded here 2026-11-23) Edgar has a tertiary degree from Da Vinci College in Argentina (most likely Escuela Da Vinci, Buenos Aires, a recognised non-university institute), finished within the last 10 years. Exact title, level, and graduation date are not known. He is also on the MIT executive education track (non-degree).
 - (2026-11-23) Edgar is an Armenian citizen.
 - (2026-12-01) Edgar's Zappi username is @edgar. This repo does not store the account email.
+- (2026-12-14) Edgar uses an iOS phone (said on 2026-12-14).
 - (2026-12-16) Edgar's daughter is an Armenian citizen (Edgar confirmed on 2026-12-16); she was born in Argentina.
 - (2026-12-16) Edgar's wife is Marisoleidys Diaz Barboza (Armenian: ՄԱՐԻՍՈԼԵՅԴԻՍ ԴԻԱԶ ԲԱՐԲՈԶԱ; her notarized Armenian passport translation spells the second surname ԲԱՐԲՈՍԱ), a Colombian national. Edgar and his wife are married in Armenia.
 - (2026-12-17) Edgar has a Mac (said on 2026-12-17). He said rendering shaders on his Mac is fine.

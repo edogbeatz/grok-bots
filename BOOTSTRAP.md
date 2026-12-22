@@ -61,3 +61,5 @@ Ids in this repo are from the original account; new bots get new ids. Keep this 
 Added 2026-12-13: also install the skill `stacker-news` (18 skills now), and rebuild the five new bots in `bots/`: `zappi-tiktok-scout`, `zappi-ugc-hooks`, `zappi-reddit`, `stacker-news`, `telegram-zappi-ops`.
 
 Added 2026-12-15: also install the skill `zappi-chat-ui-cards` (19 skills now).
+
+Added 2026-12-22: rebuild `elevenlabs-watch` from [bots/elevenlabs-watch/](bots/elevenlabs-watch/). The live brief is real. Copy it word for word. Title, avatar shape, and avatar color are empty. The weekday routine was reported in the bot's own chat: about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible timing, first run 2026-12-23. The saved routine was not inspected. Do not invent a saved prompt. The live list has 34 bots, including Ari. The repo has 43 bot folders. Brief state: 19 real, 12 draft, 3 placeholder, 0 missing.

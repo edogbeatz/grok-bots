@@ -179,3 +179,16 @@ Edgar asked on 2026-12-22: "commit our bots and push make sure the briefs are th
 - Standing rules were not edited. The rule 3 exception stays edogbeatz/grok-bots only.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-22 elevenlabs-watch
+
+This pass adds one live bot. It is not a full sync. It prepares a pull request against `main`. It does not merge. It does not push to `main`. The dated 2026-12-22 full-sync and draft-brief notes above stay as history.
+
+- Live roster: 34 bots, including Ari. elevenlabs-watch is new on 2026-12-22. Live id `878db9b5-3490-4c9d-aa7b-b2aff5f93688`. serverId `51064084`. Created about 15:15 Asia/Yerevan by the NightBell bot, after Edgar asked for a bot that follows ElevenLabs releases.
+- Folder added: `elevenlabs-watch`. The live brief is real. It was copied word for word into [bots/elevenlabs-watch/bot.md](bots/elevenlabs-watch/bot.md). It is not a draft. Title, avatar shape, and avatar color are empty. The repo now has 43 bot folders.
+- Brief state: 19 real, 12 draft, 3 placeholder, 0 missing.
+- Routine, as reported in the bot's own chat: weekdays about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible timing, delivered to Edgar in the bot's own chat. First run 2026-12-23. The saved routine was not inspected. No saved prompt was added.
+- Related bot: NightBell. elevenlabs-watch follows ElevenLabs releases for NightBell.
+- All other live descriptions and all live skills match the full sync of 2026-12-22. Skills stay at 19. No skill file was edited.
+- Standing rules were not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

@@ -114,6 +114,8 @@ On 2026-12-17 the live list has 32 bots. Two are new. Both descriptions are empt
 
 On 2026-12-22 the live list has 33 bots, including Ari. Folders were added for SimpleBook, Ecommerce, and NightBell. All three live descriptions are empty. Briefs were not invented. NightBell is new on 2026-12-22. Voice Agent Implementation was in the live list on 2026-12-21 and is not live on 2026-12-22. It never had a folder.
 
+On 2026-12-22 the live list has 34 bots, including Ari, after elevenlabs-watch was added. Live id `878db9b5-3490-4c9d-aa7b-b2aff5f93688`. serverId `51064084`. The live brief is real. It is not a draft. It is not in the unfinished-briefs table below. The repo now has 43 bot folders. Brief state: 19 real, 12 draft, 3 placeholder, 0 missing.
+
 ## Finish and update the draft briefs
 
 This is an instruction for the main bot. Keep these unfinished briefs current in this repo. Do not invent a job.

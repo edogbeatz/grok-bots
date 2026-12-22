@@ -305,3 +305,13 @@ The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it wor
 - Brief state: 19 real, 12 draft, 3 placeholder, 0 missing. The elevenlabs-watch brief is real. It is not a draft.
 - Rebuild it from [BOOTSTRAP.md](BOOTSTRAP.md) after this file. Copy the live brief word for word. Do not invent a saved routine prompt.
 - Skills stay at 19. Standing rules were not edited.
+
+## 2026-12-22 daily sync
+
+- Date: 2026-12-22 (Asia/Yerevan). Connector change on Ari, names only. See [context/connectors.md](context/connectors.md).
+- Gmail was "needs auth" and is now connected. Google-drive is new in the status list and connected. Google-calendar is new in the status list and connected.
+- Connected now: Gmail, Slack, Linear, zappi, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+- Needs auth now: Outlook, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Finance.
+- On a new account, Gmail, Google Drive, and Google Calendar are connected on the current account. Edgar must reconnect them. He signs in himself. Do not ask him to paste a token.
+- Live roster is still 34 bots. The repo already records NightBell and elevenlabs-watch (PR 24, PR 26).
+- Standing rules were not edited. PR #21 was not edited.

@@ -64,3 +64,5 @@ Update 2026-12-22: draft briefs. Edgar asked: "commit our bots and push make sur
 
 Update 2026-12-22: elevenlabs-watch. The live list has 34 bots, including Ari. Folder [bots/elevenlabs-watch/](bots/elevenlabs-watch/) was added. Live id `878db9b5-3490-4c9d-aa7b-b2aff5f93688`. serverId `51064084`. Created about 15:15 Asia/Yerevan by the NightBell bot, after Edgar asked for a bot that follows ElevenLabs releases. The live brief is real. It is not a draft. Title, avatar shape, and avatar color are empty. The repo now has 43 bot folders. Brief state: 19 real, 12 draft, 3 placeholder, 0 missing. Routine, as reported in the bot's own chat: weekdays about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible timing. First run 2026-12-23. The saved routine was not inspected. All other live descriptions and all live skills match the full sync of 2026-12-22. Skills stay at 19.
 
+Update 2026-12-22: daily sync. Gmail is now connected. Google Drive and Google Calendar are connected.
+

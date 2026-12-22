@@ -68,3 +68,15 @@ Added from the 2026-12-17 status list. Names only. No tokens. The older sections
 Added from the 2026-12-18 status list. Names only. No tokens. The older sections above were not rewritten.
 
 - (2026-12-18) Railway appears in the connector status list and needs auth. Do not connect Railway unless Edgar asks.
+
+## Status list 2026-12-22 (names only)
+
+Added from the 2026-12-22 status list. Names only. No tokens. No emails. The older sections above were not rewritten.
+
+Change vs 2026-12-21:
+- Gmail: was "needs auth", now connected.
+- Google-drive: new in the status list, connected.
+- Google-calendar: new in the status list, connected.
+
+Connected now: Gmail, Slack, Linear, zappi, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+Needs auth now: Outlook, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Finance.

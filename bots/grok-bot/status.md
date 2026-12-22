@@ -1,5 +1,13 @@
 # Status: Ari (Grok Bot) (as of 2026-12-22, Asia/Yerevan)
 
+## Daily sync 2026-12-22
+
+- Connectors on Ari, names only: Gmail was "needs auth" and is now connected. Google-drive is new in the status list and connected. Google-calendar is new in the status list and connected.
+- Connected now: Gmail, Slack, Linear, zappi, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+- Needs auth now: Outlook, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Finance.
+- Live roster is still 34 bots. The repo already records NightBell and elevenlabs-watch (PR 24, PR 26).
+- Standing rules were not edited. PR #21 was not edited. See [context/connectors.md](../../context/connectors.md).
+
 ## Check on 2026-12-22, Asia/Yerevan (elevenlabs-watch)
 
 - elevenlabs-watch is live. Live id `878db9b5-3490-4c9d-aa7b-b2aff5f93688`. serverId `51064084`. Created about 15:15 Asia/Yerevan by the NightBell bot, after Edgar asked for a bot that follows ElevenLabs releases.

@@ -53,3 +53,7 @@ Edgar's Zappi **product assistant**. Edgar's first ask (2026-10-19): "check the 
 ## Live profile check 2026-12-15
 
 On 2026-12-15 (Asia/Yerevan) the live brief text of Zappi was compared with the text in this file. The live profile differs from the 2026-12-13 copy above in one place: it adds the sentence "Partner logos may show on the marketing site." This follows standing rule 11 (PR 18, 2026-12-14). No other change. The live standing-rules header also carries the new rule 11 wording.
+
+## Live profile check 2026-12-22
+
+On 2026-12-22 (Asia/Yerevan) the live brief of Zappi was compared with the draft brief above. Live id `b5461885-6980-4061-971e-c98e9b7f1cbc`. The live product-facts line is shorter than the repo line. The repo line keeps the fuller standing rule 11 wording (Spark and USDB allowed; text never says Orchestra, Flashnet or Nest; partner logos may show; network id `spark` is labelled "Spark"). The live line was not copied over the repo brief.

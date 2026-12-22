@@ -110,6 +110,8 @@ On 2026-12-17 the live list has 32 bots. Two are new. Both descriptions are empt
 - SimpleBook. Profile created 2026-12-17 11:16 Asia/Yerevan.
 - Voice Agent Implementation. Profile created 2026-12-17 12:07 Asia/Yerevan.
 
+On 2026-12-22 the live list has 33 bots, including Ari. Folders were added for SimpleBook, Ecommerce, and NightBell. All three live descriptions are empty. Briefs were not invented. NightBell is new on 2026-12-22. Voice Agent Implementation was in the live list on 2026-12-21 and is not live on 2026-12-22. It never had a folder.
+
 ## Open items
 
 See [status.md](status.md).

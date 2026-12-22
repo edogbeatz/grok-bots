@@ -55,3 +55,7 @@ Sibling: [zappi-ux-judge-ui-side](../zappi-ux-judge-ui-side/) judges the web app
 ## Live profile check 2026-12-15
 
 On 2026-12-15 (Asia/Yerevan) the live brief was compared with the text above. One change: the live text now says "internal words (Orchestra, Flashnet, Nest)" are the words to flag in copy. It no longer lists Spark as a banned word. This follows standing rule 11 (PR 18, 2026-12-14). Everything else matches.
+
+## Live profile check 2026-12-22
+
+On 2026-12-22 (Asia/Yerevan) the live brief of this bot was compared with the text above. Live id `8927a6b6-95fd-479f-b5ff-761e0a192b4c`. Step 2 of the live brief still says: "Never use internal words (Orchestra, Flashnet, Nest) unless the skill says to test that." The repo step 2 is richer: Spark is a product word and may be used, USDB may be said, text never uses Orchestra, Flashnet or Nest unless the skill says to test that, and partner logos may show on the marketing site. The repo wording stays. The shorter live line was not copied over it.

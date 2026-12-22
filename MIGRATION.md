@@ -280,3 +280,11 @@ The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it wor
 - Live roster: 33 bots, including Ari. Ecommerce is new. Empty. Do not invent one. No brief and no folder. SimpleBook and Voice Agent Implementation still have empty descriptions.
 - PR #21 is still open. It is now clean after a merge-from-main commit on 2026-12-20 21:20 Asia/Yerevan. It has no file changes against main.
 - Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only.
+
+## 2026-12-22 full sync
+
+- Date: 2026-12-22 (Asia/Yerevan). Skills stay at 19 in this repo. Live skill copies that are older than `main` were not copied over the repo. The promo film section and "Agent Wallet" wording in `zappi-motion-system` stay.
+- Live roster: 33 bots, including Ari. NightBell is new on 2026-12-22. Empty. Do not invent one. Folders added: `simplebook`, `ecommerce`, `nightbell`. Voice Agent Implementation was in the live list on 2026-12-21 and is not live on 2026-12-22. It never had a folder. The repo now has 42 bot folders.
+- Routines were not edited.
+- PR #21 was not edited.
+- Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only.

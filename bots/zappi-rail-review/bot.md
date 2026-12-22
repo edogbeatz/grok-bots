@@ -107,3 +107,13 @@ On 2026-12-15 (Asia/Yerevan) the live profile brief of this bot was compared wit
 - Everything else in the brief matches.
 
 Rule 11 on `main` ([context/standing-rules.md](../../context/standing-rules.md)) is the current rule.
+
+## Live profile check 2026-12-22
+
+On 2026-12-22 (Asia/Yerevan) the live brief of Zappi rail review was compared with the text above. Live id `07821f64-00c4-4f44-9e67-80e07ab47611`. Three live lines are older than the repo brief:
+
+- The live context line says product copy may say Spark and USDB, and never Orchestra, Flashnet or Nest in text. It does not say that copy should say Spark, and it does not mention partner logos.
+- The live inventory line still labels client-only spark as "Zappi".
+- The live scan row still asks for a user-facing label with no protocol names.
+
+The repo brief keeps the standing rule 11 wording from 2026-12-14. The older live lines were not copied over it.

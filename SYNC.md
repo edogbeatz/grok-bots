@@ -168,3 +168,14 @@ Edgar asked on 2026-12-22: "push and merge all our bots". This pass prepares a p
 - Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-22 draft briefs
+
+Edgar asked on 2026-12-22: "commit our bots and push make sure the briefs are thhere if not keep the briefs and instruction for main bot to update those briefs". This pass prepares a pull request against `main`. It does not merge. It does not push to `main`. It does not edit PR #21. The dated 2026-12-22 full-sync notes above stay as history.
+
+- Fifteen live bots now have a draft or placeholder brief in `bots/<slug>/bot.md`, marked "DRAFT 2026-12-22, not yet approved by Edgar". Drafts: FAM, Contra, Zappi UI, SimpleBook, Ecommerce, NightBell, Zappi QA, RedGreen, Zappo, Bot, warwin.casino, zappi-explainer-animation. Placeholders with no known job: Higgsfield, Zappi Plugin Test, Zap.
+- Each of those `status.md` files records that the draft brief was added on 2026-12-22 and waits for Edgar's approval.
+- The main bot instruction is the section "Finish and update the draft briefs" in [bots/grok-bot/bot.md](bots/grok-bot/bot.md). [MIGRATION.md](MIGRATION.md) points a new main bot to that section.
+- Live descriptions were not changed. Drafts are not applied to live bots until Edgar approves them in his own words.
+- Standing rules were not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

@@ -1,3 +1,11 @@
+# Status: zappi-explainer-animation (as of 2026-12-22, Asia/Yerevan)
+
+- 2026-12-22: draft brief added. State: draft. Waits for Edgar's approval.
+- The live description is still empty or a placeholder. The draft is not applied to the live bot until Edgar approves it in his own words.
+- Older notes below stay as history.
+
+## Earlier status
+
 # Status: zappi-explainer-animation (as of 2026-11-16)
 
 - Last activity: 2026-10-21 11:59 Asia/Yerevan

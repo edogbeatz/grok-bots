@@ -1,5 +1,13 @@
 # Status: Ari (Grok Bot) (as of 2026-12-22, Asia/Yerevan)
 
+## Draft briefs on 2026-12-22, Asia/Yerevan
+
+- Fifteen live bots now have a draft or placeholder brief marked "DRAFT 2026-12-22, not yet approved by Edgar". They wait for Edgar's approval.
+- Drafts: FAM, Contra, Zappi UI, SimpleBook, Ecommerce, NightBell, Zappi QA, RedGreen, Zappo, Bot, warwin.casino, zappi-explainer-animation.
+- Placeholders with no known job: Higgsfield, Zappi Plugin Test, Zap.
+- The main bot instruction is the section "Finish and update the draft briefs" in [bot.md](bot.md). Keep those unfinished briefs updated. Do not invent a job. Apply a brief to a live bot only after Edgar approves it in his own words.
+- Live descriptions were not changed. Standing rules were not edited. PR #21 was not edited.
+
 ## Check on 2026-12-22, Asia/Yerevan
 
 - Full sync. Routines were not edited. Standing rules were not edited. The rule 3 exception stays.
@@ -116,14 +124,14 @@ These are questions. They are not rules. Do not start the unapproved work.
 5. The main-bot move is done. The live main bot is Ari (`46fc624e-4e27-4e05-a280-f79c6e0b71fa`).
 6. Morning brief routine: offered at 09:00 Asia/Yerevan (`0 9 * * *`). Still waiting for Edgar's topics. Do not create it yet.
 7. Connectors on Ari were last confirmed 2026-11-23 (Slack, Linear, Zappi MCP, cursor-github, cursor-origin, X). On 2026-11-29 the original-account session catalog also showed Gmail, Trello, Google Drive, Figma, Higgsfield, Firecrawl, and Vercel. That is not a confirmation of Ari. Ask before Agent Vault or Composio. Do not connect Railway unless Edgar asks.
-8. Waiting on Edgar for: the Warwin brain location, briefs for warwin.casino and zappi-explainer-animation, confirmation of the Zappi brief, and moving the bots into sidebar sections himself. Sidebar section lists were not in live settings on 2026-11-23.
+8. Waiting on Edgar for: the Warwin brain location, approval of the 2026-12-22 draft briefs for warwin.casino and zappi-explainer-animation, confirmation of the Zappi brief, and moving the bots into sidebar sections himself. Sidebar section lists were not in live settings on 2026-11-23.
 9. zappi-ux-judge-agent-side and zappi-ux-judge-ui-side: wait for a skill from Edgar, then one on-demand run, then create the weekly routines (Tuesday 11:00 and Wednesday 11:00 Asia/Yerevan). `ux-writing-review` and `web-interface-guidelines` were added to the skills folder on 2026-11-23. This check does not confirm that Edgar handed those skills to the judge bots, or that the routines exist. Both schedules are unconfirmed.
-10. FAM (`99372476-f9b5-489b-93f8-9022d5b23587`) has an empty profile description. It needs a brief. Do not invent one.
+10. FAM (`99372476-f9b5-489b-93f8-9022d5b23587`) has a draft brief from 2026-12-22. The live profile description is still empty. The draft waits for Edgar's approval. Do not invent a job.
 11. A live bot named Zappi Rail Test is on the original account as of 2026-11-29, with an empty brief. The repo folder is still [bots/zappi-test-swarm/](../zappi-test-swarm/). Confirm with Edgar whether this is the missing rail-test bot, and whether to keep the empty brief. Do not invent a brief. Do not recreate it on Ari unless Edgar asks.
 12. zappi-legal now has a folder, exported from the original-account brief on 2026-11-29. See [bots/zappi-legal/](../zappi-legal/). Confirm the brief, and say if this bot should also exist on Ari's account. Do not create the optional monthly check until Edgar asks.
 13. Alisas iMac is registered and was offline at this check.
 
-14. Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA are live on the original account with empty briefs. Folders were added. Do not invent briefs. Confirm whether they should also exist on Ari's account.
+14. Higgsfield, Zappi Plugin Test, RedGreen, and Zappi QA are live on Ari's account. On 2026-12-22 Higgsfield and Zappi Plugin Test got placeholder drafts with no known job. RedGreen and Zappi QA got draft briefs. All four wait for Edgar's approval. Do not invent a job.
 15. Usage on 2026-11-29: the weekly limit was 95.4% used, and it resets Wednesday, Dec 2 at 14:07 Asia/Yerevan. This is a snapshot, not a standing task. Edgar has not chosen a usage change.
 
 The grok-bots daily sync to `main` is approved. It is the rule 3 exception. It is not an open item.

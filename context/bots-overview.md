@@ -45,6 +45,7 @@
 | Ecommerce | `bots/ecommerce/` | live `36cb2580-cddb-43f8-b404-2fe3657271bf` (serverId `50320543`) | (not in live settings) | Draft brief added 2026-12-22. Waits for Edgar's approval. Live description still empty. |
 | NightBell | `bots/nightbell/` | live `ae4023c3-dba7-43cc-812e-ff2375e62e02` | (not in live settings) | Draft brief added 2026-12-22. Waits for Edgar's approval. Live description still empty. |
 | elevenlabs-watch | `bots/elevenlabs-watch/` | live `878db9b5-3490-4c9d-aa7b-b2aff5f93688` (serverId `51064084`) | (not given in this pass) | Added 2026-12-22. Follows ElevenLabs releases for Nightbell. Real live brief. Title and avatar empty. |
+| nightbell-prospects | `bots/nightbell-prospects/` | live `e9732ac2-c549-429c-bc31-292475fa9c7e` (serverId `51419041`) | (not given in this pass) | Added 2026-12-24. Finds sales prospects for Nightbell. Real live brief. Title and avatar empty. |
 | Voice Agent Implementation | (no folder) | (not in this snapshot) | (not in live settings) | New on 2026-12-17. Empty. Do not invent one. Profile created 2026-12-17 12:07 Asia/Yerevan. No brief. In the live list on 2026-12-21. Not live on 2026-12-22. No folder was created. |
 
 ## Routines
@@ -84,6 +85,7 @@
 | Ecommerce | (none) | draft brief added 2026-12-22; waits for Edgar's approval; no routine found |
 | NightBell | (none) | draft brief added 2026-12-22; waits for Edgar's approval; no routine found |
 | elevenlabs-watch | weekday ElevenLabs watch (name not inspected) | reported in the bot's own chat: weekdays about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible; first run 2026-12-23; saved routine not inspected |
+| nightbell-prospects | (none) | no routine in the live routine list on 2026-12-24 |
 | Voice Agent Implementation | (none) | Not live on 2026-12-22. Empty. Do not invent one. No routine found. |
 | Higgsfield | (none) | placeholder draft added 2026-12-22; no known job; waits for Edgar; no routine found |
 | Zappi Plugin Test | (none) | placeholder draft added 2026-12-22; no known job; waits for Edgar; no routine found |
@@ -106,6 +108,7 @@
 - **CareTrace:** caretrace-app (small verified PRs on CareTraceApp via Cursor cloud agents), caretrace-explainer (explainer videos, PRs to CareTraceVideo).
 - **Other:** exhlab-m2-product (EXHLAB M2 app research), esp-toy-research (ESP voice toy), founder-move-scout (UAE/Canada visas and investors; tracker in /workspace/founder-move/). Contra and Zappi UI are new on Ari's account as of 2026-12-03. Both briefs are empty. Do not invent them.
 - **Nightbell:** NightBell runs the Nightbell build. elevenlabs-watch follows ElevenLabs releases for Nightbell and reports to Edgar.
+- **Nightbell prospects:** nightbell-prospects finds sales prospects for Nightbell and reports to Edgar. Research and report only. It does not contact a prospect.
 
 ## Live roster check 2026-12-15
 
@@ -168,4 +171,17 @@ This is the current roster after elevenlabs-watch was added. The dated roster ch
 - Placeholders still waiting for Edgar: Higgsfield, Zappi Plugin Test, Zap.
 - Routine, as reported in the bot's own chat: weekdays about 10:00 Asia/Yerevan, `0 10 * * 1-5`, flexible timing, delivered to Edgar in the bot's own chat. First run 2026-12-23. The saved routine was not inspected.
 - All other live descriptions and all live skills match the full sync of 2026-12-22. Skills stay at 19.
+- Nine folders are still not on the live list. Those folders stay.
+
+## Live roster 2026-12-24 (nightbell-prospects)
+
+This is the current roster after nightbell-prospects was added. The dated roster checks above stay as history.
+
+- There was no saved snapshot for 2026-12-23. This check compares against 2026-12-22.
+- Live profile count: 35 bots, including Ari. The repo now has 44 bot folders.
+- nightbell-prospects is new. Live id `e9732ac2-c549-429c-bc31-292475fa9c7e`. serverId `51419041`. Profile created 2026-12-23 10:24 Asia/Yerevan. Seen live 2026-12-24. Title, avatar shape, and avatar color are empty. Folder [bots/nightbell-prospects/](../bots/nightbell-prospects/) added. The live brief is real. It was copied word for word. It is not a draft.
+- Related bot: NightBell. This bot finds sales prospects for Nightbell. Research and report only. It does not contact a prospect.
+- Routine: none in the live routine list on 2026-12-24.
+- Brief state: 20 real, 12 draft, 3 placeholder, 0 missing.
+- Skills were not changed. Live skills are identical to the 2026-12-22 snapshot.
 - Nine folders are still not on the live list. Those folders stay.

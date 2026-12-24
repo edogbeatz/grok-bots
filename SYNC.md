@@ -192,3 +192,15 @@ This pass adds one live bot. It is not a full sync. It prepares a pull request a
 - Standing rules were not edited. The rule 3 exception stays edogbeatz/grok-bots only.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-24 daily sync
+
+Scheduled `grok-bots-daily-sync` for 2026-12-24. This pass prepares a pull request against `main`. It does not merge. It does not push to `main`. It does not edit PR #21. There was no saved snapshot for 2026-12-23. This pass compares against 2026-12-22.
+
+- Live roster: 35 bots, including Ari. nightbell-prospects is new. Live id `e9732ac2-c549-429c-bc31-292475fa9c7e`. serverId `51419041`. Profile created 2026-12-23 10:24 Asia/Yerevan.
+- Folder added: `nightbell-prospects`. The live brief is real. It was copied word for word into [bots/nightbell-prospects/bot.md](bots/nightbell-prospects/bot.md). It is not a draft. Title, avatar shape, and avatar color are empty. No routine. Related bot: NightBell. The repo now has 44 bot folders.
+- Connectors, names only: Vercel is new in the status list and needs auth. See [context/connectors.md](context/connectors.md).
+- Memory: a 2026-12-22 profile fact is in [bots/grok-bot/memory.md](bots/grok-bot/memory.md).
+- Skills: not changed. Live skills are identical to the 2026-12-22 snapshot.
+- Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

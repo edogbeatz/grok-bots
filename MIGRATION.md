@@ -315,3 +315,14 @@ The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it wor
 - On a new account, Gmail, Google Drive, and Google Calendar are connected on the current account. Edgar must reconnect them. He signs in himself. Do not ask him to paste a token.
 - Live roster is still 34 bots. The repo already records NightBell and elevenlabs-watch (PR 24, PR 26).
 - Standing rules were not edited. PR #21 was not edited.
+
+## 2026-12-24 daily sync
+
+- Date: 2026-12-24 (Asia/Yerevan). There was no saved snapshot for 2026-12-23. This pass compares against 2026-12-22.
+- Live roster: 35 bots, including Ari. nightbell-prospects is new. Live id `e9732ac2-c549-429c-bc31-292475fa9c7e`. serverId `51419041`. Profile created 2026-12-23 10:24 Asia/Yerevan. Title, avatar shape, and avatar color are empty. Folder [bots/nightbell-prospects/](bots/nightbell-prospects/) added. The live brief is real. Copy it word for word. It is not a draft. No routine. Related bot: NightBell. The repo now has 44 bot folders.
+- Connectors, names only: Vercel is new in the status list and needs auth. See [context/connectors.md](context/connectors.md).
+- Connected now: Gmail, Slack, Linear, zappi, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+- Needs auth now: Outlook, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Vercel, Finance.
+- Memory: a 2026-12-22 profile fact is in [bots/grok-bot/memory.md](bots/grok-bot/memory.md): Edgar was in fintech for a long time and, as of December 2026, builds agentic systems. He is starting a new business, Nightbell, with a partner.
+- Skills were not changed. Live skills are identical to the 2026-12-22 snapshot.
+- Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only. PR #21 was not edited.

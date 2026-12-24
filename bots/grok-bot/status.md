@@ -1,4 +1,16 @@
-# Status: Ari (Grok Bot) (as of 2026-12-22, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-24, Asia/Yerevan)
+
+## Daily sync 2026-12-24
+
+- There was no saved snapshot for 2026-12-23. This pass compares against 2026-12-22.
+- Live roster: 35 bots, including Ari. nightbell-prospects is new. Live id `e9732ac2-c549-429c-bc31-292475fa9c7e`. serverId `51419041`. Profile created 2026-12-23 10:24 Asia/Yerevan. Folder [bots/nightbell-prospects/](../nightbell-prospects/) added. The live brief is real. It is not a draft. No routine. Related bot: NightBell. The repo now has 44 bot folders.
+- Connectors on Ari, names only: Vercel is new in the status list and needs auth.
+- Connected now: Gmail, Slack, Linear, zappi, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+- Needs auth now: Outlook, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Vercel, Finance.
+- Memory: a 2026-12-22 profile fact is in [memory.md](memory.md): Edgar was in fintech for a long time and, as of December 2026, builds agentic systems. He is starting a new business, Nightbell, with a partner.
+- Skills were not changed. Live skills are identical to the 2026-12-22 snapshot.
+- Standing rules were not edited. PR #21 was not edited. See [context/connectors.md](../../context/connectors.md).
+- The dated checks below stay as history.
 
 ## Daily sync 2026-12-22
 

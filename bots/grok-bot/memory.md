@@ -23,6 +23,7 @@ The 2026-11-16 export had no memory block. These facts replace that empty note. 
 - (2026-12-16) Edgar's wife is Marisoleidys Diaz Barboza (Armenian: ՄԱՐԻՍՈԼԵՅԴԻՍ ԴԻԱԶ ԲԱՐԲՈԶԱ; her notarized Armenian passport translation spells the second surname ԲԱՐԲՈՍԱ), a Colombian national. Edgar and his wife are married in Armenia.
 - (2026-12-17) Edgar has a Mac (said on 2026-12-17). He said rendering shaders on his Mac is fine.
 - (2026-12-18) Edgar's full legal name in Armenia is Edgar Arayi Mkrtchyan (Armenian: Մկրտչյան Էդգար Արայի).
+- (2026-12-22) Edgar was in fintech for a long time and, as of December 2026, builds agentic systems. He is starting a new business, Nightbell, with a partner.
 
 ## Behavior rules
 

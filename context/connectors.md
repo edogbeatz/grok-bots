@@ -80,3 +80,13 @@ Change vs 2026-12-21:
 
 Connected now: Gmail, Slack, Linear, zappi, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
 Needs auth now: Outlook, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Finance.
+
+## Status list 2026-12-24 (names only)
+
+Added from the 2026-12-24 status list. Names only. No tokens. No emails. The older sections above were not rewritten.
+
+Change vs 2026-12-22:
+- Vercel: new in the status list, needs auth.
+
+Connected now: Gmail, Slack, Linear, zappi, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+Needs auth now: Outlook, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Vercel, Finance.

@@ -185,3 +185,11 @@ This is the current roster after nightbell-prospects was added. The dated roster
 - Brief state: 20 real, 12 draft, 3 placeholder, 0 missing.
 - Skills were not changed. Live skills are identical to the 2026-12-22 snapshot.
 - Nine folders are still not on the live list. Those folders stay.
+
+## Live roster check 2026-12-27
+
+Checked on 2026-12-27 (Asia/Yerevan) from the daily snapshot. The 2026-12-24 section above stays.
+
+- Live profile count: 35 bots, including Ari. Same 35 names as 2026-12-24. No bot added or removed.
+- Bot briefs were not changed. The nightbell-prospects live brief is identical to the 2026-12-24 copy.
+- Skills were not changed. Live skills are identical to the last snapshot.

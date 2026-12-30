@@ -101,3 +101,15 @@ Change vs 2026-12-24:
 
 Connected now: Gmail, Slack, Linear, Figma, contra, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
 Needs auth now: Outlook, zappi, zappi-plugin-staging, Elevenlabs, Railway, X (X plugin), Vercel, Finance.
+
+## Status list 2026-12-30 (names only)
+
+Added from the 2026-12-30 status list. Names only. No tokens. No emails. The older sections above were not rewritten.
+
+Change vs 2026-12-29:
+- contra: was connected on 2026-12-29, now needs auth. The sign-in ended. Edgar has to sign in again. Do not reconnect it from this sync.
+- zappi: still needs auth. Left as it is.
+- zappi-plugin-staging: still needs auth. Left as it is.
+
+Connected now: Gmail, Slack, Linear, Figma, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+Needs auth now: Outlook, zappi, zappi-plugin-staging, contra, Elevenlabs, Railway, X (X plugin), Vercel, Finance.

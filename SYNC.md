@@ -215,3 +215,14 @@ Scheduled `grok-bots-daily-sync` for 2026-12-27. This pass prepares a pull reque
 - Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
 - Secret scan: no secrets, tokens, email addresses, or phone numbers.
 
+## 2026-12-30 daily sync
+
+Scheduled `grok-bots-daily-sync` for 2026-12-30. This pass prepares a pull request against `main`. It does not merge. It does not push to `main`. It does not edit PR #21. This pass compares against 2026-12-29. The last repo sync on `main` is 2026-12-27.
+
+- Connectors, names only: contra was connected on 2026-12-29 and now needs auth. The sign-in ended. Edgar has to sign in again. zappi still needs auth. zappi-plugin-staging still needs auth. See [context/connectors.md](context/connectors.md).
+- Live roster: still 35 bots, including Ari. Bot briefs were not changed.
+- Skills: not changed. Live skills are identical to the last snapshot.
+- Memory: not changed. No new memory facts.
+- Standing rules: not edited. The rule 3 exception stays edogbeatz/grok-bots only.
+- Secret scan: no secrets, tokens, email addresses, or phone numbers.
+

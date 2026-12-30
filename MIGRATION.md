@@ -337,3 +337,14 @@ The 2026-12-15 skill sync added one skill, `zappi-chat-ui-cards`. Install it wor
 - On a new account, zappi needs Edgar to sign in again. He signs in himself. Do not ask him to paste a token.
 - Live roster is still 35 bots. Skills were not changed. Memory was not changed. Bot briefs were not changed.
 - Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only. PR #21 was not edited.
+
+## 2026-12-30 daily sync
+
+- Date: 2026-12-30 (Asia/Yerevan). Connector change on Ari, names only. See [context/connectors.md](context/connectors.md).
+- contra was connected on 2026-12-29. On 2026-12-30 it needs auth. The sign-in ended. Edgar has to sign in again. Do not reconnect it from this sync.
+- zappi still needs auth. zappi-plugin-staging still needs auth. Left as they are.
+- Connected now: Gmail, Slack, Linear, Figma, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+- Needs auth now: Outlook, zappi, zappi-plugin-staging, contra, Elevenlabs, Railway, X (X plugin), Vercel, Finance.
+- On a new account, contra needs Edgar to sign in again. He signs in himself. Do not ask him to paste a token.
+- Live roster is still 35 bots. Skills were not changed. Memory was not changed. Bot briefs were not changed.
+- Standing rules were not edited. The rule 3 exception is still edogbeatz/grok-bots only. PR #21 was not edited.

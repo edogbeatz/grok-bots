@@ -193,3 +193,11 @@ Checked on 2026-12-27 (Asia/Yerevan) from the daily snapshot. The 2026-12-24 sec
 - Live profile count: 35 bots, including Ari. Same 35 names as 2026-12-24. No bot added or removed.
 - Bot briefs were not changed. The nightbell-prospects live brief is identical to the 2026-12-24 copy.
 - Skills were not changed. Live skills are identical to the last snapshot.
+
+## Live roster check 2026-12-30
+
+Checked on 2026-12-30 (Asia/Yerevan) from the daily snapshot. The 2026-12-27 section above stays.
+
+- Live profile count: 35 bots, including Ari. Same 35 names as 2026-12-27. No bot added or removed.
+- Bot briefs were not changed. The nightbell-prospects live brief is identical to the 2026-12-27 copy.
+- Skills were not changed. Live skills are identical to the last snapshot.

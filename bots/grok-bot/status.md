@@ -1,4 +1,14 @@
-# Status: Ari (Grok Bot) (as of 2026-12-27, Asia/Yerevan)
+# Status: Ari (Grok Bot) (as of 2026-12-30, Asia/Yerevan)
+
+## Daily sync 2026-12-30
+
+- Connectors on Ari, names only: contra was connected on 2026-12-29 and now needs auth. The sign-in ended. Edgar has to sign in again. Do not reconnect it from this sync.
+- zappi still needs auth. zappi-plugin-staging still needs auth. Left as they are.
+- Connected now: Gmail, Slack, Linear, Figma, Trello, Twilio-docs, Google-drive, Google-calendar, GitHub, Origin.
+- Needs auth now: Outlook, zappi, zappi-plugin-staging, contra, Elevenlabs, Railway, X (X plugin), Vercel, Finance.
+- Live roster is still 35 bots. Skills were not changed. Memory was not changed. Bot briefs were not changed.
+- Standing rules were not edited. PR #21 was not edited. See [context/connectors.md](../../context/connectors.md).
+- The dated checks below stay as history.
 
 ## Daily sync 2026-12-27
 
